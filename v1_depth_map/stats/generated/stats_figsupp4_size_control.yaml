@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp4_size_control
   figure: supp
-  generated_at: '2026-11-18T10:10:31'
+  generated_at: '2026-11-27T11:21:36'
   source: notebook
 metrics:
   size_control_n_neurons:
@@ -25,57 +25,63 @@ metrics:
     latex_macro: statSuppSizeControlRatioFiveTen
     description: 'Preferred depth median ratio: 5 vs 10 deg spheres'
   size_control_ratio_pval_five_ten:
-    raw: 0.5877
-    formatted: $p_{ratio} = 0.588$
+    raw: 0.4484
+    formatted: $p_{ratio} = 0.448$
     latex_macro: statSuppSizeControlRatioPvalFiveTen
-    description: 'Bootstrap p-value for ratio: 5 vs 10 deg spheres'
+    description: 'Hierarchical bootstrap (sessions, neurons) p-value for ratio: 5
+      vs 10 deg spheres'
   size_control_corr_r_five_ten:
     raw: 0.7685199631136754
     formatted: $r = 0.769$
     latex_macro: statSuppSizeControlCorrRFiveTen
     description: 'Spearman correlation r: 5 vs 10 deg spheres'
   size_control_corr_pval_five_ten:
-    raw: 1.8162415814020117e-62
+    raw: 0.0
     formatted: $p_{correlation} < 0.0001$
     latex_macro: statSuppSizeControlCorrPvalFiveTen
-    description: 'Spearman correlation p-value: 5 vs 10 deg spheres'
+    description: 'Hierarchical bootstrap (sessions, neurons) Spearman correlation
+      p-value: 5 vs 10 deg spheres'
   size_control_ratio_five_twenty:
     raw: 0.9999999998197141
     formatted: '1.00'
     latex_macro: statSuppSizeControlRatioFiveTwenty
     description: 'Preferred depth median ratio: 5 vs 20 deg spheres'
   size_control_ratio_pval_five_twenty:
-    raw: 0.8123
-    formatted: $p_{ratio} = 0.812$
+    raw: 0.7779
+    formatted: $p_{ratio} = 0.778$
     latex_macro: statSuppSizeControlRatioPvalFiveTwenty
-    description: 'Bootstrap p-value for ratio: 5 vs 20 deg spheres'
+    description: 'Hierarchical bootstrap (sessions, neurons) p-value for ratio: 5
+      vs 20 deg spheres'
   size_control_corr_r_five_twenty:
     raw: 0.7543691238996617
     formatted: $r = 0.754$
     latex_macro: statSuppSizeControlCorrRFiveTwenty
     description: 'Spearman correlation r: 5 vs 20 deg spheres'
   size_control_corr_pval_five_twenty:
-    raw: 5.532267866321066e-59
+    raw: 0.0
     formatted: $p_{correlation} < 0.0001$
     latex_macro: statSuppSizeControlCorrPvalFiveTwenty
-    description: 'Spearman correlation p-value: 5 vs 20 deg spheres'
+    description: 'Hierarchical bootstrap (sessions, neurons) Spearman correlation
+      p-value: 5 vs 20 deg spheres'
   size_control_ratio_ten_twenty:
     raw: 0.99682570846561
     formatted: '1.00'
     latex_macro: statSuppSizeControlRatioTenTwenty
     description: 'Preferred depth median ratio: 10 vs 20 deg spheres'
   size_control_ratio_pval_ten_twenty:
-    raw: 0.9507
-    formatted: $p_{ratio} = 0.951$
+    raw: 0.8721
+    formatted: $p_{ratio} = 0.872$
     latex_macro: statSuppSizeControlRatioPvalTenTwenty
-    description: 'Bootstrap p-value for ratio: 10 vs 20 deg spheres'
+    description: 'Hierarchical bootstrap (sessions, neurons) p-value for ratio: 10
+      vs 20 deg spheres'
   size_control_corr_r_ten_twenty:
     raw: 0.7659021899666625
     formatted: $r = 0.766$
     latex_macro: statSuppSizeControlCorrRTenTwenty
     description: 'Spearman correlation r: 10 vs 20 deg spheres'
   size_control_corr_pval_ten_twenty:
-    raw: 8.359022898284035e-62
+    raw: 0.0
     formatted: $p_{correlation} < 0.0001$
     latex_macro: statSuppSizeControlCorrPvalTenTwenty
-    description: 'Spearman correlation p-value: 10 vs 20 deg spheres'
+    description: 'Hierarchical bootstrap (sessions, neurons) Spearman correlation
+      p-value: 10 vs 20 deg spheres'

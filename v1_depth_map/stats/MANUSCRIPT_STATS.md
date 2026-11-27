@@ -245,7 +245,7 @@ Source notebook: `figsupp3_depth_pop.ipynb` (notebook, generated 2026-11-18T10:0
 | `\statSuppDepthPopKsStat` | `$D = 0.160$` | 0.15981412343891632 | notebook | KS statistic, log preferred depth of 5- vs 8-depth sessions (Fig S3K-L) |
 | `\statSuppDepthPopKsPval` | `$p < 0.0001$` | 3.59785207596945e-120 | notebook | KS test p-value, log preferred depth of 5- vs 8-depth sessions (Fig S3K-L) |
 
-Source notebook: `figsupp4_size_control.ipynb` (notebook, generated 2026-11-18T10:10:31)
+Source notebook: `figsupp4_size_control.ipynb` (notebook, generated 2026-11-27T11:21:36)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -253,17 +253,17 @@ Source notebook: `figsupp4_size_control.ipynb` (notebook, generated 2026-11-18T1
 | `\statSuppSizeControlSessions` | `3` | 3 | notebook | Sessions for stimulus size invariance experiment |
 | `\statSuppSizeControlMice` | `2` | 2 | notebook | Mice tested for stimulus size invariance |
 | `\statSuppSizeControlRatioFiveTen` | `1.05` | 1.0520057180209808 | notebook | Preferred depth median ratio: 5 vs 10 deg spheres |
-| `\statSuppSizeControlRatioPvalFiveTen` | `$p_{ratio} = 0.588$` | 0.5877 | notebook | Bootstrap p-value for ratio: 5 vs 10 deg spheres |
+| `\statSuppSizeControlRatioPvalFiveTen` | `$p_{ratio} = 0.448$` | 0.4484 | notebook | Hierarchical bootstrap (sessions, neurons) p-value for ratio: 5 vs 10 deg spheres |
 | `\statSuppSizeControlCorrRFiveTen` | `$r = 0.769$` | 0.7685199631136754 | notebook | Spearman correlation r: 5 vs 10 deg spheres |
-| `\statSuppSizeControlCorrPvalFiveTen` | `$p_{correlation} < 0.0001$` | 1.8162415814020117e-62 | notebook | Spearman correlation p-value: 5 vs 10 deg spheres |
+| `\statSuppSizeControlCorrPvalFiveTen` | `$p_{correlation} < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions, neurons) Spearman correlation p-value: 5 vs 10 deg spheres |
 | `\statSuppSizeControlRatioFiveTwenty` | `1.00` | 0.9999999998197141 | notebook | Preferred depth median ratio: 5 vs 20 deg spheres |
-| `\statSuppSizeControlRatioPvalFiveTwenty` | `$p_{ratio} = 0.812$` | 0.8123 | notebook | Bootstrap p-value for ratio: 5 vs 20 deg spheres |
+| `\statSuppSizeControlRatioPvalFiveTwenty` | `$p_{ratio} = 0.778$` | 0.7779 | notebook | Hierarchical bootstrap (sessions, neurons) p-value for ratio: 5 vs 20 deg spheres |
 | `\statSuppSizeControlCorrRFiveTwenty` | `$r = 0.754$` | 0.7543691238996617 | notebook | Spearman correlation r: 5 vs 20 deg spheres |
-| `\statSuppSizeControlCorrPvalFiveTwenty` | `$p_{correlation} < 0.0001$` | 5.532267866321066e-59 | notebook | Spearman correlation p-value: 5 vs 20 deg spheres |
+| `\statSuppSizeControlCorrPvalFiveTwenty` | `$p_{correlation} < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions, neurons) Spearman correlation p-value: 5 vs 20 deg spheres |
 | `\statSuppSizeControlRatioTenTwenty` | `1.00` | 0.99682570846561 | notebook | Preferred depth median ratio: 10 vs 20 deg spheres |
-| `\statSuppSizeControlRatioPvalTenTwenty` | `$p_{ratio} = 0.951$` | 0.9507 | notebook | Bootstrap p-value for ratio: 10 vs 20 deg spheres |
+| `\statSuppSizeControlRatioPvalTenTwenty` | `$p_{ratio} = 0.872$` | 0.8721 | notebook | Hierarchical bootstrap (sessions, neurons) p-value for ratio: 10 vs 20 deg spheres |
 | `\statSuppSizeControlCorrRTenTwenty` | `$r = 0.766$` | 0.7659021899666625 | notebook | Spearman correlation r: 10 vs 20 deg spheres |
-| `\statSuppSizeControlCorrPvalTenTwenty` | `$p_{correlation} < 0.0001$` | 8.359022898284035e-62 | notebook | Spearman correlation p-value: 10 vs 20 deg spheres |
+| `\statSuppSizeControlCorrPvalTenTwenty` | `$p_{correlation} < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions, neurons) Spearman correlation p-value: 10 vs 20 deg spheres |
 
 Source notebook: `figsupp5_rsof.ipynb` (notebook, generated 2026-11-18T13:18:24)
 
