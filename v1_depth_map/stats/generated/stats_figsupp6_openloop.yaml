@@ -1,0 +1,56 @@
+_meta:
+  notebook: figsupp6_openloop
+  figure: supp
+  generated_at: '2026-11-27T13:29:24'
+  source: notebook
+metrics:
+  rs_corr_5depths_mean:
+    raw: -0.02283104210494775
+    formatted: $r = -0.02$
+    latex_macro: statSuppOpenloopRSCorrFiveDepthsMean
+    description: Mean across sessions of the Pearson r between actual and virtual
+      running speed, open-loop sessions with 5 virtual depths (Fig S6C)
+  rs_corr_5depths_range:
+    raw:
+    - -0.2573982991575298
+    - 0.1085856205736677
+    formatted: $-0.26$ to $0.11$
+    latex_macro: statSuppOpenloopRSCorrFiveDepthsRange
+    description: Range across sessions of the Pearson r between actual and virtual
+      running speed, open-loop sessions with 5 virtual depths (Fig S6C)
+  rs_corr_5depths_n_sessions:
+    raw: 7
+    formatted: '7'
+    latex_macro: statSuppOpenloopRSCorrFiveDepthsSessions
+    description: Number of open-loop sessions with 5 virtual depths (Fig S6C)
+  rs_corr_5depths_n_mice:
+    raw: 2
+    formatted: '2'
+    latex_macro: statSuppOpenloopRSCorrFiveDepthsMice
+    description: Number of mice with open-loop sessions with 5 virtual depths (Fig
+      S6C)
+  rs_corr_8depths_mean:
+    raw: 0.014247784057185268
+    formatted: $r = 0.01$
+    latex_macro: statSuppOpenloopRSCorrEightDepthsMean
+    description: Mean across sessions of the Pearson r between actual and virtual
+      running speed, open-loop sessions with 8 virtual depths (Fig S6D)
+  rs_corr_8depths_range:
+    raw:
+    - -0.1690714551848407
+    - 0.1655519939343435
+    formatted: $-0.17$ to $0.17$
+    latex_macro: statSuppOpenloopRSCorrEightDepthsRange
+    description: Range across sessions of the Pearson r between actual and virtual
+      running speed, open-loop sessions with 8 virtual depths (Fig S6D)
+  rs_corr_8depths_n_sessions:
+    raw: 29
+    formatted: '29'
+    latex_macro: statSuppOpenloopRSCorrEightDepthsSessions
+    description: Number of open-loop sessions with 8 virtual depths (Fig S6D)
+  rs_corr_8depths_n_mice:
+    raw: 5
+    formatted: '5'
+    latex_macro: statSuppOpenloopRSCorrEightDepthsMice
+    description: Number of mice with open-loop sessions with 8 virtual depths (Fig
+      S6D)

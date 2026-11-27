@@ -1,12 +1,12 @@
 # Manuscript Statistics Manifest (Audit Dashboard)
 
-*Compiled from figure notebook outputs at 2026-11-27 11:32:14.*
+*Compiled from figure notebook outputs at 2026-11-27 13:29:26.*
 
 This document is compiled directly from statistics generated inside the figure notebooks.
 Because each number is written by the exact code cell that generates the corresponding figure panel,
 these values cannot drift out of sync with the figures.
 
-> ✅ All 291 values were written by a notebook run.
+> ✅ All 299 values were written by a notebook run.
 
 ---
 
@@ -279,6 +279,19 @@ Source notebook: `figsupp5_rsof.ipynb` (notebook, generated 2026-11-18T13:18:24)
 | `\statSuppRSOFCorrRSDepthBinTwoPval` | `$p < 0.0001$` | 0.0 | notebook | P-value of correlation (OF 10-100 deg/s) |
 | `\statSuppRSOFCorrRSDepthBinThreeR` | `$r = 0.361$` | 0.3606019098035661 | notebook | Correlation between preferred depth and running speed (OF 100-1000 deg/s) |
 | `\statSuppRSOFCorrRSDepthBinThreePval` | `$p < 0.0001$` | 0.0 | notebook | P-value of correlation (OF 100-1000 deg/s) |
+
+Source notebook: `figsupp6_openloop.ipynb` (notebook, generated 2026-11-27T13:29:24)
+
+| Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
+| :--- | :---: | :---: | :---: | :--- |
+| `\statSuppOpenloopRSCorrFiveDepthsMean` | `$r = -0.02$` | -0.02283104210494775 | notebook | Mean across sessions of the Pearson r between actual and virtual running speed, open-loop sessions with 5 virtual depths (Fig S6C) |
+| `\statSuppOpenloopRSCorrFiveDepthsRange` | `$-0.26$ to $0.11$` | [-0.2573982991575298, 0.1085856205736677] | notebook | Range across sessions of the Pearson r between actual and virtual running speed, open-loop sessions with 5 virtual depths (Fig S6C) |
+| `\statSuppOpenloopRSCorrFiveDepthsSessions` | `7` | 7 | notebook | Number of open-loop sessions with 5 virtual depths (Fig S6C) |
+| `\statSuppOpenloopRSCorrFiveDepthsMice` | `2` | 2 | notebook | Number of mice with open-loop sessions with 5 virtual depths (Fig S6C) |
+| `\statSuppOpenloopRSCorrEightDepthsMean` | `$r = 0.01$` | 0.014247784057185268 | notebook | Mean across sessions of the Pearson r between actual and virtual running speed, open-loop sessions with 8 virtual depths (Fig S6D) |
+| `\statSuppOpenloopRSCorrEightDepthsRange` | `$-0.17$ to $0.17$` | [-0.1690714551848407, 0.1655519939343435] | notebook | Range across sessions of the Pearson r between actual and virtual running speed, open-loop sessions with 8 virtual depths (Fig S6D) |
+| `\statSuppOpenloopRSCorrEightDepthsSessions` | `29` | 29 | notebook | Number of open-loop sessions with 8 virtual depths (Fig S6D) |
+| `\statSuppOpenloopRSCorrEightDepthsMice` | `5` | 5 | notebook | Number of mice with open-loop sessions with 8 virtual depths (Fig S6D) |
 
 Source notebook: `figsupp7_simulation_control.ipynb` (notebook, generated 2026-11-18T13:19:27)
 
