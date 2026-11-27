@@ -5,6 +5,8 @@ Constructs:
 
 Provides dedicated tables for:
   - closed loop
+  - size control
+  - eye tracking
   - treadmill (motorized wheel)
   - openloop
   - sftf (drifting gratings)
@@ -14,6 +16,11 @@ Provides dedicated tables for:
 Every number is reloaded from data:
   - closed loop / open loop / SF/TF: the cached population files of Fig 1, Fig 2 and
     Fig S10 under the figures READ_ROOT (iscell only);
+  - size control: the three sessions of Fig S4, neurons counted as `iscell` of the
+    suite2p ROIs (`anatomical_only=3`), as the Fig S4 notebook loads them;
+  - eye tracking: the closed loop sessions of the two mice with camera extrinsics
+    (`eye_tracking_cache.get_eye_tracking_sessions`, the sessions of Fig S2 I-L), with
+    the neurons recorded in those sessions (same counts as the closed loop row);
   - treadmill / multi-day / multi-depth: sessions from `revisions.revision_sessions`,
     neurons counted as curated cells (`iscell` of the annotated suite2p ROIs);
   - sex: flexilims mouse entities. Indicator and genotype follow the colony prefix.
@@ -57,12 +64,35 @@ LINES = {
 
 EXPERIMENT_LABELS = {
     "closed_loop": "Closed loop",
+    "size_control": "Size control",
+    "eye_tracking": "Eye tracking",
     "treadmill": "Treadmill (motorized)",
     "openloop": "Open loop",
     "sftf": "SF/TF (drifting gratings)",
     "multiday": "Multi-day tracking",
     "multidepth": "Multi-depth RF",
 }
+
+# Short column headers of the cross-experiment matrix (Table 3)
+MATRIX_HEADERS = {
+    "closed_loop": "Closed Loop",
+    "size_control": "Size Control",
+    "eye_tracking": "Eye Tracking",
+    "treadmill": "Treadmill",
+    "openloop": "Open Loop",
+    "sftf": "SF/TF",
+    "multiday": "Multi-day",
+    "multidepth": "Multi-depth",
+}
+
+# Sessions of the stimulus size control (Fig S4), same list as `figsupp4_size_control` and
+# `batch_analysis/batch_size_control/size_control_all_sessions.py`. They are not in the
+# closed loop session list of Fig 1.
+SIZE_CONTROL_SESSIONS = [
+    "PZAH10.2d_S20230822",
+    "PZAH10.2f_S20230815",
+    "PZAH10.2f_S20230907",
+]
 
 # Spelled-out counts for numbers that start a sentence
 _NUMBER_WORDS = {
@@ -153,6 +183,50 @@ def count_revision_neurons(flm_sess_rev) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def count_size_control_neurons(flm_sess_orig) -> pd.DataFrame:
+    """Cells (`iscell`) per size control session (Fig S4)."""
+    rows = []
+    for sess in SIZE_CONTROL_SESSIONS:
+        suite2p_ds = flz.get_datasets(
+            origin_name=sess,
+            dataset_type="suite2p_rois",
+            filter_datasets={"anatomical_only": 3},
+            flexilims_session=flm_sess_orig,
+            allow_multiple=False,
+        )
+        is_cell = s2p_io.load_is_cell(suite2p_ds.path_full)
+        rows.append(
+            {
+                "session": sess,
+                "experiment_key": "size_control",
+                "neurons": int(np.sum(is_cell)),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+def count_eye_tracking_neurons(
+    closed_loop_counts: pd.DataFrame, flm_sess_orig
+) -> pd.DataFrame:
+    """Neurons recorded in the eye tracking sessions (Fig S2 I-L).
+
+    These are closed loop sessions, so the counts are those of the closed loop row. The
+    eye panels themselves use no neural data.
+    """
+    # Imported here: it pulls in the eye tracking analysis dependencies
+    from v1_depth_map.figure_utils.eye_tracking_cache import get_eye_tracking_sessions
+
+    sessions = get_eye_tracking_sessions(flm_sess_orig)
+    missing = set(sessions) - set(closed_loop_counts["session"])
+    if missing:
+        raise ValueError(
+            f"Eye tracking sessions not in the closed loop data: {sorted(missing)}"
+        )
+    counts = closed_loop_counts[closed_loop_counts["session"].isin(sessions)].copy()
+    counts["experiment_key"] = "eye_tracking"
+    return counts
+
+
 def _count_cached(df: pd.DataFrame, exp_key: str) -> pd.DataFrame:
     if "iscell" in df.columns:
         df = df[df["iscell"] == 1]
@@ -162,12 +236,17 @@ def _count_cached(df: pd.DataFrame, exp_key: str) -> pd.DataFrame:
 
 
 def load_datasets(read_root: Path, flexilims_sessions: Dict[str, Any]) -> pd.DataFrame:
-    """Per-session neuron counts across all 6 experiments, with mouse metadata."""
+    """Per-session neuron counts across all experiments, with mouse metadata."""
+    # Closed loop (Fig 1)
+    closed_loop = _count_cached(
+        pd.read_pickle(read_root / "fig1/neurons_df_all.pickle"), "closed_loop"
+    )
     counts = [
-        # Closed loop (Fig 1)
-        _count_cached(
-            pd.read_pickle(read_root / "fig1/neurons_df_all.pickle"), "closed_loop"
-        ),
+        closed_loop,
+        # Size control (Fig S4)
+        count_size_control_neurons(flexilims_sessions["Original"]),
+        # Eye tracking (Fig S2 I-L), a subset of the closed loop sessions
+        count_eye_tracking_neurons(closed_loop, flexilims_sessions["Original"]),
         # Open loop (Fig 2)
         _count_cached(
             pd.read_pickle(read_root / "fig2/results_all_rsof_openloop.pickle"),
@@ -344,7 +423,17 @@ def generate_latex_matrix(df_mat: pd.DataFrame, use_booktabs: bool = False) -> s
         r"\label{tab:methods_mouse_matrix}",
         rf"\begin{{tabular*}}{{\textwidth}}{{{cols}}}",
         top_rule,
-        r"\textbf{Mouse} & \textbf{Indicator} & \textbf{Sex} & \textbf{Closed Loop} & \textbf{Treadmill} & \textbf{Open Loop} & \textbf{SF/TF} & \textbf{Multi-day} & \textbf{Multi-depth} & \textbf{Total Sessions} \\",
+        " & ".join(
+            rf"\textbf{{{h}}}"
+            for h in [
+                "Mouse",
+                "Indicator",
+                "Sex",
+                *[MATRIX_HEADERS[k] for k in EXPERIMENT_LABELS],
+                "Total Sessions",
+            ]
+        )
+        + r" \\",
     ]
     lines = [line for line in lines if line]
 
@@ -418,6 +507,16 @@ def export_dataset_table_stats(
             "closed_loop",
             "ClosedLoop",
             "closed loop experiments (Table S1)",
+        ),
+        "Size control": (
+            "size_control",
+            "SizeControl",
+            "size control experiments (Table S1)",
+        ),
+        "Eye tracking": (
+            "eye_tracking",
+            "EyeTracking",
+            "eye tracking experiments (Table S1)",
         ),
         "Treadmill (motorized)": (
             "motorized_wheel",

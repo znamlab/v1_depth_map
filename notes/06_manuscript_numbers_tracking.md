@@ -134,7 +134,7 @@ The main text (L269) quotes the Holm-corrected p-values as "$p$", rounded to 3 d
 
 The total number of animals (L515) is exported by `methods_dataset_tables` (`\statTableSOneTotalMice`, 12): see Section 3.
 
-Table S1 (L527-532). Every cell is exported by `methods_dataset_tables` (since 2026-11-19): `\statTableSOne<Row>{Mice,Sex,Indicators,Sessions,Neurons}` with `<Row>` = `ClosedLoop`, `Motorized`, `OpenLoop`, `Gratings`, `Multiday`, `Multidepth`. `Sex` and `Indicators` are the cell text (e.g. "1M, 6F", "GCaMP6f (6), GCaMP6s (1)"; indicators sorted by mouse count, then name). All 30 cells match the `.tex` on 2026-11-19. Mice, sex and sessions also agree with the figure metrics (`\statFigOneTotalMice`/`MaleMice`/`FemaleMice`/`TotalSessions`, `\statFigTwoOpenLoopMice`/`Sessions`, `\statFigThreePolarMice`/`Sessions`, `\statRevGratMice`/`Sessions`, `\statFigOneMultidayMice`/`Sessions`), and the closed loop indicators with `\statSuppDepthPopSixfMice` / `SixsMice` (6 / 1).
+Table S1 (L527-532). Every cell is exported by `methods_dataset_tables` (since 2026-11-19): `\statTableSOne<Row>{Mice,Sex,Indicators,Sessions,Neurons}` with `<Row>` = `ClosedLoop`, `Motorized`, `OpenLoop`, `Gratings`, `Multiday`, `Multidepth`, plus `SizeControl` and `EyeTracking` (added 2026-11-27, not in the `.tex` yet). `Sex` and `Indicators` are the cell text (e.g. "1M, 6F", "GCaMP6f (6), GCaMP6s (1)"; indicators sorted by mouse count, then name). The 30 cells of the six rows in the `.tex` match it on 2026-11-19. Mice, sex and sessions also agree with the figure metrics (`\statFigOneTotalMice`/`MaleMice`/`FemaleMice`/`TotalSessions`, `\statFigTwoOpenLoopMice`/`Sessions`, `\statFigThreePolarMice`/`Sessions`, `\statRevGratMice`/`Sessions`, `\statFigOneMultidayMice`/`Sessions`), and the closed loop indicators with `\statSuppDepthPopSixfMice` / `SixsMice` (6 / 1).
 
 | Line | Experiment | Mice | Sex | Sessions | Neurons in paper | Neurons in stats | Macros | Status |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -144,8 +144,10 @@ Table S1 (L527-532). Every cell is exported by `methods_dataset_tables` (since 2
 | L530 | Drifting gratings | 2 | 2F | 6 | 3,012 | 3,012 | `\statTableSOneGratingsNeurons`; `\statRevGratMice`, `Sessions`, `Neurons` | 🟢 |
 | L531 | Multi-day tracking | 4 | 3M, 1F | 19 | 11,518 | 11,518 | `\statTableSOneMultidayNeurons`; `\statFigOneMultidayMice`/`Sessions` | 🟢 |
 | L532 | Multi-depth RF | 4 | 3M, 1F | 5 | 3,799 | 3,799 | `\statTableSOneMultidepthNeurons`; `\statFigFourPopMice`/`Sessions` | 🟢 |
+| new | Size control | 2 | 2F | 3 | not in `.tex` yet | 1,441 | `\statTableSOneSizeControl{Mice,Sex,Indicators,Sessions,Neurons}`; `\statSuppSizeControlMice`/`Sessions` | 🟡 exported on 2026-11-27, row to add to the `.tex`. Indicators: GCaMP6f (2). Neurons are `iscell` per session (378 + 541 + 522); the sessions are not in the closed loop list |
+| new | Eye tracking | 2 | 1M, 1F | 16 | not in `.tex` yet | 18,625 | `\statTableSOneEyeTracking{Mice,Sex,Indicators,Sessions,Neurons}`; `\statSuppEyeMice`/`Sessions` | 🟡 exported on 2026-11-27, row to add to the `.tex`. Indicators: GCaMP6f (1), GCaMP6s (1). The 16 sessions (9 PZAG3.4f, 7 PZAH6.4b) are closed loop sessions, so the neurons (14,380 + 4,245) are a subset of the closed loop row and are not added to the total; the eye panels use no neural data |
 
-The table has no total row. If one is added, it should read 77,827 (`\statTableSOneTotalRecordedNeurons`).
+The table has no total row. If one is added, it should read 79,268 (`\statTableSOneTotalRecordedNeurons`): the 77,827 of the six rows in the `.tex` plus the 1,441 size control neurons.
 
 ---
 
@@ -191,7 +193,7 @@ Values and descriptions are in [MANUSCRIPT_STATS.md](../v1_depth_map/stats/MANUS
 | `figsupp8_multidepth_receptive_fields` (9) | `\statSuppEightSigRF{Sessions,Median}{Single,Multi}`, `SigRFNeuronsTotal`, `SigRFSigNeuronsTotal`, `SigRFMiceTotal`, `PeakDepthMedianRatio`, `PeakDepthRatioIQR` | `SigRFMiceTotal` (11) is the Fig S8 mouse count; the Animals sentence uses `\statTableSOneTotalMice` (12, Section 3) |
 | `figsupp9_v1_depth_map` (3) | `\statSuppNineAPCorrR`, `APCorrPval`, `APCorrCI` | The commented-out sentence that cited the AP correlation is no longer in the `.tex`; p is a hierarchical bootstrap since 2026-11-18 |
 | `figsupp10_gratings` (44) | `DepthNeurons`, `RsofThreshold`, `RsofNeurons`, `PctDepth`, `SftfNeurons`, `PctSftf`, `PctBoth`, `PctBothExpected`, `OverlapOR`, `DsiDiff`; uncorrected `{SpeedDepth,TfDepth,SfDepth,SfOf}P`; `SfRs{N,Rho,P,PHolm}`; `SpeedCurves{Tf,Sf}{Sessions,Mice}`; `{Tf,Sf}Shift{Depth,Other}{CiLow,CiHigh,N,PZero,POne}`; `SfShift{Depth,Other}Median` (all prefixed `\statRevGrat`) | `DepthNeurons` (693) is implicit in L269 "more than half" |
-| `methods_dataset_tables` (3) | `\statTableSOneTotalRecordedNeurons`, `\statTableSOneEmxMice`, `\statTableSOneGsixsMice` | 77,827 neurons, Table S1 has no total row. The line counts (7, 5) match the literals at L515 (the total, 12, is matched in Section 3) |
+| `methods_dataset_tables` (3) | `\statTableSOneTotalRecordedNeurons`, `\statTableSOneEmxMice`, `\statTableSOneGsixsMice` | 79,268 neurons (77,827 before the size control row, 2026-11-27), Table S1 has no total row. The line counts (7, 5) match the literals at L515 (the total, 12, is matched in Section 3) |
 
 ---
 

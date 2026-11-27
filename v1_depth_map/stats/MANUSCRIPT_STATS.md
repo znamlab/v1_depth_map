@@ -1,12 +1,12 @@
 # Manuscript Statistics Manifest (Audit Dashboard)
 
-*Compiled from figure notebook outputs at 2026-11-19 10:05:58.*
+*Compiled from figure notebook outputs at 2026-11-27 11:32:14.*
 
 This document is compiled directly from statistics generated inside the figure notebooks.
 Because each number is written by the exact code cell that generates the corresponding figure panel,
 these values cannot drift out of sync with the figures.
 
-> ✅ All 281 values were written by a notebook run.
+> ✅ All 291 values were written by a notebook run.
 
 ---
 
@@ -336,7 +336,7 @@ Source notebook: `figsupp9_v1_depth_map.ipynb` (notebook, generated 2026-11-18T1
 | `\statSuppNineAPCorrCI` | `$[-0.227, -0.073]$` | [-0.22747305716101646, -0.0732883049497649] | notebook | 95% CI of the AP correlation, hierarchical bootstrap (mice, sessions, neurons) |
 | `\statSuppNineAPCorrPval` | `$p = 0.0003$` | 0.0003 | notebook | p-value of correlation between preferred depth and anterior-posterior location in V1, two-sided hierarchical bootstrap (mice, sessions, neurons) |
 
-Source notebook: `methods_dataset_tables.ipynb` (notebook, generated 2026-11-19T10:05:57)
+Source notebook: `methods_dataset_tables.ipynb` (notebook, generated 2026-11-27T11:02:57)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -345,6 +345,16 @@ Source notebook: `methods_dataset_tables.ipynb` (notebook, generated 2026-11-19T
 | `\statTableSOneClosedLoopSessions` | `84` | 84 | notebook | Imaging sessions in closed loop experiments (Table S1) |
 | `\statTableSOneClosedLoopSex` | `1M, 6F` | 1M, 6F | notebook | Sex of the mice in closed loop experiments (Table S1) |
 | `\statTableSOneClosedLoopIndicators` | `GCaMP6f (6), GCaMP6s (1)` | GCaMP6f (6), GCaMP6s (1) | notebook | Calcium indicators (number of mice) in closed loop experiments (Table S1) |
+| `\statTableSOneSizeControlNeurons` | `1,441` | 1441 | notebook | Total recorded neurons in size control experiments (Table S1) |
+| `\statTableSOneSizeControlMice` | `2` | 2 | notebook | Mice in size control experiments (Table S1) |
+| `\statTableSOneSizeControlSessions` | `3` | 3 | notebook | Imaging sessions in size control experiments (Table S1) |
+| `\statTableSOneSizeControlSex` | `2F` | 2F | notebook | Sex of the mice in size control experiments (Table S1) |
+| `\statTableSOneSizeControlIndicators` | `GCaMP6f (2)` | GCaMP6f (2) | notebook | Calcium indicators (number of mice) in size control experiments (Table S1) |
+| `\statTableSOneEyeTrackingNeurons` | `18,625` | 18625 | notebook | Total recorded neurons in eye tracking experiments (Table S1) |
+| `\statTableSOneEyeTrackingMice` | `2` | 2 | notebook | Mice in eye tracking experiments (Table S1) |
+| `\statTableSOneEyeTrackingSessions` | `16` | 16 | notebook | Imaging sessions in eye tracking experiments (Table S1) |
+| `\statTableSOneEyeTrackingSex` | `1M, 1F` | 1M, 1F | notebook | Sex of the mice in eye tracking experiments (Table S1) |
+| `\statTableSOneEyeTrackingIndicators` | `GCaMP6f (1), GCaMP6s (1)` | GCaMP6f (1), GCaMP6s (1) | notebook | Calcium indicators (number of mice) in eye tracking experiments (Table S1) |
 | `\statTableSOneMotorizedNeurons` | `2,573` | 2573 | notebook | Total recorded neurons in motorized wheel experiments (Table S1) |
 | `\statTableSOneMotorizedMice` | `4` | 4 | notebook | Mice in motorized wheel experiments (Table S1) |
 | `\statTableSOneMotorizedSessions` | `4` | 4 | notebook | Imaging sessions in motorized wheel experiments (Table S1) |
@@ -374,7 +384,7 @@ Source notebook: `methods_dataset_tables.ipynb` (notebook, generated 2026-11-19T
 | `\statTableSOneTotalMiceWord` | `Twelve` | 12 | notebook | Total mice, spelled out to start the Animals sentence |
 | `\statTableSOneEmxMice` | `7` | 7 | notebook | Mice of the Emx1-Cre x Ai95D line (GCaMP6f), all experiments |
 | `\statTableSOneGsixsMice` | `5` | 5 | notebook | Mice of the CamKII-tTA x TRE-GCaMP6s (G6s2) line (GCaMP6s), all experiments |
-| `\statTableSOneTotalRecordedNeurons` | `77,827` | 77827 | notebook | Total unique recorded neurons across all experiments (Table S1) |
+| `\statTableSOneTotalRecordedNeurons` | `79,268` | 79268 | notebook | Total unique recorded neurons across all experiments (Table S1) |
 
 ---
 
