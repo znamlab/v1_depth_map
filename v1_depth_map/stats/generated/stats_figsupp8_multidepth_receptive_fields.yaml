@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp8_multidepth_receptive_fields
   figure: supp
-  generated_at: '2026-11-18T10:17:25'
+  generated_at: '2026-11-27T11:28:41'
   source: notebook
 metrics:
   rf_corr_n_neurons:

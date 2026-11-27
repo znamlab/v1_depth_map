@@ -1,7 +1,7 @@
 _meta:
   notebook: figure3_depth_cells
   figure: fig3
-  generated_at: '2026-11-18T10:50:38'
+  generated_at: '2026-11-27T11:32:10'
   source: notebook
 metrics:
   motorized_depth_tuned_neurons:
