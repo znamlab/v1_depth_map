@@ -13,7 +13,7 @@ authors = [
     { name = "Petr Znamenskiy" },
 ]
 urls = { Homepage = "https://github.com/znamlab/v1_depth_map" }
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 dependencies = [
     "numpy",
     "pandas<3",
@@ -28,6 +28,7 @@ dependencies = [
     "roifile",
     "pyarrow",
     "fastparquet",
+    "opencv-python",
     "wayla @ git+ssh://git@github.com/znamlab/wayla.git",
     "flexiznam @ git+ssh://git@github.com/znamlab/flexiznam.git",
     "znamutils @ git+ssh://git@github.com/znamlab/znamutils.git",

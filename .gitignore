@@ -21,6 +21,8 @@ dist/
 # panel A schematic of fig_reviewer_gratings (vector, and its raster preview)
 !v1_depth_map/figures/schematic_gratings.pdf
 !v1_depth_map/figures/schematic_gratings.png
+# schematic panels drawn into the figures (tracked, unlike generated figures)
+!v1_depth_map/figures/schematics/*
 *.pickle
 .venv/
 antigravity_output/
