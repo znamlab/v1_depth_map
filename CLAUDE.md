@@ -37,7 +37,8 @@ cortex" (Znamenskiy lab, Crick), currently in revision for *Science*.
   excluded from codespell in `.pre-commit-config.yaml`.
 - Run all figure notebooks with memory supervision, then compile stats:
   `python run_figures_pipeline.py [--notebooks NAME.ipynb] [--timeout S]`. Executed copies are
-  discarded; status goes to `FIGURES_README.md`.
+  discarded; status goes to `<analysis root>/FIGURES_README.md` (next to the caches, not in the
+  repository; `--status-file` to write it elsewhere).
 - Compile manuscript stats: `python -m v1_depth_map.stats.build_manuscript_stats [--check]`.
 
 ## Layout
