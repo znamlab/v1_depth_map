@@ -21,7 +21,7 @@ Every number is reloaded from data:
   - eye tracking: the closed loop sessions of the two mice with camera extrinsics
     (`eye_tracking_cache.get_eye_tracking_sessions`, the sessions of Fig S2 I-L), with
     the neurons recorded in those sessions (same counts as the closed loop row);
-  - treadmill / multi-day / multi-depth: sessions from `revisions.revision_sessions`,
+  - treadmill / multi-day / multi-depth: sessions from `v1_depth_map.revision_sessions`,
     neurons counted as curated cells (`iscell` of the annotated suite2p ROIs);
   - sex: flexilims mouse entities. Indicator and genotype follow the colony prefix.
 
@@ -38,8 +38,8 @@ import pandas as pd
 
 import flexiznam as flz
 from cottage_analysis.io_module import suite2p as s2p_io
-from v1_depth_map.revisions.revision_sessions import sessions as REVISION_SESSIONS
-from v1_depth_map.revisions.revision_sessions import (
+from v1_depth_map.revision_sessions import sessions as REVISION_SESSIONS
+from v1_depth_map.revision_sessions import (
     EXCLUDED_SESSIONS as NOT_V1_SESSIONS,
 )
 

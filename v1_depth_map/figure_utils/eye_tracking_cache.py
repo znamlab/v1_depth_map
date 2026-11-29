@@ -1,6 +1,10 @@
 """Build the eye-tracking caches read by `figures/figsupp2_speed.ipynb` (Fig. S2 eye panels).
 
-The two pickles live in `<processed>/<project>/Analysis/eye_tracking/`:
+The two pickles are notebook caches and live in `<analysis>/eye_tracking/`, where
+`<analysis>` is the analysis root of `v1_depth_map.paths.get_analysis_root` (deleting it and
+reloading rebuilds them). When they are missing there, `load_eye_tracking_cache` reads the
+copies at the legacy location `<processed>/<project>/Analysis/eye_tracking/` if present, and
+never writes there:
 
 - `all_data.pkl`: one row per right-eye camera frame for every eye-tracking session,
   concatenated with a fresh RangeIndex. Columns are the wayla ellipse fits (centre, radii,
@@ -39,6 +43,7 @@ import pandas as pd
 from cottage_analysis.summary_analysis import get_session_list
 
 from v1_depth_map.batch_analysis.eye_tracking.analysis import get_data
+from v1_depth_map.paths import get_analysis_root
 
 PROJECT = "hey2_3d-vision_foodres_20220101"
 # Only these two mice have camera extrinsics (see `analysis.CALIBRATION_SESSION`)
@@ -52,10 +57,19 @@ PROTOCOL = "SpheresPermTubeReward"
 FILT_WINDOW = 3
 ALL_DATA_FILE = "all_data.pkl"
 EXAMPLE_DLC_FILE = "example_dlc_res.pkl"
+CACHE_SUBDIR = "eye_tracking"
 
 
 def get_cache_folder(flexilims_session, project=PROJECT):
-    """Folder holding the eye-tracking caches: `<processed>/<project>/Analysis/eye_tracking`."""
+    """Folder holding the eye-tracking caches: `<analysis root>/eye_tracking`.
+
+    `project` is unused and kept for backward compatibility.
+    """
+    return get_analysis_root(flexilims_session) / CACHE_SUBDIR
+
+
+def get_legacy_cache_folder(flexilims_session, project=PROJECT):
+    """Legacy (read-only) cache folder: `<processed>/<project>/Analysis/eye_tracking`."""
     processed = flz.get_data_root(
         "processed", project=project, flexilims_session=flexilims_session
     )
@@ -253,6 +267,10 @@ def load_eye_tracking_cache(
 ):
     """Read the eye-tracking caches, rebuilding them first if `reload` or missing.
 
+    With the default `output_dir`, caches missing from `get_cache_folder` are read
+    from `get_legacy_cache_folder` if both files are there. Rebuilt caches are always
+    written to `output_dir` (default `get_cache_folder`), never to the legacy folder.
+
     Args:
         flexilims_session (flexilims.Session): session of `project`.
         project (str, optional): project name. Defaults to `PROJECT`.
@@ -264,10 +282,17 @@ def load_eye_tracking_cache(
         pd.DataFrame: all_data.
         pd.DataFrame: example_dlc_res.
     """
-    if output_dir is None:
+    default_dir = output_dir is None
+    if default_dir:
         output_dir = get_cache_folder(flexilims_session, project=project)
     output_dir = Path(output_dir)
     files = [output_dir / ALL_DATA_FILE, output_dir / EXAMPLE_DLC_FILE]
+    if default_dir and not reload and not all(f.exists() for f in files):
+        legacy_dir = get_legacy_cache_folder(flexilims_session, project=project)
+        legacy_files = [legacy_dir / ALL_DATA_FILE, legacy_dir / EXAMPLE_DLC_FILE]
+        if all(f.exists() for f in legacy_files):
+            print(f"Reading eye-tracking caches from legacy folder {legacy_dir}")
+            files = legacy_files
     if reload or not all(f.exists() for f in files):
         return build_eye_tracking_cache(
             flexilims_session, output_dir, project=project, sessions=sessions
