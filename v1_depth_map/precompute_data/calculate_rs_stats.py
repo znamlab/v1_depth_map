@@ -1,6 +1,6 @@
 import flexiznam as flz
 from cottage_analysis.summary_analysis import get_session_list, rs_stats
-from v1_depth_map.paths import get_figures_roots
+from v1_depth_map.paths import get_figures_roots, per_session_cache_kwargs
 import warnings
 
 warnings.filterwarnings("ignore", category=DeprecationWarning)
@@ -44,6 +44,7 @@ results_all = rs_stats.get_rs_stats_all_sessions(
     # Delete a session's rs_stats.pkl to recompute it
     overwrite=False,
     filter_datasets=FILTER_DATASETS,
+    **per_session_cache_kwargs(rs_stats.get_rs_stats_all_sessions, flexilims_session),
 )
 
 _, SAVE_ROOT = get_figures_roots(flexilims_session, fig_subdir="supp")

@@ -35,7 +35,7 @@ import flexiznam as flz
 
 from cottage_analysis.analysis import treadmill
 from cottage_analysis.analysis.spheres import spheres
-from v1_depth_map.revisions.revision_sessions import sessions
+from v1_depth_map.revision_sessions import sessions
 
 PROJECT = "colasa_3d-vision_revisions"
 DECAY_TAU = 2  # matches figsupp7_simulation_control.ipynb's TDECAY
