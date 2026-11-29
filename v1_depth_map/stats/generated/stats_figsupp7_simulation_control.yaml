@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp7_simulation_control
   figure: supp
-  generated_at: '2026-11-29T07:19:19'
+  generated_at: '2026-11-29T16:41:17'
   source: notebook
 metrics:
   simul_free_n_neurons:

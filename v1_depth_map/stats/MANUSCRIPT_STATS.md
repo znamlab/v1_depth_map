@@ -1,6 +1,6 @@
 # Manuscript Statistics Manifest (Audit Dashboard)
 
-*Compiled from figure notebook outputs at 2026-11-29 09:23:51.*
+*Compiled from figure notebook outputs at 2026-11-29 17:25:04.*
 
 This document is compiled directly from statistics generated inside the figure notebooks.
 Because each number is written by the exact code cell that generates the corresponding figure panel,
@@ -12,7 +12,7 @@ these values cannot drift out of sync with the figures.
 
 ## Figure 1: Virtual Depth Selectivity & Experience Independence
 
-Source notebook: `figure1_depth_selectivity.ipynb` (notebook, generated 2026-11-29T07:26:54)
+Source notebook: `figure1_depth_selectivity.ipynb` (notebook, generated 2026-11-29T16:49:13)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -34,7 +34,7 @@ Source notebook: `figure1_depth_selectivity.ipynb` (notebook, generated 2026-11-
 
 ## Figure 2: Visuomotor Integration Models & Open-Loop Replay
 
-Source notebook: `figure2_openloop.ipynb` (notebook, generated 2026-11-29T09:11:56)
+Source notebook: `figure2_openloop.ipynb` (notebook, generated 2026-11-29T17:08:20)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -59,7 +59,7 @@ Source notebook: `figure2_openloop.ipynb` (notebook, generated 2026-11-29T09:11:
 | `\statFigTwoDecoderErrDiffPval` | `$p = 0.0017$` | 0.0017 | notebook | Hierarchical bootstrap p-value (mice, sessions) of open minus closed loop decoding error |
 | `\statFigTwoDecoderErrClosedLowerN` | `31` | 31 | notebook | Sessions with lower decoding error in closed than open loop (Fig 2K) |
 
-Source notebook: `figure2_rsof_integration.ipynb` (notebook, generated 2026-11-29T09:12:50)
+Source notebook: `figure2_rsof_integration.ipynb` (notebook, generated 2026-11-29T17:09:18)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -81,7 +81,7 @@ Source notebook: `figure2_rsof_integration.ipynb` (notebook, generated 2026-11-2
 
 ## Figure 3: Motorized Wheel & Visuomotor Gain Modulation
 
-Source notebook: `figure3_depth_cells.ipynb` (notebook, generated 2026-11-29T09:15:01)
+Source notebook: `figure3_depth_cells.ipynb` (notebook, generated 2026-11-29T17:15:27)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -113,7 +113,7 @@ Source notebook: `figure3_depth_cells.ipynb` (notebook, generated 2026-11-29T09:
 
 ## Figure 4: Three-Dimensional Receptive Fields
 
-Source notebook: `figure4_receptive_fields.ipynb` (notebook, generated 2026-11-29T09:23:24)
+Source notebook: `figure4_receptive_fields.ipynb` (notebook, generated 2026-11-29T17:23:52)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -129,7 +129,7 @@ Source notebook: `figure4_receptive_fields.ipynb` (notebook, generated 2026-11-2
 
 ## Supplementary Figures & Methods: Controls & Experimental Specs
 
-Source notebook: `figsupp10_gratings.ipynb` (notebook, generated 2026-11-29T07:10:46)
+Source notebook: `figsupp10_gratings.ipynb` (notebook, generated 2026-11-29T17:13:06)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -207,7 +207,7 @@ Source notebook: `figsupp10_gratings.ipynb` (notebook, generated 2026-11-29T07:1
 | `\statRevGratTfShiftDepthPOne` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions) p vs 1 (shift proportional to running speed), TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
 | `\statRevGratTfShiftDepthN` | `218` | 218 | notebook | Neurons, TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
 
-Source notebook: `figsupp1_vis_stim_sync.ipynb` (notebook, generated 2026-11-29T07:13:09)
+Source notebook: `figsupp1_vis_stim_sync.ipynb` (notebook, generated 2026-11-29T16:36:27)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -215,14 +215,14 @@ Source notebook: `figsupp1_vis_stim_sync.ipynb` (notebook, generated 2026-11-29T
 | `\statSuppFrameRate` | `$127 \pm 2~\mathrm{Hz}$` | 127.03871492644178 | notebook | Average effective display refresh rate across sessions (2-colour photodiode cohort) |
 | `\statSuppFrameTargetPct` | `$91.5 \pm 0.9\%$` | 91.46000966969683 | notebook | Percentage of frames displayed at full nominal 144 Hz rate (2-colour photodiode cohort) |
 
-Source notebook: `figsupp2_speed.ipynb` (notebook, generated 2026-11-29T07:13:37)
+Source notebook: `figsupp2_speed.ipynb` (notebook, generated 2026-11-29T16:39:23)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
 | `\statSuppEyeSessions` | `16` | 16 | notebook | Sessions with pupil/gaze tracking in Fig S2 |
 | `\statSuppEyeMice` | `2` | 2 | notebook | Mice with pupil/gaze tracking in Fig S2 |
 
-Source notebook: `figsupp3_depth_pop.ipynb` (notebook, generated 2026-11-29T07:15:24)
+Source notebook: `figsupp3_depth_pop.ipynb` (notebook, generated 2026-11-29T16:50:13)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -245,7 +245,7 @@ Source notebook: `figsupp3_depth_pop.ipynb` (notebook, generated 2026-11-29T07:1
 | `\statSuppDepthPopKsStat` | `$D = 0.162$` | 0.16162406120139317 | notebook | KS statistic, log preferred depth of 5- vs 8-depth sessions (Fig S3K-L) |
 | `\statSuppDepthPopKsPval` | `$p < 0.0001$` | 1.4291824812937825e-122 | notebook | KS test p-value, log preferred depth of 5- vs 8-depth sessions (Fig S3K-L) |
 
-Source notebook: `figsupp4_size_control.ipynb` (notebook, generated 2026-11-29T07:16:46)
+Source notebook: `figsupp4_size_control.ipynb` (notebook, generated 2026-11-29T16:38:08)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -265,7 +265,7 @@ Source notebook: `figsupp4_size_control.ipynb` (notebook, generated 2026-11-29T0
 | `\statSuppSizeControlCorrRTenTwenty` | `$r = 0.766$` | 0.7659021899666625 | notebook | Spearman correlation r: 10 vs 20 deg spheres |
 | `\statSuppSizeControlCorrPvalTenTwenty` | `$p_{correlation} < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions, neurons) Spearman correlation p-value: 10 vs 20 deg spheres |
 
-Source notebook: `figsupp5_rsof.ipynb` (notebook, generated 2026-11-29T07:17:30)
+Source notebook: `figsupp5_rsof.ipynb` (notebook, generated 2026-11-29T17:25:03)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -280,7 +280,7 @@ Source notebook: `figsupp5_rsof.ipynb` (notebook, generated 2026-11-29T07:17:30)
 | `\statSuppRSOFCorrRSDepthBinThreeR` | `$r = 0.367$` | 0.3674632069984912 | notebook | Correlation between preferred depth and running speed (OF 100-1000 deg/s) |
 | `\statSuppRSOFCorrRSDepthBinThreePval` | `$p < 0.0001$` | 0.0 | notebook | P-value of correlation (OF 100-1000 deg/s) |
 
-Source notebook: `figsupp6_openloop.ipynb` (notebook, generated 2026-11-29T07:18:24)
+Source notebook: `figsupp6_openloop.ipynb` (notebook, generated 2026-11-29T16:39:04)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -293,7 +293,7 @@ Source notebook: `figsupp6_openloop.ipynb` (notebook, generated 2026-11-29T07:18
 | `\statSuppOpenloopRSCorrEightDepthsSessions` | `29` | 29 | notebook | Number of open-loop sessions with 8 virtual depths (Fig S6D) |
 | `\statSuppOpenloopRSCorrEightDepthsMice` | `5` | 5 | notebook | Number of mice with open-loop sessions with 8 virtual depths (Fig S6D) |
 
-Source notebook: `figsupp7_simulation_control.ipynb` (notebook, generated 2026-11-29T07:19:19)
+Source notebook: `figsupp7_simulation_control.ipynb` (notebook, generated 2026-11-29T16:41:17)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -306,7 +306,7 @@ Source notebook: `figsupp7_simulation_control.ipynb` (notebook, generated 2026-1
 | `\statSuppSimulSessions` | `4` | 4 | notebook | Sessions included in simulation control (Fig S7) |
 | `\statSuppSimulMice` | `4` | 4 | notebook | Mice included in simulation control (Fig S7) |
 
-Source notebook: `figsupp8_multidepth_receptive_fields.ipynb` (notebook, generated 2026-11-29T07:22:46)
+Source notebook: `figsupp8_multidepth_receptive_fields.ipynb` (notebook, generated 2026-11-29T16:45:06)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -331,7 +331,7 @@ Source notebook: `figsupp8_multidepth_receptive_fields.ipynb` (notebook, generat
 | `\statSuppEightPeakDepthMedianRatio` | `0.939` | 0.9392100406025342 | notebook | Median ratio of multi- to single-depth RF peak depth (Fig S8F) |
 | `\statSuppEightPeakDepthRatioIQR` | `0.669--1.506` | [0.6687090402716057, 1.5061576016632765] | notebook | Interquartile range of the multi- to single-depth RF peak depth ratio (Fig S8F) |
 
-Source notebook: `figsupp9_v1_depth_map.ipynb` (notebook, generated 2026-11-29T07:23:54)
+Source notebook: `figsupp9_v1_depth_map.ipynb` (notebook, generated 2026-11-29T16:41:28)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -349,7 +349,7 @@ Source notebook: `figsupp9_v1_depth_map.ipynb` (notebook, generated 2026-11-29T0
 | `\statSuppNineAPCorrCI` | `$[-0.227, -0.073]$` | [-0.22703918918282515, -0.07286105110869] | notebook | 95% CI of the AP correlation, hierarchical bootstrap (mice, sessions, neurons) |
 | `\statSuppNineAPCorrPval` | `$p = 0.0006$` | 0.0006 | notebook | p-value of correlation between preferred depth and anterior-posterior location in V1, two-sided hierarchical bootstrap (mice, sessions, neurons) |
 
-Source notebook: `methods_dataset_tables.ipynb` (notebook, generated 2026-11-29T09:23:49)
+Source notebook: `methods_dataset_tables.ipynb` (notebook, generated 2026-11-29T17:24:16)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |

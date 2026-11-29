@@ -1,7 +1,7 @@
 _meta:
   notebook: figure4_receptive_fields
   figure: fig4
-  generated_at: '2026-11-29T09:23:24'
+  generated_at: '2026-11-29T17:23:52'
   source: notebook
 metrics:
   pop_n_neurons:

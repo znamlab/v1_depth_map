@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp9_v1_depth_map
   figure: supp
-  generated_at: '2026-11-29T07:23:54'
+  generated_at: '2026-11-29T16:41:28'
   source: notebook
 metrics:
   rf_n_neurons_total:
