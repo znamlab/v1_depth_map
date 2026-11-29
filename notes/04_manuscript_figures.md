@@ -6,7 +6,7 @@ This document tracks the assembly status of all Main and Supplementary figures f
 
 ## 1. Main Figures Assembly Status (`v1_depth_map.tex`)
 
-*Current active version directory: `v1_manuscript_figures/ver_rev1/`.*
+*Current output directory: the analysis root, `/Volumes/BlackPasspo/v1_depth_map/analysis/` (`paths.get_analysis_root()`). It was `v1_manuscript_figures/ver_rev1/` until 2026-11-29; `ver_rev1` below refers to that same folder.*
 
 | Figure | LaTeX Label & File | Description | Generating Notebook(s) | Exported Panel Files | Assembly Status | Tasks & Action Items |
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- |

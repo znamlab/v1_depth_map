@@ -36,21 +36,28 @@ cortex" (Znamenskiy lab, Crick), currently in revision for *Science*.
   their metadata (`rf_spike_tau/`, `treadmill_controls/fig_reviewer_*`); these are also
   excluded from codespell in `.pre-commit-config.yaml`.
 - Run all figure notebooks with memory supervision, then compile stats:
-  `python run_figures_pipeline.py [--notebooks NAME.ipynb] [--timeout S]`. Executed copies are
+  `python run_figures_pipeline.py [--notebooks NAME.ipynb] [--timeout S] [--reload] [--dry-run]`.
+  It runs the notebooks in dependency order (cache writers first); `--reload` sets their
+  rebuild flags in the executed copies (hours, see README.md). Executed copies are
   discarded; status goes to `<analysis root>/FIGURES_README.md` (next to the caches, not in the
   repository; `--status-file` to write it elsewhere).
 - Compile manuscript stats: `python -m v1_depth_map.stats.build_manuscript_stats [--check]`.
 
 ## Layout
 
-- `v1_depth_map/paths.py`: `FIGURES_VERSION` (currently `"_rev1"`) and `get_figures_roots()`.
-  Notebooks read/write under `<processed>/v1_manuscript_figures/ver_rev1/`. Never hardcode
-  output paths.
+- `v1_depth_map/paths.py`: `get_analysis_root()` and `get_figures_roots()`. Notebooks read and
+  write caches and figures under the analysis root, `<processed root>.parent / "analysis"` unless
+  `V1_DEPTH_MAP_ANALYSIS_ROOT` is set. Locally that is `/Volumes/BlackPasspo/v1_depth_map/analysis`
+  (the former `processed/v1_manuscript_figures/ver_rev1`, renamed 2026-11-29). On NEMO the default
+  would be a lab-wide folder, so the `v1_depth_map` conda env sets the variable to
+  `/nemo/lab/znamenskiyp/home/shared/projects/v1_manuscript_figures/ver_rev1`; check it is set
+  before running there. Output folders are no longer versioned. Never hardcode output paths.
 - `v1_depth_map/figures/`: only the notebooks that draw manuscript figures (`figure1..4_*`,
   `figsupp1..10_*`), plus `schematics/`. Reviewer-only figures (`fig_reviewer_*`) go in the
   matching `revisions/<topic>/` folder; dropped figures go in `additional_analysis/`.
   Notebooks start with `style.setup_figure_fonts()` and save via `style.savefig(..., fig=...)`;
-  sizes come from `style.FONTSIZE_DICT`. A `reload` flag controls rebuilding cached pickles.
+  sizes come from `style.FONTSIZE_DICT`. A `reload` flag controls rebuilding cached pickles;
+  each cache has one writer notebook (e.g. the Fig 2 closed-loop table: `figure2_rsof_integration`).
 - `v1_depth_map/figure_utils/`: helper modules used by the notebooks (RF, RF distance, RS/OF,
   treadmill, SF/TF examples, V1 map, etc.).
 - `v1_depth_map/stats/`: manuscript numbers pipeline. Notebooks call
@@ -68,7 +75,8 @@ cortex" (Znamenskiy lab, Crick), currently in revision for *Science*.
   fits, decoders, size control, SF/TF, eye tracking) run as Slurm jobs.
 - `v1_depth_map/revisions/`: analyses for the reviewer response. Subfolders (`sftf/`,
   `rf_spike_tau/`, `rsof_spikes/`) have their own README with status, decisions and data
-  locations; read them before working on that topic. `revision_sessions.py` lists sessions.
+  locations; read them before working on that topic. The revision session list is
+  `v1_depth_map/revision_sessions.py` (`revisions/revision_sessions.py` is a shim for old imports).
 - `v1_depth_map/presentations/`, `additional_analysis/`: frozen talk/exploratory notebooks;
   they may read old column names. Don't update them unless asked.
 - Root scripts (`run_full_cut.py`, `run_grid_subsets.py`, `run_trial_average_fits.py`,

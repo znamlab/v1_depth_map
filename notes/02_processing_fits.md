@@ -68,7 +68,8 @@ flowchart TD
 ## 4. Merged Summary Datasets
 
 The figure notebooks consume aggregated datasets under
-`/Volumes/BlackPasspo/v1_depth_map/processed/v1_manuscript_figures/ver_rev1/`:
+`/Volumes/BlackPasspo/v1_depth_map/analysis/` (the analysis root of `paths.get_analysis_root()`;
+until 2026-11-29 this folder was `processed/v1_manuscript_figures/ver_rev1/`):
 
 | Dataset | File | Notes |
 | :--- | :--- | :--- |
