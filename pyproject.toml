@@ -34,8 +34,8 @@ dependencies = [
     "wayla @ git+https://github.com/znamlab/wayla.git@3673a8c5017362e2efd386a228c0b63a82fce7b9",
     "flexiznam @ git+https://github.com/znamlab/flexiznam.git@8f89b6b2bc241d1eb887c5d3f4b86e7d5ffad209",
     "znamutils @ git+https://github.com/znamlab/znamutils.git@3a205a96f936636fc252226610c2f5c75644bd7f",
-    # cottage_analysis tag v1_depth_map_resubmission
-    "cottage_analysis @ git+https://github.com/znamlab/cottage_analysis.git@c5785063191e1cdab33d2b3293046a464bb4c398",
+    # cottage_analysis, branch reviews at de77258 (2026-11-29)
+    "cottage_analysis @ git+https://github.com/znamlab/cottage_analysis.git@de77258762aa13e906511affd5dbbfe9740d07a8",
     "pyparsing<3.0.0",
     "cmcrameri>=1.10",
     "pypdf>=6.21.2",

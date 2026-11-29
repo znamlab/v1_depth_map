@@ -523,7 +523,7 @@ wheels = [
 [[package]]
 name = "cottage-analysis"
 version = "2.0.4"
-source = { git = "https://github.com/znamlab/cottage_analysis.git?rev=c5785063191e1cdab33d2b3293046a464bb4c398#c5785063191e1cdab33d2b3293046a464bb4c398" }
+source = { git = "https://github.com/znamlab/cottage_analysis.git?rev=de77258762aa13e906511affd5dbbfe9740d07a8#de77258762aa13e906511affd5dbbfe9740d07a8" }
 dependencies = [
     { name = "black" },
     { name = "defopt" },
@@ -3622,7 +3622,7 @@ dev = [
 requires-dist = [
     { name = "black", marker = "extra == 'figure'" },
     { name = "cmcrameri", specifier = ">=1.10" },
-    { name = "cottage-analysis", git = "https://github.com/znamlab/cottage_analysis.git?rev=c5785063191e1cdab33d2b3293046a464bb4c398" },
+    { name = "cottage-analysis", git = "https://github.com/znamlab/cottage_analysis.git?rev=de77258762aa13e906511affd5dbbfe9740d07a8" },
     { name = "defopt" },
     { name = "fastparquet" },
     { name = "flexiznam", git = "https://github.com/znamlab/flexiznam.git?rev=8f89b6b2bc241d1eb887c5d3f4b86e7d5ffad209" },
