@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp10_gratings
   figure: supp
-  generated_at: '2026-11-29T17:13:06'
+  generated_at: '2026-11-29T21:43:11'
   source: notebook
 metrics:
   n_neurons:
@@ -41,18 +41,18 @@ metrics:
     latex_macro: statRevGratPctDepth
     description: Percentage depth selective
   n_sftf:
-    raw: 1442
-    formatted: 1,442
+    raw: 1429
+    formatted: 1,429
     latex_macro: statRevGratSftfNeurons
     description: SF/TF-tuned neurons, cross-validated
   pct_sftf:
-    raw: 47.875166002656044
-    formatted: 48\%
+    raw: 47.443559096945556
+    formatted: 47\%
     latex_macro: statRevGratPctSftf
     description: Percentage SF/TF tuned
   n_sftf_other:
-    raw: 1052
-    formatted: 1,052
+    raw: 1039
+    formatted: 1,039
     latex_macro: statRevGratOtherSftfNeurons
     description: SF/TF-tuned neurons that are not depth selective (Fig S10E)
   n_both:
@@ -66,24 +66,24 @@ metrics:
     latex_macro: statRevGratPctBoth
     description: Percentage depth selective and SF/TF tuned
   n_both_expected:
-    raw: 345.1645308608199
-    formatted: '345'
+    raw: 342.41516005127994
+    formatted: '342'
     latex_macro: statRevGratBothExpectedN
     description: Depth selective and SF/TF tuned expected if independent, computed
       per session and summed
   pct_both_expected:
-    raw: 11.459645778911684
+    raw: 11.368365207545814
     formatted: 11\%
     latex_macro: statRevGratPctBothExpected
     description: Percentage both expected if independent, computed per session
   overlap_or:
-    raw: 1.4322701962557216
-    formatted: '1.43'
+    raw: 1.4625013199751562
+    formatted: '1.46'
     latex_macro: statRevGratOverlapOR
     description: Mantel-Haenszel pooled odds ratio over sessions, depth selective
       x SF/TF tuned
   overlap_p:
-    raw: 6.173630516681516e-05
+    raw: 2.1469493615811075e-05
     formatted: $p < 0.0001$
     latex_macro: statRevGratOverlapP
     description: Mantel-Haenszel test of the pooled odds ratio over sessions
@@ -93,19 +93,19 @@ metrics:
     latex_macro: statRevGratSpeedDepthN
     description: Neurons, preferred grating speed vs preferred depth (G)
   speedDepth_rho:
-    raw: -0.16452332247348567
+    raw: -0.1583636631787665
     formatted: '-0.16'
     latex_macro: statRevGratSpeedDepthRho
     description: Spearman rho, preferred grating speed vs preferred depth (G)
   speedDepth_p:
-    raw: 0.0069
-    formatted: $p = 0.0069$
+    raw: 0.0098
+    formatted: $p = 0.0098$
     latex_macro: statRevGratSpeedDepthP
     description: Hierarchical bootstrap (sessions) p, preferred grating speed vs preferred
       depth (G)
   speedDepth_p_holm:
-    raw: 0.0276
-    formatted: $p = 0.0276$
+    raw: 0.0324
+    formatted: $p = 0.0324$
     latex_macro: statRevGratSpeedDepthPHolm
     description: Holm-corrected p over the 5 pairs, preferred grating speed vs preferred
       depth (G)
@@ -115,13 +115,13 @@ metrics:
     latex_macro: statRevGratTfDepthN
     description: Neurons, preferred TF vs preferred depth (H)
   tfDepth_rho:
-    raw: 0.05987831945821009
+    raw: 0.05942445635505408
     formatted: '0.06'
     latex_macro: statRevGratTfDepthRho
     description: Spearman rho, preferred TF vs preferred depth (H)
   tfDepth_p:
-    raw: 0.5664
-    formatted: $p = 0.566$
+    raw: 0.5383
+    formatted: $p = 0.538$
     latex_macro: statRevGratTfDepthP
     description: Hierarchical bootstrap (sessions) p, preferred TF vs preferred depth
       (H)
@@ -137,30 +137,30 @@ metrics:
     latex_macro: statRevGratSfDepthN
     description: Neurons, preferred SF vs preferred depth (I)
   sfDepth_rho:
-    raw: 0.35759638119038867
-    formatted: '0.36'
+    raw: 0.35117482526565175
+    formatted: '0.35'
     latex_macro: statRevGratSfDepthRho
     description: Spearman rho, preferred SF vs preferred depth (I)
   sfDepth_p:
-    raw: 0.0097
-    formatted: $p = 0.0097$
+    raw: 0.0081
+    formatted: $p = 0.0081$
     latex_macro: statRevGratSfDepthP
     description: Hierarchical bootstrap (sessions) p, preferred SF vs preferred depth
       (I)
   sfDepth_p_holm:
-    raw: 0.0291
-    formatted: $p = 0.0291$
+    raw: 0.0324
+    formatted: $p = 0.0324$
     latex_macro: statRevGratSfDepthPHolm
     description: Holm-corrected p over the 5 pairs, preferred SF vs preferred depth
       (I)
   sfOf_n:
-    raw: 337
-    formatted: '337'
+    raw: 334
+    formatted: '334'
     latex_macro: statRevGratSfOfN
     description: Neurons, preferred SF vs preferred optic flow (J)
   sfOf_rho:
-    raw: -0.4081138117165212
-    formatted: '-0.41'
+    raw: -0.3965378502009479
+    formatted: '-0.40'
     latex_macro: statRevGratSfOfRho
     description: Spearman rho, preferred SF vs preferred optic flow (J)
   sfOf_p:
@@ -176,18 +176,18 @@ metrics:
     description: Holm-corrected p over the 5 pairs, preferred SF vs preferred optic
       flow (J)
   sfRs_n:
-    raw: 337
-    formatted: '337'
+    raw: 334
+    formatted: '334'
     latex_macro: statRevGratSfRsN
     description: Neurons, preferred SF vs preferred running speed (not shown)
   sfRs_rho:
-    raw: -0.13710641749849709
-    formatted: '-0.14'
+    raw: -0.1210195131914939
+    formatted: '-0.12'
     latex_macro: statRevGratSfRsRho
     description: Spearman rho, preferred SF vs preferred running speed (not shown)
   sfRs_p:
-    raw: 0.5542
-    formatted: $p = 0.554$
+    raw: 0.6075
+    formatted: $p = 0.608$
     latex_macro: statRevGratSfRsP
     description: Hierarchical bootstrap (sessions) p, preferred SF vs preferred running
       speed (not shown)
@@ -198,46 +198,46 @@ metrics:
     description: Holm-corrected p over the 5 pairs, preferred SF vs preferred running
       speed (not shown)
   dsi_median_depth:
-    raw: 0.14493252901840448
+    raw: 0.142668720159836
     formatted: '0.14'
     latex_macro: statRevGratDsiMedianDepth
     description: Median implied DSI, SF/TF-tuned depth-selective neurons (E)
   dsi_median_other:
-    raw: 0.18526940986028534
+    raw: 0.18675744533203636
     formatted: '0.19'
     latex_macro: statRevGratDsiMedianOther
     description: Median implied DSI, SF/TF-tuned other neurons (E)
   dsi_diff:
-    raw: 0.008292042151438667
-    formatted: '0.008'
+    raw: 0.0023066208386565605
+    formatted: '0.002'
     latex_macro: statRevGratDsiDiff
     description: 'Implied DSI, depth selective minus other: difference of the medians
       within each session, mean over sessions weighted by their number of cells (E)'
   dsi_p:
-    raw: 0.7250637468126594
-    formatted: $p = 0.725$
+    raw: 0.9216039198040098
+    formatted: $p = 0.922$
     latex_macro: statRevGratDsiP
     description: Permutation p of the within-session DSI difference, depth labels
       permuted within sessions (20,000 permutations) (E)
   dir_tuned_n_depth:
-    raw: 130
-    formatted: '130'
+    raw: 120
+    formatted: '120'
     latex_macro: statRevGratDirTunedN
-    description: Depth-selective neurons with implied DSI > 0.3 (F)
+    description: Depth-selective neurons with implied DSI > 0.33 (F)
   dir_tuned_n_other:
-    raw: 393
-    formatted: '393'
+    raw: 359
+    formatted: '359'
     latex_macro: statRevGratDirTunedOtherN
-    description: Other neurons with implied DSI > 0.3 (F)
+    description: Other neurons with implied DSI > 0.33 (F)
   dir_p:
-    raw: 0.05611746208998853
-    formatted: $p = 0.0561$
+    raw: 0.0335190967334203
+    formatted: $p = 0.0335$
     latex_macro: statRevGratDirP
     description: chi2 p, preferred drift direction (8 bins), depth selective vs other
       (F)
   speed_curves_tf_n:
-    raw: 218
-    formatted: '218'
+    raw: 220
+    formatted: '220'
     latex_macro: statRevGratSpeedCurvesTfN
     description: Depth-selective neurons, population TF curves per running-speed bin
       (M, O)
@@ -252,8 +252,8 @@ metrics:
     latex_macro: statRevGratSpeedCurvesTfMice
     description: Mice, population TF curves per running-speed bin (M, O)
   speed_curves_sf_n:
-    raw: 342
-    formatted: '342'
+    raw: 341
+    formatted: '341'
     latex_macro: statRevGratSpeedCurvesSfN
     description: Depth-selective neurons, population SF curves per running-speed bin
       (N, P)
@@ -268,28 +268,28 @@ metrics:
     latex_macro: statRevGratSpeedCurvesSfMice
     description: Mice, population SF curves per running-speed bin (N, P)
   sf_shift_other_median:
-    raw: -0.016338236190125206
+    raw: -0.017477697942075866
     formatted: '-0.02'
     latex_macro: statRevGratSfShiftOtherMedian
     description: Median SF preference shift with running speed (gain_sf model slope,
       octave per octave), other (not depth-selective) neurons of the SF speed curves
   sf_shift_other_ci_low:
-    raw: -0.03535350168148298
+    raw: -0.03626052006524909
     formatted: '-0.04'
     latex_macro: statRevGratSfShiftOtherCiLow
     description: 95% CI low, hierarchical bootstrap (sessions), SF preference shift
       with running speed (gain_sf model slope, octave per octave), other (not depth-selective)
       neurons of the SF speed curves
   sf_shift_other_ci_high:
-    raw: 0.0038495423725570664
+    raw: 0.004524602232831705
     formatted: '0.00'
     latex_macro: statRevGratSfShiftOtherCiHigh
     description: 95% CI high, hierarchical bootstrap (sessions), SF preference shift
       with running speed (gain_sf model slope, octave per octave), other (not depth-selective)
       neurons of the SF speed curves
   sf_shift_other_p0:
-    raw: 0.1244
-    formatted: $p = 0.124$
+    raw: 0.1259
+    formatted: $p = 0.126$
     latex_macro: statRevGratSfShiftOtherPZero
     description: Hierarchical bootstrap (sessions) p vs 0, SF preference shift with
       running speed (gain_sf model slope, octave per octave), other (not depth-selective)
@@ -302,34 +302,34 @@ metrics:
       speed), SF preference shift with running speed (gain_sf model slope, octave
       per octave), other (not depth-selective) neurons of the SF speed curves
   sf_shift_other_n:
-    raw: 918
-    formatted: '918'
+    raw: 909
+    formatted: '909'
     latex_macro: statRevGratSfShiftOtherN
     description: Neurons, SF preference shift with running speed (gain_sf model slope,
       octave per octave), other (not depth-selective) neurons of the SF speed curves
   sf_shift_depth_median:
-    raw: 0.0004167616647319094
-    formatted: '0.00'
+    raw: -0.0015934763463757418
+    formatted: '-0.00'
     latex_macro: statRevGratSfShiftDepthMedian
     description: Median SF preference shift with running speed (gain_sf model slope,
       octave per octave), depth-selective neurons of the SF speed curves
   sf_shift_depth_ci_low:
-    raw: -0.025369193804987273
+    raw: -0.026540368941620596
     formatted: '-0.03'
     latex_macro: statRevGratSfShiftDepthCiLow
     description: 95% CI low, hierarchical bootstrap (sessions), SF preference shift
       with running speed (gain_sf model slope, octave per octave), depth-selective
       neurons of the SF speed curves
   sf_shift_depth_ci_high:
-    raw: 0.041613010167198386
+    raw: 0.04002059515814003
     formatted: '0.04'
     latex_macro: statRevGratSfShiftDepthCiHigh
     description: 95% CI high, hierarchical bootstrap (sessions), SF preference shift
       with running speed (gain_sf model slope, octave per octave), depth-selective
       neurons of the SF speed curves
   sf_shift_depth_p0:
-    raw: 0.9753
-    formatted: $p = 0.975$
+    raw: 0.82
+    formatted: $p = 0.82$
     latex_macro: statRevGratSfShiftDepthPZero
     description: Hierarchical bootstrap (sessions) p vs 0, SF preference shift with
       running speed (gain_sf model slope, octave per octave), depth-selective neurons
@@ -342,26 +342,26 @@ metrics:
       speed), SF preference shift with running speed (gain_sf model slope, octave
       per octave), depth-selective neurons of the SF speed curves
   sf_shift_depth_n:
-    raw: 342
-    formatted: '342'
+    raw: 341
+    formatted: '341'
     latex_macro: statRevGratSfShiftDepthN
     description: Neurons, SF preference shift with running speed (gain_sf model slope,
       octave per octave), depth-selective neurons of the SF speed curves
   tf_shift_other_median:
-    raw: 0.08468240946606193
-    formatted: '0.08'
+    raw: 0.08915865701696304
+    formatted: '0.09'
     latex_macro: statRevGratTfShiftOtherMedian
     description: Median TF preference shift with running speed (gain_tf model slope,
       octave per octave), other (not depth-selective) neurons of the TF speed curves
   tf_shift_other_ci_low:
-    raw: 0.03042898484279813
-    formatted: '0.03'
+    raw: 0.046451738352467735
+    formatted: '0.05'
     latex_macro: statRevGratTfShiftOtherCiLow
     description: 95% CI low, hierarchical bootstrap (sessions), TF preference shift
       with running speed (gain_tf model slope, octave per octave), other (not depth-selective)
       neurons of the TF speed curves
   tf_shift_other_ci_high:
-    raw: 0.13327092809973537
+    raw: 0.13250062970570078
     formatted: '0.13'
     latex_macro: statRevGratTfShiftOtherCiHigh
     description: 95% CI high, hierarchical bootstrap (sessions), TF preference shift
@@ -382,34 +382,34 @@ metrics:
       speed), TF preference shift with running speed (gain_tf model slope, octave
       per octave), other (not depth-selective) neurons of the TF speed curves
   tf_shift_other_n:
-    raw: 623
-    formatted: '623'
+    raw: 613
+    formatted: '613'
     latex_macro: statRevGratTfShiftOtherN
     description: Neurons, TF preference shift with running speed (gain_tf model slope,
       octave per octave), other (not depth-selective) neurons of the TF speed curves
   tf_shift_depth_median:
-    raw: 0.13138956350946196
+    raw: 0.13109582384790783
     formatted: '0.13'
     latex_macro: statRevGratTfShiftDepthMedian
     description: Median TF preference shift with running speed (gain_tf model slope,
       octave per octave), depth-selective neurons of the TF speed curves
   tf_shift_depth_ci_low:
-    raw: 0.05869926311289261
-    formatted: '0.06'
+    raw: 0.06575004934614308
+    formatted: '0.07'
     latex_macro: statRevGratTfShiftDepthCiLow
     description: 95% CI low, hierarchical bootstrap (sessions), TF preference shift
       with running speed (gain_tf model slope, octave per octave), depth-selective
       neurons of the TF speed curves
   tf_shift_depth_ci_high:
-    raw: 0.2036583801344248
-    formatted: '0.20'
+    raw: 0.19363373459327507
+    formatted: '0.19'
     latex_macro: statRevGratTfShiftDepthCiHigh
     description: 95% CI high, hierarchical bootstrap (sessions), TF preference shift
       with running speed (gain_tf model slope, octave per octave), depth-selective
       neurons of the TF speed curves
   tf_shift_depth_p0:
-    raw: 0.001
-    formatted: $p = 0.001$
+    raw: 0.0005
+    formatted: $p = 0.0005$
     latex_macro: statRevGratTfShiftDepthPZero
     description: Hierarchical bootstrap (sessions) p vs 0, TF preference shift with
       running speed (gain_tf model slope, octave per octave), depth-selective neurons
@@ -422,8 +422,8 @@ metrics:
       speed), TF preference shift with running speed (gain_tf model slope, octave
       per octave), depth-selective neurons of the TF speed curves
   tf_shift_depth_n:
-    raw: 218
-    formatted: '218'
+    raw: 220
+    formatted: '220'
     latex_macro: statRevGratTfShiftDepthN
     description: Neurons, TF preference shift with running speed (gain_tf model slope,
       octave per octave), depth-selective neurons of the TF speed curves

@@ -1,6 +1,6 @@
 # Manuscript Statistics Manifest (Audit Dashboard)
 
-*Compiled from figure notebook outputs at 2026-11-29 17:25:04.*
+*Compiled from figure notebook outputs at 2026-11-29 21:43:14.*
 
 This document is compiled directly from statistics generated inside the figure notebooks.
 Because each number is written by the exact code cell that generates the corresponding figure panel,
@@ -12,7 +12,7 @@ these values cannot drift out of sync with the figures.
 
 ## Figure 1: Virtual Depth Selectivity & Experience Independence
 
-Source notebook: `figure1_depth_selectivity.ipynb` (notebook, generated 2026-11-29T16:49:13)
+Source notebook: `figure1_depth_selectivity.ipynb` (notebook, generated 2026-11-29T17:49:37)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -129,7 +129,7 @@ Source notebook: `figure4_receptive_fields.ipynb` (notebook, generated 2026-11-2
 
 ## Supplementary Figures & Methods: Controls & Experimental Specs
 
-Source notebook: `figsupp10_gratings.ipynb` (notebook, generated 2026-11-29T17:13:06)
+Source notebook: `figsupp10_gratings.ipynb` (notebook, generated 2026-11-29T21:43:11)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -140,72 +140,72 @@ Source notebook: `figsupp10_gratings.ipynb` (notebook, generated 2026-11-29T17:1
 | `\statRevGratRsofThreshold` | `0.0015` | 0.0015137137296309055 | notebook | RS/OF held-out R² threshold of figure 2 (95th percentile of the empirical null, iscell ROIs of all sessions) |
 | `\statRevGratRsofNeurons` | `506` | 506 | notebook | RS/OF-tuned neurons (figure 2 threshold) in the grating sessions |
 | `\statRevGratPctDepth` | `23\%` | 23.007968127490038 | notebook | Percentage depth selective |
-| `\statRevGratSftfNeurons` | `1,442` | 1442 | notebook | SF/TF-tuned neurons, cross-validated |
-| `\statRevGratPctSftf` | `48\%` | 47.875166002656044 | notebook | Percentage SF/TF tuned |
-| `\statRevGratOtherSftfNeurons` | `1,052` | 1052 | notebook | SF/TF-tuned neurons that are not depth selective (Fig S10E) |
+| `\statRevGratSftfNeurons` | `1,429` | 1429 | notebook | SF/TF-tuned neurons, cross-validated |
+| `\statRevGratPctSftf` | `47\%` | 47.443559096945556 | notebook | Percentage SF/TF tuned |
+| `\statRevGratOtherSftfNeurons` | `1,039` | 1039 | notebook | SF/TF-tuned neurons that are not depth selective (Fig S10E) |
 | `\statRevGratBothN` | `390` | 390 | notebook | Depth-selective and SF/TF-tuned neurons |
 | `\statRevGratPctBoth` | `13\%` | 12.94820717131474 | notebook | Percentage depth selective and SF/TF tuned |
-| `\statRevGratBothExpectedN` | `345` | 345.1645308608199 | notebook | Depth selective and SF/TF tuned expected if independent, computed per session and summed |
-| `\statRevGratPctBothExpected` | `11\%` | 11.459645778911684 | notebook | Percentage both expected if independent, computed per session |
-| `\statRevGratOverlapOR` | `1.43` | 1.4322701962557216 | notebook | Mantel-Haenszel pooled odds ratio over sessions, depth selective x SF/TF tuned |
-| `\statRevGratOverlapP` | `$p < 0.0001$` | 6.173630516681516e-05 | notebook | Mantel-Haenszel test of the pooled odds ratio over sessions |
+| `\statRevGratBothExpectedN` | `342` | 342.41516005127994 | notebook | Depth selective and SF/TF tuned expected if independent, computed per session and summed |
+| `\statRevGratPctBothExpected` | `11\%` | 11.368365207545814 | notebook | Percentage both expected if independent, computed per session |
+| `\statRevGratOverlapOR` | `1.46` | 1.4625013199751562 | notebook | Mantel-Haenszel pooled odds ratio over sessions, depth selective x SF/TF tuned |
+| `\statRevGratOverlapP` | `$p < 0.0001$` | 2.1469493615811075e-05 | notebook | Mantel-Haenszel test of the pooled odds ratio over sessions |
 | `\statRevGratSpeedDepthN` | `390` | 390 | notebook | Neurons, preferred grating speed vs preferred depth (G) |
-| `\statRevGratSpeedDepthRho` | `-0.16` | -0.16452332247348567 | notebook | Spearman rho, preferred grating speed vs preferred depth (G) |
-| `\statRevGratSpeedDepthP` | `$p = 0.0069$` | 0.0069 | notebook | Hierarchical bootstrap (sessions) p, preferred grating speed vs preferred depth (G) |
-| `\statRevGratSpeedDepthPHolm` | `$p = 0.0276$` | 0.0276 | notebook | Holm-corrected p over the 5 pairs, preferred grating speed vs preferred depth (G) |
+| `\statRevGratSpeedDepthRho` | `-0.16` | -0.1583636631787665 | notebook | Spearman rho, preferred grating speed vs preferred depth (G) |
+| `\statRevGratSpeedDepthP` | `$p = 0.0098$` | 0.0098 | notebook | Hierarchical bootstrap (sessions) p, preferred grating speed vs preferred depth (G) |
+| `\statRevGratSpeedDepthPHolm` | `$p = 0.0324$` | 0.0324 | notebook | Holm-corrected p over the 5 pairs, preferred grating speed vs preferred depth (G) |
 | `\statRevGratTfDepthN` | `390` | 390 | notebook | Neurons, preferred TF vs preferred depth (H) |
-| `\statRevGratTfDepthRho` | `0.06` | 0.05987831945821009 | notebook | Spearman rho, preferred TF vs preferred depth (H) |
-| `\statRevGratTfDepthP` | `$p = 0.566$` | 0.5664 | notebook | Hierarchical bootstrap (sessions) p, preferred TF vs preferred depth (H) |
+| `\statRevGratTfDepthRho` | `0.06` | 0.05942445635505408 | notebook | Spearman rho, preferred TF vs preferred depth (H) |
+| `\statRevGratTfDepthP` | `$p = 0.538$` | 0.5383 | notebook | Hierarchical bootstrap (sessions) p, preferred TF vs preferred depth (H) |
 | `\statRevGratTfDepthPHolm` | `$p = 1$` | 1.0 | notebook | Holm-corrected p over the 5 pairs, preferred TF vs preferred depth (H) |
 | `\statRevGratSfDepthN` | `390` | 390 | notebook | Neurons, preferred SF vs preferred depth (I) |
-| `\statRevGratSfDepthRho` | `0.36` | 0.35759638119038867 | notebook | Spearman rho, preferred SF vs preferred depth (I) |
-| `\statRevGratSfDepthP` | `$p = 0.0097$` | 0.0097 | notebook | Hierarchical bootstrap (sessions) p, preferred SF vs preferred depth (I) |
-| `\statRevGratSfDepthPHolm` | `$p = 0.0291$` | 0.0291 | notebook | Holm-corrected p over the 5 pairs, preferred SF vs preferred depth (I) |
-| `\statRevGratSfOfN` | `337` | 337 | notebook | Neurons, preferred SF vs preferred optic flow (J) |
-| `\statRevGratSfOfRho` | `-0.41` | -0.4081138117165212 | notebook | Spearman rho, preferred SF vs preferred optic flow (J) |
+| `\statRevGratSfDepthRho` | `0.35` | 0.35117482526565175 | notebook | Spearman rho, preferred SF vs preferred depth (I) |
+| `\statRevGratSfDepthP` | `$p = 0.0081$` | 0.0081 | notebook | Hierarchical bootstrap (sessions) p, preferred SF vs preferred depth (I) |
+| `\statRevGratSfDepthPHolm` | `$p = 0.0324$` | 0.0324 | notebook | Holm-corrected p over the 5 pairs, preferred SF vs preferred depth (I) |
+| `\statRevGratSfOfN` | `334` | 334 | notebook | Neurons, preferred SF vs preferred optic flow (J) |
+| `\statRevGratSfOfRho` | `-0.40` | -0.3965378502009479 | notebook | Spearman rho, preferred SF vs preferred optic flow (J) |
 | `\statRevGratSfOfP` | `$p = 0.001$` | 0.001 | notebook | Hierarchical bootstrap (sessions) p, preferred SF vs preferred optic flow (J) |
 | `\statRevGratSfOfPHolm` | `$p = 0.005$` | 0.005 | notebook | Holm-corrected p over the 5 pairs, preferred SF vs preferred optic flow (J) |
-| `\statRevGratSfRsN` | `337` | 337 | notebook | Neurons, preferred SF vs preferred running speed (not shown) |
-| `\statRevGratSfRsRho` | `-0.14` | -0.13710641749849709 | notebook | Spearman rho, preferred SF vs preferred running speed (not shown) |
-| `\statRevGratSfRsP` | `$p = 0.554$` | 0.5542 | notebook | Hierarchical bootstrap (sessions) p, preferred SF vs preferred running speed (not shown) |
+| `\statRevGratSfRsN` | `334` | 334 | notebook | Neurons, preferred SF vs preferred running speed (not shown) |
+| `\statRevGratSfRsRho` | `-0.12` | -0.1210195131914939 | notebook | Spearman rho, preferred SF vs preferred running speed (not shown) |
+| `\statRevGratSfRsP` | `$p = 0.608$` | 0.6075 | notebook | Hierarchical bootstrap (sessions) p, preferred SF vs preferred running speed (not shown) |
 | `\statRevGratSfRsPHolm` | `$p = 1$` | 1.0 | notebook | Holm-corrected p over the 5 pairs, preferred SF vs preferred running speed (not shown) |
-| `\statRevGratDsiMedianDepth` | `0.14` | 0.14493252901840448 | notebook | Median implied DSI, SF/TF-tuned depth-selective neurons (E) |
-| `\statRevGratDsiMedianOther` | `0.19` | 0.18526940986028534 | notebook | Median implied DSI, SF/TF-tuned other neurons (E) |
-| `\statRevGratDsiDiff` | `0.008` | 0.008292042151438667 | notebook | Implied DSI, depth selective minus other: difference of the medians within each session, mean over sessions weighted by their number of cells (E) |
-| `\statRevGratDsiP` | `$p = 0.725$` | 0.7250637468126594 | notebook | Permutation p of the within-session DSI difference, depth labels permuted within sessions (20,000 permutations) (E) |
-| `\statRevGratDirTunedN` | `130` | 130 | notebook | Depth-selective neurons with implied DSI > 0.3 (F) |
-| `\statRevGratDirTunedOtherN` | `393` | 393 | notebook | Other neurons with implied DSI > 0.3 (F) |
-| `\statRevGratDirP` | `$p = 0.0561$` | 0.05611746208998853 | notebook | chi2 p, preferred drift direction (8 bins), depth selective vs other (F) |
-| `\statRevGratSpeedCurvesTfN` | `218` | 218 | notebook | Depth-selective neurons, population TF curves per running-speed bin (M, O) |
+| `\statRevGratDsiMedianDepth` | `0.14` | 0.142668720159836 | notebook | Median implied DSI, SF/TF-tuned depth-selective neurons (E) |
+| `\statRevGratDsiMedianOther` | `0.19` | 0.18675744533203636 | notebook | Median implied DSI, SF/TF-tuned other neurons (E) |
+| `\statRevGratDsiDiff` | `0.002` | 0.0023066208386565605 | notebook | Implied DSI, depth selective minus other: difference of the medians within each session, mean over sessions weighted by their number of cells (E) |
+| `\statRevGratDsiP` | `$p = 0.922$` | 0.9216039198040098 | notebook | Permutation p of the within-session DSI difference, depth labels permuted within sessions (20,000 permutations) (E) |
+| `\statRevGratDirTunedN` | `120` | 120 | notebook | Depth-selective neurons with implied DSI > 0.33 (F) |
+| `\statRevGratDirTunedOtherN` | `359` | 359 | notebook | Other neurons with implied DSI > 0.33 (F) |
+| `\statRevGratDirP` | `$p = 0.0335$` | 0.0335190967334203 | notebook | chi2 p, preferred drift direction (8 bins), depth selective vs other (F) |
+| `\statRevGratSpeedCurvesTfN` | `220` | 220 | notebook | Depth-selective neurons, population TF curves per running-speed bin (M, O) |
 | `\statRevGratSpeedCurvesTfSessions` | `6` | 6 | notebook | Sessions, population TF curves per running-speed bin (M, O) |
 | `\statRevGratSpeedCurvesTfMice` | `2` | 2 | notebook | Mice, population TF curves per running-speed bin (M, O) |
-| `\statRevGratSpeedCurvesSfN` | `342` | 342 | notebook | Depth-selective neurons, population SF curves per running-speed bin (N, P) |
+| `\statRevGratSpeedCurvesSfN` | `341` | 341 | notebook | Depth-selective neurons, population SF curves per running-speed bin (N, P) |
 | `\statRevGratSpeedCurvesSfSessions` | `6` | 6 | notebook | Sessions, population SF curves per running-speed bin (N, P) |
 | `\statRevGratSpeedCurvesSfMice` | `2` | 2 | notebook | Mice, population SF curves per running-speed bin (N, P) |
-| `\statRevGratSfShiftOtherMedian` | `-0.02` | -0.016338236190125206 | notebook | Median SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
-| `\statRevGratSfShiftOtherCiLow` | `-0.04` | -0.03535350168148298 | notebook | 95% CI low, hierarchical bootstrap (sessions), SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
-| `\statRevGratSfShiftOtherCiHigh` | `0.00` | 0.0038495423725570664 | notebook | 95% CI high, hierarchical bootstrap (sessions), SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
-| `\statRevGratSfShiftOtherPZero` | `$p = 0.124$` | 0.1244 | notebook | Hierarchical bootstrap (sessions) p vs 0, SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
+| `\statRevGratSfShiftOtherMedian` | `-0.02` | -0.017477697942075866 | notebook | Median SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
+| `\statRevGratSfShiftOtherCiLow` | `-0.04` | -0.03626052006524909 | notebook | 95% CI low, hierarchical bootstrap (sessions), SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
+| `\statRevGratSfShiftOtherCiHigh` | `0.00` | 0.004524602232831705 | notebook | 95% CI high, hierarchical bootstrap (sessions), SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
+| `\statRevGratSfShiftOtherPZero` | `$p = 0.126$` | 0.1259 | notebook | Hierarchical bootstrap (sessions) p vs 0, SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
 | `\statRevGratSfShiftOtherPOne` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions) p vs 1 (shift proportional to running speed), SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
-| `\statRevGratSfShiftOtherN` | `918` | 918 | notebook | Neurons, SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
-| `\statRevGratSfShiftDepthMedian` | `0.00` | 0.0004167616647319094 | notebook | Median SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
-| `\statRevGratSfShiftDepthCiLow` | `-0.03` | -0.025369193804987273 | notebook | 95% CI low, hierarchical bootstrap (sessions), SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
-| `\statRevGratSfShiftDepthCiHigh` | `0.04` | 0.041613010167198386 | notebook | 95% CI high, hierarchical bootstrap (sessions), SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
-| `\statRevGratSfShiftDepthPZero` | `$p = 0.975$` | 0.9753 | notebook | Hierarchical bootstrap (sessions) p vs 0, SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
+| `\statRevGratSfShiftOtherN` | `909` | 909 | notebook | Neurons, SF preference shift with running speed (gain_sf model slope, octave per octave), other (not depth-selective) neurons of the SF speed curves |
+| `\statRevGratSfShiftDepthMedian` | `-0.00` | -0.0015934763463757418 | notebook | Median SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
+| `\statRevGratSfShiftDepthCiLow` | `-0.03` | -0.026540368941620596 | notebook | 95% CI low, hierarchical bootstrap (sessions), SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
+| `\statRevGratSfShiftDepthCiHigh` | `0.04` | 0.04002059515814003 | notebook | 95% CI high, hierarchical bootstrap (sessions), SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
+| `\statRevGratSfShiftDepthPZero` | `$p = 0.82$` | 0.82 | notebook | Hierarchical bootstrap (sessions) p vs 0, SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
 | `\statRevGratSfShiftDepthPOne` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions) p vs 1 (shift proportional to running speed), SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
-| `\statRevGratSfShiftDepthN` | `342` | 342 | notebook | Neurons, SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
-| `\statRevGratTfShiftOtherMedian` | `0.08` | 0.08468240946606193 | notebook | Median TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
-| `\statRevGratTfShiftOtherCiLow` | `0.03` | 0.03042898484279813 | notebook | 95% CI low, hierarchical bootstrap (sessions), TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
-| `\statRevGratTfShiftOtherCiHigh` | `0.13` | 0.13327092809973537 | notebook | 95% CI high, hierarchical bootstrap (sessions), TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
+| `\statRevGratSfShiftDepthN` | `341` | 341 | notebook | Neurons, SF preference shift with running speed (gain_sf model slope, octave per octave), depth-selective neurons of the SF speed curves |
+| `\statRevGratTfShiftOtherMedian` | `0.09` | 0.08915865701696304 | notebook | Median TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
+| `\statRevGratTfShiftOtherCiLow` | `0.05` | 0.046451738352467735 | notebook | 95% CI low, hierarchical bootstrap (sessions), TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
+| `\statRevGratTfShiftOtherCiHigh` | `0.13` | 0.13250062970570078 | notebook | 95% CI high, hierarchical bootstrap (sessions), TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
 | `\statRevGratTfShiftOtherPZero` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions) p vs 0, TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
 | `\statRevGratTfShiftOtherPOne` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions) p vs 1 (shift proportional to running speed), TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
-| `\statRevGratTfShiftOtherN` | `623` | 623 | notebook | Neurons, TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
-| `\statRevGratTfShiftDepthMedian` | `0.13` | 0.13138956350946196 | notebook | Median TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
-| `\statRevGratTfShiftDepthCiLow` | `0.06` | 0.05869926311289261 | notebook | 95% CI low, hierarchical bootstrap (sessions), TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
-| `\statRevGratTfShiftDepthCiHigh` | `0.20` | 0.2036583801344248 | notebook | 95% CI high, hierarchical bootstrap (sessions), TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
-| `\statRevGratTfShiftDepthPZero` | `$p = 0.001$` | 0.001 | notebook | Hierarchical bootstrap (sessions) p vs 0, TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
+| `\statRevGratTfShiftOtherN` | `613` | 613 | notebook | Neurons, TF preference shift with running speed (gain_tf model slope, octave per octave), other (not depth-selective) neurons of the TF speed curves |
+| `\statRevGratTfShiftDepthMedian` | `0.13` | 0.13109582384790783 | notebook | Median TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
+| `\statRevGratTfShiftDepthCiLow` | `0.07` | 0.06575004934614308 | notebook | 95% CI low, hierarchical bootstrap (sessions), TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
+| `\statRevGratTfShiftDepthCiHigh` | `0.19` | 0.19363373459327507 | notebook | 95% CI high, hierarchical bootstrap (sessions), TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
+| `\statRevGratTfShiftDepthPZero` | `$p = 0.0005$` | 0.0005 | notebook | Hierarchical bootstrap (sessions) p vs 0, TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
 | `\statRevGratTfShiftDepthPOne` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap (sessions) p vs 1 (shift proportional to running speed), TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
-| `\statRevGratTfShiftDepthN` | `218` | 218 | notebook | Neurons, TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
+| `\statRevGratTfShiftDepthN` | `220` | 220 | notebook | Neurons, TF preference shift with running speed (gain_tf model slope, octave per octave), depth-selective neurons of the TF speed curves |
 
 Source notebook: `figsupp1_vis_stim_sync.ipynb` (notebook, generated 2026-11-29T16:36:27)
 
@@ -349,7 +349,7 @@ Source notebook: `figsupp9_v1_depth_map.ipynb` (notebook, generated 2026-11-29T1
 | `\statSuppNineAPCorrCI` | `$[-0.227, -0.073]$` | [-0.22703918918282515, -0.07286105110869] | notebook | 95% CI of the AP correlation, hierarchical bootstrap (mice, sessions, neurons) |
 | `\statSuppNineAPCorrPval` | `$p = 0.0006$` | 0.0006 | notebook | p-value of correlation between preferred depth and anterior-posterior location in V1, two-sided hierarchical bootstrap (mice, sessions, neurons) |
 
-Source notebook: `methods_dataset_tables.ipynb` (notebook, generated 2026-11-29T17:24:16)
+Source notebook: `methods_dataset_tables.ipynb` (notebook, generated 2026-11-29T20:05:29)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
