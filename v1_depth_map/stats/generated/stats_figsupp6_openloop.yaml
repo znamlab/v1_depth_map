@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp6_openloop
   figure: supp
-  generated_at: '2026-11-27T13:29:24'
+  generated_at: '2026-11-29T07:18:24'
   source: notebook
 metrics:
   rs_corr_5depths_mean:
@@ -30,7 +30,7 @@ metrics:
     description: Number of mice with open-loop sessions with 5 virtual depths (Fig
       S6C)
   rs_corr_8depths_mean:
-    raw: 0.014247784057185268
+    raw: 0.01424208000413823
     formatted: $r = 0.01$
     latex_macro: statSuppOpenloopRSCorrEightDepthsMean
     description: Mean across sessions of the Pearson r between actual and virtual
@@ -38,7 +38,7 @@ metrics:
   rs_corr_8depths_range:
     raw:
     - -0.1690714551848407
-    - 0.1655519939343435
+    - 0.1655716011947521
     formatted: $-0.17$ to $0.17$
     latex_macro: statSuppOpenloopRSCorrEightDepthsRange
     description: Range across sessions of the Pearson r between actual and virtual

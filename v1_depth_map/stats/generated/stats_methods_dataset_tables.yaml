@@ -1,7 +1,7 @@
 _meta:
   notebook: methods_dataset_tables
   figure: supp
-  generated_at: '2026-11-27T11:02:57'
+  generated_at: '2026-11-29T09:23:49'
   source: notebook
 metrics:
   closed_loop_neurons:
@@ -109,8 +109,8 @@ metrics:
     description: Calcium indicators (number of mice) in motorized wheel experiments
       (Table S1)
   open_loop_neurons:
-    raw: 22851
-    formatted: 22,851
+    raw: 23921
+    formatted: 23,921
     latex_macro: statTableSOneOpenLoopNeurons
     description: Total recorded neurons in open loop experiments (Table S1)
   open_loop_mice:
@@ -119,8 +119,8 @@ metrics:
     latex_macro: statTableSOneOpenLoopMice
     description: Mice in open loop experiments (Table S1)
   open_loop_sessions:
-    raw: 34
-    formatted: '34'
+    raw: 36
+    formatted: '36'
     latex_macro: statTableSOneOpenLoopSessions
     description: Imaging sessions in open loop experiments (Table S1)
   open_loop_sex:

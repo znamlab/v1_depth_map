@@ -1,7 +1,7 @@
 _meta:
   notebook: figure4_receptive_fields
   figure: fig4
-  generated_at: '2026-11-27T11:24:47'
+  generated_at: '2026-11-29T09:23:24'
   source: notebook
 metrics:
   pop_n_neurons:
@@ -32,8 +32,8 @@ metrics:
     description: Hierarchical bootstrap p-value over mice and sessions of RF vs trial-averaged
       preferred depth correlation (Fig 4E)
   rf_dist_n_neurons:
-    raw: 16974
-    formatted: 16,974
+    raw: 16952
+    formatted: 16,952
     latex_macro: statFigFourRFDistNeurons
     description: Depth-tuned neurons with significant RFs in pairwise distance analysis
       (Fig 4I-K)
@@ -48,8 +48,8 @@ metrics:
     latex_macro: statFigFourRFDistMice
     description: Mice in pairwise distance analysis (Fig 4I-K)
   rf_dist_n_pairs:
-    raw: 6536536
-    formatted: 6,536,536
+    raw: 6516289
+    formatted: 6,516,289
     latex_macro: statFigFourRFDistPairs
     description: Neuron pairs more than 10 um apart, within the binned range (Fig
       4I-K)

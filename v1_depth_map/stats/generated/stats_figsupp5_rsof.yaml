@@ -1,12 +1,12 @@
 _meta:
   notebook: figsupp5_rsof
   figure: supp
-  generated_at: '2026-11-18T13:18:24'
+  generated_at: '2026-11-29T07:17:30'
   source: notebook
 metrics:
   rsof_corr_of_depth_r:
-    raw: -0.5947648086725792
-    formatted: $r = -0.595$
+    raw: -0.6009939607397482
+    formatted: $r = -0.601$
     latex_macro: statSuppRSOFCorrOFDepthR
     description: Correlation between preferred depth and optic flow speed (Fig S5I)
   rsof_corr_of_depth_pval:
@@ -15,20 +15,20 @@ metrics:
     latex_macro: statSuppRSOFCorrOFDepthPval
     description: P-value of correlation between preferred depth and optic flow speed
   rsof_corr_rs_depth_all_r:
-    raw: -0.055584477357071276
-    formatted: $r = -0.056$
+    raw: -0.055040580142564015
+    formatted: $r = -0.055$
     latex_macro: statSuppRSOFCorrRSDepthAllR
     description: Correlation between preferred depth and running speed for all neurons
       (Fig S5J)
   rsof_corr_rs_depth_all_pval:
-    raw: 0.5573
-    formatted: $p = 0.557$
+    raw: 0.5536
+    formatted: $p = 0.554$
     latex_macro: statSuppRSOFCorrRSDepthAllPval
     description: P-value of correlation between preferred depth and running speed
       for all neurons
   rsof_corr_rs_depth_bin1_r:
-    raw: 0.5057541777608879
-    formatted: $r = 0.506$
+    raw: 0.5051268014412316
+    formatted: $r = 0.505$
     latex_macro: statSuppRSOFCorrRSDepthBinOneR
     description: Correlation between preferred depth and running speed (OF 1-10 deg/s)
   rsof_corr_rs_depth_bin1_pval:
@@ -37,8 +37,8 @@ metrics:
     latex_macro: statSuppRSOFCorrRSDepthBinOnePval
     description: P-value of correlation (OF 1-10 deg/s)
   rsof_corr_rs_depth_bin2_r:
-    raw: 0.39553368232649366
-    formatted: $r = 0.396$
+    raw: 0.3985511043608047
+    formatted: $r = 0.399$
     latex_macro: statSuppRSOFCorrRSDepthBinTwoR
     description: Correlation between preferred depth and running speed (OF 10-100
       deg/s)
@@ -48,8 +48,8 @@ metrics:
     latex_macro: statSuppRSOFCorrRSDepthBinTwoPval
     description: P-value of correlation (OF 10-100 deg/s)
   rsof_corr_rs_depth_bin3_r:
-    raw: 0.3606019098035661
-    formatted: $r = 0.361$
+    raw: 0.3674632069984912
+    formatted: $r = 0.367$
     latex_macro: statSuppRSOFCorrRSDepthBinThreeR
     description: Correlation between preferred depth and running speed (OF 100-1000
       deg/s)

@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp3_depth_pop
   figure: supp
-  generated_at: '2026-11-18T10:09:30'
+  generated_at: '2026-11-29T07:15:24'
   source: notebook
 metrics:
   GCaMP6f_n_mice:
@@ -47,19 +47,19 @@ metrics:
     latex_macro: statSuppDepthPopFiveDepthMice
     description: Mice with 5 virtual depths in Fig S3K
   ndepths5_n_neurons:
-    raw: 19762
-    formatted: 19,762
+    raw: 19674
+    formatted: 19,674
     latex_macro: statSuppDepthPopFiveDepthNeurons
     description: Depth-tuned neurons from 5-depth sessions in Fig S3K
   ndepths5_median_pref_depth_cm:
-    raw: 40.909627113949725
-    formatted: '40.9'
+    raw: 41.0838927991107
+    formatted: '41.1'
     latex_macro: statSuppDepthPopFiveDepthMedianPrefDepth
     description: Median preferred depth (cm) of depth-tuned neurons, 5-depth sessions
       (Fig S3K)
   ndepths5_pref_depth_iqr_cm:
-    raw: 18.656769490288298-99.58611036461171
-    formatted: 18.7--99.6
+    raw: 18.42395175633512-100.58101336128792
+    formatted: 18.4--100.6
     latex_macro: statSuppDepthPopFiveDepthPrefDepthIQR
     description: Interquartile range of preferred depth (cm), 5-depth sessions (Fig
       S3K)
@@ -74,30 +74,30 @@ metrics:
     latex_macro: statSuppDepthPopEightDepthMice
     description: Mice with 8 virtual depths in Fig S3L
   ndepths8_n_neurons:
-    raw: 7365
-    formatted: 7,365
+    raw: 7348
+    formatted: 7,348
     latex_macro: statSuppDepthPopEightDepthNeurons
     description: Depth-tuned neurons from 8-depth sessions in Fig S3L
   ndepths8_median_pref_depth_cm:
-    raw: 51.08802540847145
-    formatted: '51.1'
+    raw: 51.349899470628316
+    formatted: '51.3'
     latex_macro: statSuppDepthPopEightDepthMedianPrefDepth
     description: Median preferred depth (cm) of depth-tuned neurons, 8-depth sessions
       (Fig S3L)
   ndepths8_pref_depth_iqr_cm:
-    raw: 11.764208272478564-239.54208863896528
-    formatted: 11.8--239.5
+    raw: 11.760699368561037-242.48002649081562
+    formatted: 11.8--242.5
     latex_macro: statSuppDepthPopEightDepthPrefDepthIQR
     description: Interquartile range of preferred depth (cm), 8-depth sessions (Fig
       S3L)
   ks_stat_5_vs_8:
-    raw: 0.15981412343891632
-    formatted: $D = 0.160$
+    raw: 0.16162406120139317
+    formatted: $D = 0.162$
     latex_macro: statSuppDepthPopKsStat
     description: KS statistic, log preferred depth of 5- vs 8-depth sessions (Fig
       S3K-L)
   ks_pval_5_vs_8:
-    raw: 3.59785207596945e-120
+    raw: 1.4291824812937825e-122
     formatted: $p < 0.0001$
     latex_macro: statSuppDepthPopKsPval
     description: KS test p-value, log preferred depth of 5- vs 8-depth sessions (Fig
