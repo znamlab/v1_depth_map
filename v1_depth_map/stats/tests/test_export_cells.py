@@ -143,7 +143,6 @@ def _stubs(name):
             rs_range_gi={"below": 38, "within": 210, "above": 37},
             ori_counts={"0": 67, "45": 103, "90": 39, "-45": 5},
             ELONGATION_CUTOFF=1.4,
-            include_treadmill_only=False,
         )
     if name == "figsupp9_v1_depth_map":
         df = _neurons(
