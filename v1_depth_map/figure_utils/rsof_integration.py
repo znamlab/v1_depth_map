@@ -9,7 +9,6 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import Arc, Ellipse, Rectangle
 from scipy import stats
 from cottage_analysis.plotting import rsof_plots, depth_selectivity_plots
-from cottage_analysis.analysis.fit_gaussian_blob import get_gaussian_angle
 
 
 def plot_example_neuron_rsof(
@@ -397,32 +396,6 @@ def plot_treadmill_diagonal_and_traces(
     ax_trace.set_ylabel("DFF", fontsize=fontsize_dict["label"])
     ax_trace.set_xlabel("Time (s)", fontsize=fontsize_dict["label"])
     ax_trace.tick_params(labelsize=fontsize_dict["tick"])
-
-
-def plot_gaussian_theta_distribution(
-    ax, neurons_df, fontsize_dict, col="rsof_popt_closedloop_g2d_treadmill"
-):
-    """
-    Plots a histogram of the 'theta' parameter from 2D Gaussian fits on treadmill data.
-    """
-    thetas = []
-    for popt in neurons_df[col].values:
-        angle = get_gaussian_angle(popt)
-        if not np.isnan(angle):
-            thetas.append(angle)
-
-    if len(thetas) == 0:
-        ax.text(0.5, 0.5, "No theta data", ha="center")
-        return
-
-    thetas_deg = thetas  # already in degrees
-
-    ax.hist(thetas_deg, bins=30, color="orange", alpha=0.7, edgecolor="k")
-    ax.set_xlabel("Gaussian fit angle (degrees)", fontsize=fontsize_dict["label"])
-    ax.set_ylabel("Number of neurons", fontsize=fontsize_dict["label"])
-    ax.tick_params(axis="both", labelsize=fontsize_dict["tick"])
-
-    return ax
 
 
 # Perpendicular offsets from the -45 deg radial spoke, as a fraction of the radial axis
