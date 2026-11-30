@@ -916,7 +916,9 @@ def plot_sftf_3x3_grid(
                 )
                 if row == 1:
                     ax_dir.set_ylabel(
-                        "TF (Hz)", fontsize=fontsize_dict["label"], labelpad=1
+                        "Temporal frequency (Hz)",
+                        fontsize=fontsize_dict["label"],
+                        labelpad=1,
                     )
             else:
                 ax_dir.set_yticks([])
@@ -931,7 +933,9 @@ def plot_sftf_3x3_grid(
                 )
                 if col == 1:
                     ax_dir.set_xlabel(
-                        "SF (cpd)", fontsize=fontsize_dict["label"], labelpad=1
+                        "Spatial frequency (cpd)",
+                        fontsize=fontsize_dict["label"],
+                        labelpad=1,
                     )
             else:
                 ax_dir.set_xticks([])
