@@ -263,3 +263,90 @@ python size_control_all_sessions.py
 # Treadmill column invariant check (read-only verification)
 python v1_depth_map/revisions/migrate_treadmill_columns.py --check
 ```
+
+---
+
+## 9. Frame matching and the November 2026 refits
+
+Summary of `notes/09`–`11` (deleted after the release; full copies in
+`/Volumes/BlackPasspo/agent_cache/notes_backup/`, and in git history at `a552328`).
+
+**Frame matching.** The stimulus of each monitor frame is read from `FrameLog.csv` by its
+`FrameIndex` column (`cottage_analysis` `9083052`, on `reviews` since 15 Nov 2026).
+`synchronisation.ROW_MATCHED_PROJECTS` is empty on `main` and on `release/paper`. Matching by
+row, as before, is one monitor frame (7 ms) late when the log starts at `FrameIndex` 1 and
+1.7–2.8 s late in the PZAG22 treadmill recordings. The 2022 recordings (`PZAG3.4f`, `PZAH6.4b`)
+have no `FrameIndex` column and are matched by row; their logs start with the first frame.
+
+**What was refit with `FrameIndex` matching:**
+
+| What | Sessions | When |
+| :--- | :--- | :--- |
+| All fits (RS/OF, depth, dF/F RF, spike RF) | 13 main-dataset sessions with an offset log: `PZAH10.2d_S20230613`, `S20230628`, `S20230703`; `PZAH10.2f_S20230609`, `S20230615`, `S20230623`, `S20230627`, `S20230912`; `PZAH8.2f_S20230214`, `S20230313`; `PZAH8.2h_S20230202`, `S20230224`, `S20230303` | 28 Nov |
+| Closed-loop depth, RS/OF, single-depth RFs | `PZAH17.1e_S20250313`, `PZAG16.3b_S20250226` | 30 Nov |
+| Treadmill depth (plateau) | `PZAG16.3c_S20250401` | 30 Nov |
+| All sync-dependent fits | 8 PZAG22 sessions | 15 Nov (§6) |
+| Gratings chain (`neurons_df_sftf.pickle`, `cache_gratings/`) | the six grating sessions | 29 Nov |
+| Depth decoders | already `FrameIndex`-matched since the 17–18 Nov rerun | — |
+
+The same campaign fixed the open-loop session list (two playback recordings of
+`PZAH10.2f_S20230606` and `S20230615` had the wrong Flexilims `protocol`: 34 → 36 open-loop
+sessions), ran the 5-fold open-loop `g2d` fit on `ast_neuropil=False` traces for 35 sessions,
+and replaced the last 2024 neuropil-on fits (`PZAH10.2f_S20230908`, `PZAG3.4f_S20220504`,
+`PZAG3.4f_S20220503`).
+
+**Still row-matched in the production files; no figure reads them** (they are removed from the
+copies shipped in the data package):
+- `*_running_treadmill` / `*_notrunning_treadmill` depth columns of `PZAG16.3c_S20250401` and
+  of the 8 PZAG22 sessions (`refit_treadmill_depth.py` carries them over);
+- `PZAG16.3c_S20250401`: the per-frame treadmill RS/OF fits (`*_treadmill` columns and
+  `fit_rs_of_tuning_*_treadmill*.pickle` other than `trial_average_legacy_plateau`), and the
+  `_treadmill_model` / `_treadmill_trial_average_model` variants, depth columns included;
+- `neurons_df_sftf_spks.pickle` of the grating sessions, and the spike variants read by
+  reviewer notebooks;
+- sessions with an offset log that no figure uses: `PZAH10.2d_S20230728`, `PZAH8.2h_S20230314`
+  and three excluded sessions.
+
+The figure notebooks read only the trial-average plateau treadmill fits
+(`load_treadmill_population_neurons_df(per_frame_treadmill=False)`, the default since
+`10c771b`); `revisions/treadmill.ipynb` and the frozen presentations need
+`per_frame_treadmill=True`.
+
+**Things to know:**
+- The depth fit is not bit-reproducible: unaffected sessions change by ~1e-5 and a minority of
+  poorly constrained ROIs land in another optimum. Depth-selective counts move by at most a
+  few cells per session.
+- `depth_tuning_test_*_closedloop_notrunning` is filled only in the refit sessions and NaN
+  elsewhere. No figure reads these columns.
+- `neurons_df_spks.pickle` copies the non-RF columns at build time, but notebooks take only its
+  `rf_*` columns (`pipeline_utils.load_neurons_df`), so a stale copy there is harmless.
+- Multi-CPU RS/OF fit jobs were 10–100× too slow (BLAS oversubscription); use the ROI-batch
+  arrays (`fit_rsof_array`, `refit_rsof_batched.py`, 1 thread).
+- Rebuilding all figure caches takes about 10 h on the laptop and 5.5 h on NEMO.
+- Fig S7 simulated responses were regenerated on 30 Nov (motorised-wheel trace files of the four
+  treadmill sessions, free-locomotion simulation of `PZAG16.3c_S20250401`). The fit script
+  simulates in memory, so a stale trace file only affects the example panel.
+- Fig S10 panel F (direction preference, χ² p = 0.0335 at implied DSI > 1/3) is fragile: it
+  depends on the cut-off, on the number of bins and on the cell selection (p = 0.96 with the
+  model-free `dir_selective` selection).
+- Metadata not cleaned, no effect on figures: Flexilims `protocol` disagrees with the recording
+  name for `PZAH8.2i_S20230220` `R173257` and `R183541`, `PZAH8.2f_S20230210_R181229` and
+  `PZAH10.2f_S20230626_R174919_Fourier`.
+
+**Backups from this campaign** (same folders as §7 unless stated):
+
+| Content | Name |
+| :--- | :--- |
+| Before the open-loop 5-fold refit (38 sessions) | `neurons_df.pickle.bak_20261127` (BlackPasspo), `.bak_20261127_pre_ol_k5` (NEMO) |
+| Before the `FrameIndex` resync (13 sessions) | `*.bak_20261128_pre_index_sync`; on NEMO also `fits_row_sync_backup_20261128/` |
+| Before the revision-session refits | `neurons_df.pickle.pre_frameindex_fix_backup[_20261130]`, `.pre_frameindex_rf_dffs_20261130`, `neurons_df_spks.pickle.pre_frameindex_rf_spks_20261130` |
+| Per-session caches | `psth_crossval.pkl.bak_pre_refit`, `rs_stats.pkl.bak_pre_refit` |
+| Figure caches | `*.bak_pre_refit`, `*.bak_34sessions` (moved to `analysis_removed_20261129/` locally); `*.bak_20261129_pre_refresh` on NEMO |
+| Row-matched gratings | `sftf_regen_frameindex_202611/production_row_matched_backup_20261129/` (NEMO and `agent_cache/`) |
+| Fig S7 simulated files | NEMO `slurm_jobs/simulated_traces_regen_20261130/backup/`, `agent_cache/simulated_traces_backup_20261130/` |
+| Offline database | `offline_database.json.bak_20261115` is a 14 Nov snapshot |
+
+NEMO run folders (`/nemo/lab/znamenskiyp/home/users/blota/slurm_jobs/`):
+`openloop_rsof_refit_20261127/`, `depth_rf_refit_20261127/`, `index_sync_refit_20261128/`,
+`decoder_caches_36sessions_20261128/`, `revision_frameindex_refit_20261129/`,
+`simulated_traces_regen_20261130/`; and `sftf_regen_frameindex_202611/` one level up.
