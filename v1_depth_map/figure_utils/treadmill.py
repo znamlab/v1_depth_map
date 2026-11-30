@@ -425,6 +425,7 @@ def load_treadmill_population_neurons_df(
     percentile=95,
     load_simulated=False,
     load_simulated_trial_average=False,
+    per_frame_treadmill=False,
 ):
     """Load and filter the population `neurons_df` for treadmill-protocol sessions.
 
@@ -433,12 +434,17 @@ def load_treadmill_population_neurons_df(
     "not V1"), in date order, checks that each has a `protocol_base` recording, loads and
     concatenates their `neurons_df` (and, if `load_simulated`, the matching
     simulated-response dataframes), flags depth- and RS/OF-tuned neurons, and adds
-    ellipse/Gaussian-fit-derived columns for both the closed-loop and treadmill fits.
+    ellipse/Gaussian-fit-derived columns for the per-frame closed-loop fits.
+
+    The treadmill RS/OF fits used by the figures are the trial-average ones: their
+    flags and ellipse columns are added by `add_trial_average_rsof_columns`. The per-frame
+    treadmill fits (`*_g2d_treadmill` columns and the per-frame simulated fits) are only
+    read with `per_frame_treadmill=True`.
 
     Significance of the RS/OF (`g2d`) fit is assessed against an empirical null:
     the negative tail of the R-squared distribution is used to estimate the null's
     width, and neurons above `percentile` of that null are flagged as tuned
-    (`rsof_neuron`/`rsof_neuron_treadmill`), see
+    (`rsof_neuron`, and `rsof_neuron_treadmill` with `per_frame_treadmill`), see
     `cottage_analysis.analysis.common_utils.empirical_null_threshold`.
 
     Args:
@@ -463,11 +469,18 @@ def load_treadmill_population_neurons_df(
             `simul_df_treadmill` with the `TA_SIM_SUFFIX` suffix, alongside derived
             ellipse geometry, so the two fit families sit side by side on the same row.
             Requires `load_simulated`. Defaults to False.
+        per_frame_treadmill (bool, optional): Whether to also read the per-frame
+            treadmill RS/OF fits: adds `rsof_neuron_treadmill` and the `g2d_*_treadmill`
+            columns to `neurons_df` and, with `load_simulated`, loads the per-frame
+            simulated treadmill fits (`popt_simulated`, `g2d_theta_treadmill`,
+            `g2d_eccentricity_treadmill` in `simul_df_treadmill`). Defaults to False.
 
     Returns:
         tuple: (neurons_df, simul_df_treadmill, simul_df_spheres, valid_sessions,
-            treadmill_sessions). `simul_df_treadmill`/`simul_df_spheres` are None if
-            `load_simulated` is False.
+            treadmill_sessions). `simul_df_spheres` is None if `load_simulated` is False.
+            `simul_df_treadmill` is None unless `load_simulated` is set together with
+            `load_simulated_trial_average` or `per_frame_treadmill`; without
+            `per_frame_treadmill` it holds only the trial-average simulated fits.
     """
     from cottage_analysis.io_module import suite2p as s2p_io
     from cottage_analysis.analysis import fit_gaussian_blob as fit_gb
@@ -546,6 +559,8 @@ def load_treadmill_population_neurons_df(
         all_dfs.append(neurons_df)
         if load_simulated:
             for which in ["treadmill", "spheres"]:
+                if which == "treadmill" and not per_frame_treadmill:
+                    continue
                 simul_path = neurons_ds.path_full.with_name(
                     f"simulated_responses_fit_{which}_{tdecay}_{trise}_circular.parquet"
                 )
@@ -568,6 +583,7 @@ def load_treadmill_population_neurons_df(
             )
             if ta_path.exists():
                 ta_df = pd.read_parquet(ta_path)
+                ta_df["session"] = session_name
                 ta_df["roi_uid"] = session_name + "_" + ta_df.roi.astype(str)
                 simulated_responses["treadmill_trial_average"].append(ta_df)
             else:
@@ -582,8 +598,10 @@ def load_treadmill_population_neurons_df(
 
     neurons_df = pd.concat(all_dfs, ignore_index=True)
     if load_simulated:
-        simul_df_treadmill = pd.concat(
-            simulated_responses["treadmill"], ignore_index=True
+        simul_df_treadmill = (
+            pd.concat(simulated_responses["treadmill"], ignore_index=True)
+            if per_frame_treadmill
+            else None
         )
         simul_df_spheres = pd.concat(simulated_responses["spheres"], ignore_index=True)
         if load_simulated_trial_average:
@@ -593,17 +611,21 @@ def load_treadmill_population_neurons_df(
                     "load_simulated_trial_average=True but no session had a "
                     "simulated_responses_fit_treadmill_trial_average_plateau parquet."
                 )
-            ta_all = pd.concat(ta_frames, ignore_index=True).drop(columns=["roi"])
+            ta_all = pd.concat(ta_frames, ignore_index=True)
+            id_cols = ["roi", "session", "roi_uid"]
             ta_all = ta_all.rename(
                 columns={
                     col: f"{col}{TA_SIM_SUFFIX}"
                     for col in ta_all.columns
-                    if col != "roi_uid"
+                    if col not in id_cols
                 }
             )
-            simul_df_treadmill = simul_df_treadmill.merge(
-                ta_all, on="roi_uid", how="left"
-            )
+            if per_frame_treadmill:
+                simul_df_treadmill = simul_df_treadmill.merge(
+                    ta_all.drop(columns=["roi", "session"]), on="roi_uid", how="left"
+                )
+            else:
+                simul_df_treadmill = ta_all
     else:
         simul_df_treadmill = None
         simul_df_spheres = None
@@ -624,11 +646,12 @@ def load_treadmill_population_neurons_df(
         out_col="is_depth_neuron_treadmill",
     )
 
-    # Empirical-null significance test for the RS/OF (g2d) fit, closed-loop and treadmill
-    for which, flag_col in [
-        ("", "rsof_neuron"),
-        ("_treadmill", "rsof_neuron_treadmill"),
-    ]:
+    # Empirical-null significance test for the per-frame RS/OF (g2d) fit: closed-loop
+    # and, on request, treadmill
+    per_frame_fits = [("", "rsof_neuron")]
+    if per_frame_treadmill:
+        per_frame_fits.append(("_treadmill", "rsof_neuron_treadmill"))
+    for which, flag_col in per_frame_fits:
         rsq_col = f"rsof_test_rsq_closedloop_g2d{which}"
         rsq_vals = pd.to_numeric(neurons_df[rsq_col], errors="coerce").dropna().values
         finite_vals = rsq_vals[np.isfinite(rsq_vals) & (rsq_vals >= -1)]
@@ -643,12 +666,13 @@ def load_treadmill_population_neurons_df(
     print(
         f"{neurons_df.is_depth_neuron_treadmill.sum()}/{len(neurons_df)} depth tuned neurons in closed loop treadmill"
     )
-    print(
-        f"{neurons_df.rsof_neuron_treadmill.sum()}/{len(neurons_df)} rsof neurons in closed loop treadmill"
-    )
+    if per_frame_treadmill:
+        print(
+            f"{neurons_df.rsof_neuron_treadmill.sum()}/{len(neurons_df)} rsof neurons in closed loop treadmill"
+        )
 
     # Add ellipse properties calculated from fit parameters, for both real and simulated data
-    for which in ["_treadmill", ""]:
+    for which, _ in per_frame_fits:
         popt_col = neurons_df[f"rsof_popt_closedloop_g2d{which}"]
         neurons_df[f"g2d_theta{which}"] = popt_col.apply(fit_gb.get_gaussian_angle)
         neurons_df[f"g2d_semimajor{which}"] = popt_col.apply(
@@ -664,12 +688,13 @@ def load_treadmill_population_neurons_df(
         neurons_df[f"g2d_preferred_OF{which}"] = popt_col.apply(fit_gb.get_preferred_of)
 
     if load_simulated:
-        simul_df_treadmill["g2d_theta_treadmill"] = simul_df_treadmill[
-            "popt_simulated"
-        ].apply(fit_gb.get_gaussian_angle)
-        simul_df_treadmill["g2d_eccentricity_treadmill"] = simul_df_treadmill[
-            "popt_simulated"
-        ].apply(fit_gb.get_gaussian_eccentricity)
+        if per_frame_treadmill:
+            simul_df_treadmill["g2d_theta_treadmill"] = simul_df_treadmill[
+                "popt_simulated"
+            ].apply(fit_gb.get_gaussian_angle)
+            simul_df_treadmill["g2d_eccentricity_treadmill"] = simul_df_treadmill[
+                "popt_simulated"
+            ].apply(fit_gb.get_gaussian_eccentricity)
 
         simul_df_spheres["g2d_theta"] = simul_df_spheres["popt_simulated"].apply(
             fit_gb.get_gaussian_angle
