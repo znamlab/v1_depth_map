@@ -1,7 +1,7 @@
 _meta:
   notebook: methods_dataset_tables
   figure: supp
-  generated_at: '2026-11-19T10:05:57'
+  generated_at: '2026-11-30T10:00:20'
   source: notebook
 metrics:
   closed_loop_neurons:
@@ -30,6 +30,58 @@ metrics:
     latex_macro: statTableSOneClosedLoopIndicators
     description: Calcium indicators (number of mice) in closed loop experiments (Table
       S1)
+  size_control_neurons:
+    raw: 1441
+    formatted: 1,441
+    latex_macro: statTableSOneSizeControlNeurons
+    description: Total recorded neurons in size control experiments (Table S1)
+  size_control_mice:
+    raw: 2
+    formatted: '2'
+    latex_macro: statTableSOneSizeControlMice
+    description: Mice in size control experiments (Table S1)
+  size_control_sessions:
+    raw: 3
+    formatted: '3'
+    latex_macro: statTableSOneSizeControlSessions
+    description: Imaging sessions in size control experiments (Table S1)
+  size_control_sex:
+    raw: 2F
+    formatted: 2F
+    latex_macro: statTableSOneSizeControlSex
+    description: Sex of the mice in size control experiments (Table S1)
+  size_control_indicators:
+    raw: GCaMP6f (2)
+    formatted: GCaMP6f (2)
+    latex_macro: statTableSOneSizeControlIndicators
+    description: Calcium indicators (number of mice) in size control experiments (Table
+      S1)
+  eye_tracking_neurons:
+    raw: 18625
+    formatted: 18,625
+    latex_macro: statTableSOneEyeTrackingNeurons
+    description: Total recorded neurons in eye tracking experiments (Table S1)
+  eye_tracking_mice:
+    raw: 2
+    formatted: '2'
+    latex_macro: statTableSOneEyeTrackingMice
+    description: Mice in eye tracking experiments (Table S1)
+  eye_tracking_sessions:
+    raw: 16
+    formatted: '16'
+    latex_macro: statTableSOneEyeTrackingSessions
+    description: Imaging sessions in eye tracking experiments (Table S1)
+  eye_tracking_sex:
+    raw: 1M, 1F
+    formatted: 1M, 1F
+    latex_macro: statTableSOneEyeTrackingSex
+    description: Sex of the mice in eye tracking experiments (Table S1)
+  eye_tracking_indicators:
+    raw: GCaMP6f (1), GCaMP6s (1)
+    formatted: GCaMP6f (1), GCaMP6s (1)
+    latex_macro: statTableSOneEyeTrackingIndicators
+    description: Calcium indicators (number of mice) in eye tracking experiments (Table
+      S1)
   motorized_wheel_neurons:
     raw: 2573
     formatted: 2,573
@@ -57,8 +109,8 @@ metrics:
     description: Calcium indicators (number of mice) in motorized wheel experiments
       (Table S1)
   open_loop_neurons:
-    raw: 22851
-    formatted: 22,851
+    raw: 23921
+    formatted: 23,921
     latex_macro: statTableSOneOpenLoopNeurons
     description: Total recorded neurons in open loop experiments (Table S1)
   open_loop_mice:
@@ -67,8 +119,8 @@ metrics:
     latex_macro: statTableSOneOpenLoopMice
     description: Mice in open loop experiments (Table S1)
   open_loop_sessions:
-    raw: 34
-    formatted: '34'
+    raw: 36
+    formatted: '36'
     latex_macro: statTableSOneOpenLoopSessions
     description: Imaging sessions in open loop experiments (Table S1)
   open_loop_sex:
@@ -181,7 +233,7 @@ metrics:
     latex_macro: statTableSOneGsixsMice
     description: Mice of the CamKII-tTA x TRE-GCaMP6s (G6s2) line (GCaMP6s), all experiments
   total_recorded_neurons:
-    raw: 77827
-    formatted: 77,827
+    raw: 79268
+    formatted: 79,268
     latex_macro: statTableSOneTotalRecordedNeurons
     description: Total unique recorded neurons across all experiments (Table S1)

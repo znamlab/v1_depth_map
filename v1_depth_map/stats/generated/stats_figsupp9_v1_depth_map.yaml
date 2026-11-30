@@ -1,12 +1,12 @@
 _meta:
   notebook: figsupp9_v1_depth_map
   figure: supp
-  generated_at: '2026-11-18T13:19:39'
+  generated_at: '2026-11-30T09:20:49'
   source: notebook
 metrics:
   rf_n_neurons_total:
-    raw: 16974
-    formatted: 16,974
+    raw: 16952
+    formatted: 16,952
     latex_macro: statSuppNineRFNeuronsTotal
     description: Total depth-selective neurons with significant receptive fields
   rf_n_sessions_total:
@@ -15,63 +15,63 @@ metrics:
     latex_macro: statSuppNineRFSessionsTotal
     description: Total sessions contributing to RF mapping
   rf_near_uncorrected:
-    raw: 4132
-    formatted: 4,132
+    raw: 4177
+    formatted: 4,177
     latex_macro: statSuppNineNearUncorrected
     description: Neurons preferring near depths (<20 cm) uncorrected
   rf_mid_uncorrected:
-    raw: 8100
-    formatted: 8,100
+    raw: 8016
+    formatted: 8,016
     latex_macro: statSuppNineMidUncorrected
     description: Neurons preferring intermediate depths (20-100 cm) uncorrected
   rf_far_uncorrected:
-    raw: 4742
-    formatted: 4,742
+    raw: 4759
+    formatted: 4,759
     latex_macro: statSuppNineFarUncorrected
     description: Neurons preferring far depths (>100 cm) uncorrected
   rf_near_corrected:
-    raw: 3315
-    formatted: 3,315
+    raw: 3356
+    formatted: 3,356
     latex_macro: statSuppNineNearCorrected
     description: Neurons preferring near depths (<20 cm) corrected for viewing angle
   rf_mid_corrected:
-    raw: 7288
-    formatted: 7,288
+    raw: 7203
+    formatted: 7,203
     latex_macro: statSuppNineMidCorrected
     description: Neurons preferring intermediate depths (20-100 cm) corrected for
       viewing angle
   rf_far_corrected:
-    raw: 6371
-    formatted: 6,371
+    raw: 6393
+    formatted: 6,393
     latex_macro: statSuppNineFarCorrected
     description: Neurons preferring far depths (>100 cm) corrected for viewing angle
   gradient_pval_corrected:
-    raw: 4.9001111528122825e-09
-    formatted: $p = 4.90e-09$
+    raw: 2.814452587048605e-09
+    formatted: $p = 2.81e-09$
     latex_macro: statSuppNineGradientPvalCorrected
     description: Significance of 3D RF depth gradient across visual space (corrected)
   gradient_pval_uncorrected:
-    raw: 0.040557886156214376
-    formatted: $p = 0.0406$
+    raw: 0.03820871001238729
+    formatted: $p = 0.0382$
     latex_macro: statSuppNineGradientPvalUncorrected
     description: Significance of depth gradient across visual space (uncorrected)
   ap_correlation_r:
-    raw: -0.13975497571941636
+    raw: -0.1395482593386878
     formatted: $r = -0.140$
     latex_macro: statSuppNineAPCorrR
     description: Correlation between preferred depth and anterior-posterior location
       in V1
   ap_correlation_ci:
     raw:
-    - -0.22747305716101646
-    - -0.0732883049497649
+    - -0.22703918918282515
+    - -0.07286105110869
     formatted: $[-0.227, -0.073]$
     latex_macro: statSuppNineAPCorrCI
     description: 95% CI of the AP correlation, hierarchical bootstrap (mice, sessions,
       neurons)
   ap_correlation_pval:
-    raw: 0.0003
-    formatted: $p = 0.0003$
+    raw: 0.0006
+    formatted: $p = 0.0006$
     latex_macro: statSuppNineAPCorrPval
     description: p-value of correlation between preferred depth and anterior-posterior
       location in V1, two-sided hierarchical bootstrap (mice, sessions, neurons)

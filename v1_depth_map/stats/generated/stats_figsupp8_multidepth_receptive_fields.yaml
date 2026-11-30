@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp8_multidepth_receptive_fields
   figure: supp
-  generated_at: '2026-11-18T10:17:25'
+  generated_at: '2026-11-30T09:24:12'
   source: notebook
 metrics:
   rf_corr_n_neurons:
@@ -22,13 +22,13 @@ metrics:
     latex_macro: statSuppEightRFCorrMice
     description: Number of mice in the RF correlation comparison (Fig S8D)
   rf_corr_median_contra:
-    raw: 0.33399676894859875
-    formatted: $r = 0.334$
+    raw: 0.3327426409473592
+    formatted: $r = 0.333$
     latex_macro: statSuppEightRFCorrMedianContra
     description: Median Pearson r between single- and multi-depth contralateral RF
       volumes (Fig S8D)
   rf_corr_median_ipsi:
-    raw: 0.030534735341280744
+    raw: 0.030752978257216748
     formatted: $r = 0.031$
     latex_macro: statSuppEightRFCorrMedianIpsi
     description: Median Pearson r between single- and multi-depth ipsilateral RF volumes
@@ -78,13 +78,13 @@ metrics:
     latex_macro: statSuppEightSigRFMiceTotal
     description: Number of mice, single- and multi-depth sessions (Fig S8E)
   sig_rf_n_neurons_total:
-    raw: 28999
-    formatted: 28,999
+    raw: 28894
+    formatted: 28,894
     latex_macro: statSuppEightSigRFNeuronsTotal
     description: Depth-tuned neurons, single- and multi-depth sessions (Fig S8E)
   sig_rf_n_sig_neurons_total:
-    raw: 17983
-    formatted: 17,983
+    raw: 17961
+    formatted: 17,961
     latex_macro: statSuppEightSigRFSigNeuronsTotal
     description: Depth-tuned neurons with significant RFs, single- and multi-depth
       sessions (Fig S8E)
@@ -95,8 +95,8 @@ metrics:
     description: Depth-tuned neurons with significant multi-depth RFs in the peak
       depth comparison (Fig S8F)
   peak_depth_spearman_r:
-    raw: 0.5606615682902318
-    formatted: $r = 0.561$
+    raw: 0.559911167244551
+    formatted: $r = 0.560$
     latex_macro: statSuppEightPeakDepthR
     description: Spearman correlation of multi- vs single-depth RF peak depth (Fig
       S8F)
@@ -107,15 +107,15 @@ metrics:
     description: Hierarchical bootstrap p-value over mice and sessions of multi- vs
       single-depth RF peak depth (Fig S8F)
   peak_depth_median_ratio:
-    raw: 0.9392100406025342
-    formatted: '0.939'
+    raw: 0.9411959108784114
+    formatted: '0.941'
     latex_macro: statSuppEightPeakDepthMedianRatio
     description: Median ratio of multi- to single-depth RF peak depth (Fig S8F)
   peak_depth_ratio_iqr:
     raw:
-    - 0.6687090402716057
-    - 1.5061576016632765
-    formatted: 0.669--1.506
+    - 0.6686273612328049
+    - 1.492754275820533
+    formatted: 0.669--1.493
     latex_macro: statSuppEightPeakDepthRatioIQR
     description: Interquartile range of the multi- to single-depth RF peak depth ratio
       (Fig S8F)

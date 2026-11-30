@@ -1,23 +1,23 @@
 _meta:
   notebook: figure2_openloop
   figure: fig2
-  generated_at: '2026-11-18T13:39:41'
+  generated_at: '2026-11-30T09:46:37'
   source: notebook
 metrics:
   openloop_n_depth_neurons_total:
-    raw: 9462
-    formatted: 9,462
+    raw: 9824
+    formatted: 9,824
     latex_macro: statFigTwoOpenLoopTotalDepthNeurons
     description: Total depth-selective neurons in open-loop sessions (Methods L624)
   openloop_n_neurons:
-    raw: 3961
-    formatted: 3,961
+    raw: 4270
+    formatted: 4,270
     latex_macro: statFigTwoOpenLoopNeurons
     description: Depth-selective neurons compared between closed and open loop (Fig
       2H-J)
   openloop_n_sessions:
-    raw: 34
-    formatted: '34'
+    raw: 36
+    formatted: '36'
     latex_macro: statFigTwoOpenLoopSessions
     description: Sessions contributing to the closed vs open loop comparison (Fig
       2H-J)
@@ -27,20 +27,20 @@ metrics:
     latex_macro: statFigTwoOpenLoopMice
     description: Mice contributing to the closed vs open loop comparison (Fig 2H-J)
   amplitude_ratio_median:
-    raw: 0.9846067879944977
-    formatted: '0.98'
+    raw: 0.9863128541510333
+    formatted: '0.99'
     latex_macro: statFigTwoAmpRatioMedian
     description: Median ratio of peak response closed vs open loop, the triangle in
       Fig 2H
   amplitude_ratio_pval:
-    raw: 0.7352
-    formatted: $p = 0.735$
+    raw: 0.7628
+    formatted: $p = 0.763$
     latex_macro: statFigTwoAmpRatioPval
     description: Hierarchical bootstrap p-value of peak response closed vs open loop
       ratio
   rs_correlation_r:
-    raw: 0.46985350243277335
-    formatted: $r = 0.470$
+    raw: 0.4825131871731453
+    formatted: $r = 0.483$
     latex_macro: statFigTwoRSCorrR
     description: Correlation r of preferred running speed (closed vs open loop)
   rs_correlation_pval:
@@ -49,20 +49,20 @@ metrics:
     latex_macro: statFigTwoRSCorrPval
     description: Correlation p-value of preferred running speed (closed vs open loop)
   rs_ratio_median:
-    raw: 1.0453666277718614
-    formatted: '1.0454'
+    raw: 1.0297485802230448
+    formatted: '1.0297'
     latex_macro: statFigTwoRSRatioMedian
     description: Hierarchical bootstrap median of preferred running speed closed vs
       open loop ratio
   rs_ratio_pval:
-    raw: 0.2087
-    formatted: $p = 0.209$
+    raw: 0.2739
+    formatted: $p = 0.274$
     latex_macro: statFigTwoRSRatioPval
     description: Hierarchical bootstrap p-value of preferred running speed closed
       vs open loop ratio
   of_correlation_r:
-    raw: 0.5357179168521328
-    formatted: $r = 0.536$
+    raw: 0.5264434193409421
+    formatted: $r = 0.526$
     latex_macro: statFigTwoOFCorrR
     description: Correlation r of preferred optic flow speed (closed vs open loop)
   of_correlation_pval:
@@ -72,8 +72,8 @@ metrics:
     description: Correlation p-value of preferred optic flow speed (closed vs open
       loop)
   decoder_n_sessions_total:
-    raw: 34
-    formatted: '34'
+    raw: 36
+    formatted: '36'
     latex_macro: statFigTwoDecoderTotalSessions
     description: Sessions for closed vs open loop SVM decoding (Fig 2K)
   decoder_n_sessions_5depth:
@@ -82,8 +82,8 @@ metrics:
     latex_macro: statFigTwoDecoderFiveDepthSessions
     description: Sessions with 5 depths in the decoder comparison (Fig 2K)
   decoder_n_sessions_8depth:
-    raw: 27
-    formatted: '27'
+    raw: 29
+    formatted: '29'
     latex_macro: statFigTwoDecoderEightDepthSessions
     description: Sessions with 8 depths for confusion matrices (Fig 2L)
   decoder_n_mice:
@@ -93,28 +93,28 @@ metrics:
     description: Mice contributing to the closed vs open loop decoder comparison (Fig
       2K)
   decoder_error_diff_median:
-    raw: 0.31001527684661623
-    formatted: '0.31'
+    raw: 0.34427494757758326
+    formatted: '0.34'
     latex_macro: statFigTwoDecoderErrDiffMedian
     description: Median across sessions of open minus closed loop decoding error,
       octaves (Fig 2K)
   decoder_error_diff_ci:
     raw:
     - 0.13206657689961876
-    - 0.46684498148041254
-    formatted: 0.13--0.47
+    - 0.4841923216754611
+    formatted: 0.13--0.48
     latex_macro: statFigTwoDecoderErrDiffCI
     description: Hierarchical bootstrap 95% CI of the median open minus closed loop
       decoding error, octaves
   decoder_error_diff_pval:
-    raw: 0.0021
-    formatted: $p = 0.0021$
+    raw: 0.0017
+    formatted: $p = 0.0017$
     latex_macro: statFigTwoDecoderErrDiffPval
     description: Hierarchical bootstrap p-value (mice, sessions) of open minus closed
       loop decoding error
   decoder_error_closed_lower_n:
-    raw: 29
-    formatted: '29'
+    raw: 31
+    formatted: '31'
     latex_macro: statFigTwoDecoderErrClosedLowerN
     description: Sessions with lower decoding error in closed than open loop (Fig
       2K)
