@@ -1,6 +1,6 @@
 # Manuscript Statistics Manifest (Audit Dashboard)
 
-*Compiled from figure notebook outputs at 2026-11-29 21:43:14.*
+*Compiled from figure notebook outputs at 2026-11-30 08:08:13.*
 
 This document is compiled directly from statistics generated inside the figure notebooks.
 Because each number is written by the exact code cell that generates the corresponding figure panel,
@@ -12,7 +12,7 @@ these values cannot drift out of sync with the figures.
 
 ## Figure 1: Virtual Depth Selectivity & Experience Independence
 
-Source notebook: `figure1_depth_selectivity.ipynb` (notebook, generated 2026-11-29T17:49:37)
+Source notebook: `figure1_depth_selectivity.ipynb` (notebook, generated 2026-11-30T07:48:09)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -29,7 +29,7 @@ Source notebook: `figure1_depth_selectivity.ipynb` (notebook, generated 2026-11-
 | `\statFigOneMultidaySessions` | `19` | 19 | notebook | Number of sessions across consecutive days |
 | `\statFigOneMultidayPairs` | `374` | 374 | notebook | Consecutive day neuron pairs tracked |
 | `\statFigOneMultidayTrackedNeurons` | `234` | 234 | notebook | Unique neurons tracked across consecutive days |
-| `\statFigOneMultidayPrefDepthR` | `$r = 0.819$` | 0.818982070394985 | notebook | Spearman correlation of preferred depth on day N vs day N+1 (Fig 1P) |
+| `\statFigOneMultidayPrefDepthR` | `$r = 0.818$` | 0.8183509512179307 | notebook | Spearman correlation of preferred depth on day N vs day N+1 (Fig 1P) |
 | `\statFigOneMultidayPrefDepthPval` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap p-value over mice and sessions of day N vs day N+1 preferred depth correlation (Fig 1P) |
 
 ## Figure 2: Visuomotor Integration Models & Open-Loop Replay
@@ -81,7 +81,7 @@ Source notebook: `figure2_rsof_integration.ipynb` (notebook, generated 2026-11-2
 
 ## Figure 3: Motorized Wheel & Visuomotor Gain Modulation
 
-Source notebook: `figure3_depth_cells.ipynb` (notebook, generated 2026-11-29T17:15:27)
+Source notebook: `figure3_depth_cells.ipynb` (notebook, generated 2026-11-30T07:50:33)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -113,14 +113,14 @@ Source notebook: `figure3_depth_cells.ipynb` (notebook, generated 2026-11-29T17:
 
 ## Figure 4: Three-Dimensional Receptive Fields
 
-Source notebook: `figure4_receptive_fields.ipynb` (notebook, generated 2026-11-29T17:23:52)
+Source notebook: `figure4_receptive_fields.ipynb` (notebook, generated 2026-11-30T08:08:01)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
 | `\statFigFourPopNeurons` | `1,009` | 1009 | notebook | Depth-tuned neurons with significant multi-depth RFs (Fig 4E) |
 | `\statFigFourPopSessions` | `5` | 5 | notebook | Multi-depth sessions contributing neurons (Fig 4E) |
 | `\statFigFourPopMice` | `4` | 4 | notebook | Mice contributing neurons (Fig 4E) |
-| `\statFigFourPopR` | `$r = 0.518$` | 0.5181550035619307 | notebook | Spearman correlation of RF vs trial-averaged preferred depth (Fig 4E) |
+| `\statFigFourPopR` | `$r = 0.518$` | 0.5181915514319122 | notebook | Spearman correlation of RF vs trial-averaged preferred depth (Fig 4E) |
 | `\statFigFourPopPval` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap p-value over mice and sessions of RF vs trial-averaged preferred depth correlation (Fig 4E) |
 | `\statFigFourRFDistNeurons` | `16,952` | 16952 | notebook | Depth-tuned neurons with significant RFs in pairwise distance analysis (Fig 4I-K) |
 | `\statFigFourRFDistSessions` | `84` | 84 | notebook | Sessions in pairwise distance analysis (Fig 4I-K) |
@@ -293,7 +293,7 @@ Source notebook: `figsupp6_openloop.ipynb` (notebook, generated 2026-11-29T16:39
 | `\statSuppOpenloopRSCorrEightDepthsSessions` | `29` | 29 | notebook | Number of open-loop sessions with 8 virtual depths (Fig S6D) |
 | `\statSuppOpenloopRSCorrEightDepthsMice` | `5` | 5 | notebook | Number of mice with open-loop sessions with 8 virtual depths (Fig S6D) |
 
-Source notebook: `figsupp7_simulation_control.ipynb` (notebook, generated 2026-11-29T16:41:17)
+Source notebook: `figsupp7_simulation_control.ipynb` (notebook, generated 2026-11-30T07:40:25)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -306,15 +306,15 @@ Source notebook: `figsupp7_simulation_control.ipynb` (notebook, generated 2026-1
 | `\statSuppSimulSessions` | `4` | 4 | notebook | Sessions included in simulation control (Fig S7) |
 | `\statSuppSimulMice` | `4` | 4 | notebook | Mice included in simulation control (Fig S7) |
 
-Source notebook: `figsupp8_multidepth_receptive_fields.ipynb` (notebook, generated 2026-11-29T16:45:06)
+Source notebook: `figsupp8_multidepth_receptive_fields.ipynb` (notebook, generated 2026-11-30T07:44:16)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
 | `\statSuppEightRFCorrNeurons` | `1,009` | 1009 | notebook | Depth-tuned neurons with significant multi-depth RFs in the RF correlation comparison (Fig S8D) |
 | `\statSuppEightRFCorrSessions` | `5` | 5 | notebook | Number of multi-depth sessions in the RF correlation comparison (Fig S8D) |
 | `\statSuppEightRFCorrMice` | `4` | 4 | notebook | Number of mice in the RF correlation comparison (Fig S8D) |
-| `\statSuppEightRFCorrMedianContra` | `$r = 0.334$` | 0.33399676894859875 | notebook | Median Pearson r between single- and multi-depth contralateral RF volumes (Fig S8D) |
-| `\statSuppEightRFCorrMedianIpsi` | `$r = 0.031$` | 0.030534735341280744 | notebook | Median Pearson r between single- and multi-depth ipsilateral RF volumes (Fig S8D) |
+| `\statSuppEightRFCorrMedianContra` | `$r = 0.333$` | 0.3327426409473592 | notebook | Median Pearson r between single- and multi-depth contralateral RF volumes (Fig S8D) |
+| `\statSuppEightRFCorrMedianIpsi` | `$r = 0.031$` | 0.030752978257216748 | notebook | Median Pearson r between single- and multi-depth ipsilateral RF volumes (Fig S8D) |
 | `\statSuppEightRFCorrPval` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap p-value over mice and sessions, contralateral vs ipsilateral RF correlations (Fig S8D) |
 | `\statSuppEightSigRFSessionsSingle` | `84` | 84 | notebook | Number of single-depth sessions (Fig S8E) |
 | `\statSuppEightSigRFMedianSingle` | `46.4\%` | 0.464367816091954 | notebook | Median proportion of depth-tuned neurons with significant RFs across single-depth sessions (Fig S8E) |
@@ -326,10 +326,10 @@ Source notebook: `figsupp8_multidepth_receptive_fields.ipynb` (notebook, generat
 | `\statSuppEightSigRFNeuronsTotal` | `28,894` | 28894 | notebook | Depth-tuned neurons, single- and multi-depth sessions (Fig S8E) |
 | `\statSuppEightSigRFSigNeuronsTotal` | `17,961` | 17961 | notebook | Depth-tuned neurons with significant RFs, single- and multi-depth sessions (Fig S8E) |
 | `\statSuppEightPeakDepthNeurons` | `1,009` | 1009 | notebook | Depth-tuned neurons with significant multi-depth RFs in the peak depth comparison (Fig S8F) |
-| `\statSuppEightPeakDepthR` | `$r = 0.561$` | 0.5606615682902318 | notebook | Spearman correlation of multi- vs single-depth RF peak depth (Fig S8F) |
+| `\statSuppEightPeakDepthR` | `$r = 0.560$` | 0.559911167244551 | notebook | Spearman correlation of multi- vs single-depth RF peak depth (Fig S8F) |
 | `\statSuppEightPeakDepthPval` | `$p < 0.0001$` | 0.0 | notebook | Hierarchical bootstrap p-value over mice and sessions of multi- vs single-depth RF peak depth (Fig S8F) |
-| `\statSuppEightPeakDepthMedianRatio` | `0.939` | 0.9392100406025342 | notebook | Median ratio of multi- to single-depth RF peak depth (Fig S8F) |
-| `\statSuppEightPeakDepthRatioIQR` | `0.669--1.506` | [0.6687090402716057, 1.5061576016632765] | notebook | Interquartile range of the multi- to single-depth RF peak depth ratio (Fig S8F) |
+| `\statSuppEightPeakDepthMedianRatio` | `0.941` | 0.9411959108784114 | notebook | Median ratio of multi- to single-depth RF peak depth (Fig S8F) |
+| `\statSuppEightPeakDepthRatioIQR` | `0.669--1.493` | [0.6686273612328049, 1.492754275820533] | notebook | Interquartile range of the multi- to single-depth RF peak depth ratio (Fig S8F) |
 
 Source notebook: `figsupp9_v1_depth_map.ipynb` (notebook, generated 2026-11-29T16:41:28)
 

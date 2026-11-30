@@ -1,7 +1,7 @@
 _meta:
   notebook: figure4_receptive_fields
   figure: fig4
-  generated_at: '2026-11-29T17:23:52'
+  generated_at: '2026-11-30T08:08:01'
   source: notebook
 metrics:
   pop_n_neurons:
@@ -20,7 +20,7 @@ metrics:
     latex_macro: statFigFourPopMice
     description: Mice contributing neurons (Fig 4E)
   pop_spearman_r:
-    raw: 0.5181550035619307
+    raw: 0.5181915514319122
     formatted: $r = 0.518$
     latex_macro: statFigFourPopR
     description: Spearman correlation of RF vs trial-averaged preferred depth (Fig

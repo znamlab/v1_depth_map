@@ -1,7 +1,7 @@
 _meta:
   notebook: figure1_depth_selectivity
   figure: fig1
-  generated_at: '2026-11-29T17:49:37'
+  generated_at: '2026-11-30T07:48:09'
   source: notebook
 metrics:
   n_sessions_total:
@@ -70,8 +70,8 @@ metrics:
     latex_macro: statFigOneMultidayTrackedNeurons
     description: Unique neurons tracked across consecutive days
   multiday_pref_depth_r:
-    raw: 0.818982070394985
-    formatted: $r = 0.819$
+    raw: 0.8183509512179307
+    formatted: $r = 0.818$
     latex_macro: statFigOneMultidayPrefDepthR
     description: Spearman correlation of preferred depth on day N vs day N+1 (Fig
       1P)
