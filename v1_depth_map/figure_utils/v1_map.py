@@ -633,6 +633,7 @@ def plot_panels_bcd(
     yrange,
     xlims,
     ylims,
+    pixel_size=6.395,
 ):
     """Plot Panels B-D: Cortical distributions of azimuth, elevation, and preferred depth."""
     cols = ["rf_azi", "rf_ele", "log_preferred_depth"]
@@ -700,6 +701,19 @@ def plot_panels_bcd(
         ax_bot.set_xlabel("")
         ax_bot.set_ylabel("")
         add_visual_area_contours(ax_bot, mode="black", linewidth=0.8)
+
+        # Scale bar of 1 mm (same length in um as Panel A) at bottom right of Panel D
+        if icol == 2:
+            scalebar_length_px = 1000.0 / pixel_size
+            scalebar_height_px = scalebar_length_px * 0.07
+            rect_sb = plt.Rectangle(
+                (xlims[0] + 30, ylims[1] - 30 - scalebar_height_px),
+                scalebar_length_px,
+                scalebar_height_px,
+                color="black",
+                zorder=12,
+            )
+            ax_bot.add_patch(rect_sb)
 
         # Colorbar
         ax_cbar = fig.add_axes(rects_cbar[icol])
@@ -895,6 +909,7 @@ def assemble_figure_5(
         yrange,
         xlims,
         ylims,
+        pixel_size=pixel_size,
     )
 
     # Panel E: Preferred virtual depth map across visual space
