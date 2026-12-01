@@ -1,7 +1,7 @@
 _meta:
   notebook: figure4_receptive_fields
   figure: fig4
-  generated_at: '2026-11-30T10:00:00'
+  generated_at: '2026-12-01T08:11:12'
   source: notebook
 metrics:
   pop_n_neurons:
@@ -31,6 +31,19 @@ metrics:
     latex_macro: statFigFourPopPval
     description: Hierarchical bootstrap p-value over mice and sessions of RF vs trial-averaged
       preferred depth correlation (Fig 4E)
+  pop_spearman_ci:
+    raw:
+    - 0.39678227955026707
+    - 0.6483224823625289
+    formatted: $[0.397, 0.648]$
+    latex_macro: statFigFourPopCI
+    description: 95% CI of the RF vs trial-averaged preferred depth correlation, hierarchical
+      bootstrap (mice, sessions, neurons) (Fig 4E)
+  pop_n_boots:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statFigFourPopNBoots
+    description: Hierarchical bootstrap resamples of the Fig 4E correlation
   rf_dist_n_neurons:
     raw: 16952
     formatted: 16,952

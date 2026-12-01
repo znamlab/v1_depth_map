@@ -1,7 +1,7 @@
 _meta:
   notebook: figure2_rsof_integration
   figure: fig2
-  generated_at: '2026-11-30T09:47:33'
+  generated_at: '2026-12-01T07:52:39'
   source: notebook
 metrics:
   model_comparison_n_sessions:
@@ -27,6 +27,17 @@ metrics:
     latex_macro: statFigTwoConjunctiveThreshold
     description: Empirical null R² threshold for the 2D conjunctive model (Methods
       L638)
+  model_comparison_n_mice:
+    raw: 7
+    formatted: '7'
+    latex_macro: statFigTwoModelMice
+    description: Mice contributing sessions to the model comparison (Fig 2E)
+  model_comparison_n_boots:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statFigTwoModelNBoots
+    description: Hierarchical bootstrap resamples (mice, sessions) of the model comparison
+      (Fig 2E)
   model_comparison_pval_grs_vs_gof:
     raw: 5.0e-05
     formatted: $p < 0.0001$
@@ -34,6 +45,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       Running speed vs Optic flow: median difference -0.056, 95% CI [-0.093, -0.029],
       20,000 resamples (Fig 2E)'
+  model_comparison_diff_grs_vs_gof:
+    raw: -0.0564728772832628
+    formatted: '-0.056'
+    latex_macro: statFigTwoDiffRunningSpeedVsOpticFlow
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by Running speed minus Optic flow (Fig 2E)
+  model_comparison_ci_grs_vs_gof:
+    raw:
+    - -0.09345679012345678
+    - -0.02930402930402931
+    formatted: $[-0.093, -0.029]$
+    latex_macro: statFigTwoCIRunningSpeedVsOpticFlow
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      Running speed minus Optic flow (Fig 2E)
   model_comparison_pval_grs_vs_gratio:
     raw: 5.0e-05
     formatted: $p < 0.0001$
@@ -41,6 +66,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       Running speed vs RS/OF: median difference -0.072, 95% CI [-0.116, -0.039], 20,000
       resamples (Fig 2E)'
+  model_comparison_diff_grs_vs_gratio:
+    raw: -0.0719104121543146
+    formatted: '-0.072'
+    latex_macro: statFigTwoDiffRunningSpeedVsRsOfRatio
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by Running speed minus RS/OF (Fig 2E)
+  model_comparison_ci_grs_vs_gratio:
+    raw:
+    - -0.11580428525743525
+    - -0.0389041095890411
+    formatted: $[-0.116, -0.039]$
+    latex_macro: statFigTwoCIRunningSpeedVsRsOfRatio
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      Running speed minus RS/OF (Fig 2E)
   model_comparison_pval_grs_vs_gadd:
     raw: 5.0e-05
     formatted: $p < 0.0001$
@@ -48,6 +87,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       Running speed vs Additive: median difference -0.317, 95% CI [-0.372, -0.293],
       20,000 resamples (Fig 2E)'
+  model_comparison_diff_grs_vs_gadd:
+    raw: -0.3171028606208156
+    formatted: '-0.317'
+    latex_macro: statFigTwoDiffRunningSpeedVsAdditive
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by Running speed minus Additive (Fig 2E)
+  model_comparison_ci_grs_vs_gadd:
+    raw:
+    - -0.37209302325581395
+    - -0.2930843879481175
+    formatted: $[-0.372, -0.293]$
+    latex_macro: statFigTwoCIRunningSpeedVsAdditive
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      Running speed minus Additive (Fig 2E)
   model_comparison_pval_grs_vs_g2d:
     raw: 5.0e-05
     formatted: $p < 0.0001$
@@ -55,6 +108,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       Running speed vs Conjunctive: median difference -0.360, 95% CI [-0.427, -0.315],
       20,000 resamples (Fig 2E)'
+  model_comparison_diff_grs_vs_g2d:
+    raw: -0.3597767392704394
+    formatted: '-0.360'
+    latex_macro: statFigTwoDiffRunningSpeedVsConjunctive
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by Running speed minus Conjunctive (Fig 2E)
+  model_comparison_ci_grs_vs_g2d:
+    raw:
+    - -0.42742013380029087
+    - -0.31503050471436495
+    formatted: $[-0.427, -0.315]$
+    latex_macro: statFigTwoCIRunningSpeedVsConjunctive
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      Running speed minus Conjunctive (Fig 2E)
   model_comparison_pval_gof_vs_gratio:
     raw: 0.3203
     formatted: $p = 0.32$
@@ -62,6 +129,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       Optic flow vs RS/OF: median difference -0.014, 95% CI [-0.054, 0.014], 20,000
       resamples (Fig 2E)'
+  model_comparison_diff_gof_vs_gratio:
+    raw: -0.014449224774738215
+    formatted: '-0.014'
+    latex_macro: statFigTwoDiffOpticFlowVsRsOfRatio
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by Optic flow minus RS/OF (Fig 2E)
+  model_comparison_ci_gof_vs_gratio:
+    raw:
+    - -0.05449035313074822
+    - 0.01433691756272401
+    formatted: $[-0.054, 0.014]$
+    latex_macro: statFigTwoCIOpticFlowVsRsOfRatio
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      Optic flow minus RS/OF (Fig 2E)
   model_comparison_pval_gof_vs_gadd:
     raw: 5.0e-05
     formatted: $p < 0.0001$
@@ -69,6 +150,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       Optic flow vs Additive: median difference -0.263, 95% CI [-0.326, -0.211], 20,000
       resamples (Fig 2E)'
+  model_comparison_diff_gof_vs_gadd:
+    raw: -0.2629189189189189
+    formatted: '-0.263'
+    latex_macro: statFigTwoDiffOpticFlowVsAdditive
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by Optic flow minus Additive (Fig 2E)
+  model_comparison_ci_gof_vs_gadd:
+    raw:
+    - -0.32624988141542544
+    - -0.21082799865229138
+    formatted: $[-0.326, -0.211]$
+    latex_macro: statFigTwoCIOpticFlowVsAdditive
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      Optic flow minus Additive (Fig 2E)
   model_comparison_pval_gof_vs_g2d:
     raw: 5.0e-05
     formatted: $p < 0.0001$
@@ -76,6 +171,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       Optic flow vs Conjunctive: median difference -0.300, 95% CI [-0.386, -0.257],
       20,000 resamples (Fig 2E)'
+  model_comparison_diff_gof_vs_g2d:
+    raw: -0.30032320620555913
+    formatted: '-0.300'
+    latex_macro: statFigTwoDiffOpticFlowVsConjunctive
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by Optic flow minus Conjunctive (Fig 2E)
+  model_comparison_ci_gof_vs_g2d:
+    raw:
+    - -0.3860468349994039
+    - -0.2572890025575448
+    formatted: $[-0.386, -0.257]$
+    latex_macro: statFigTwoCIOpticFlowVsConjunctive
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      Optic flow minus Conjunctive (Fig 2E)
   model_comparison_pval_gratio_vs_gadd:
     raw: 5.0e-05
     formatted: $p < 0.0001$
@@ -83,6 +192,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       RS/OF vs Additive: median difference -0.244, 95% CI [-0.317, -0.193], 20,000
       resamples (Fig 2E)'
+  model_comparison_diff_gratio_vs_gadd:
+    raw: -0.24388514711095358
+    formatted: '-0.244'
+    latex_macro: statFigTwoDiffRsOfRatioVsAdditive
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by RS/OF minus Additive (Fig 2E)
+  model_comparison_ci_gratio_vs_gadd:
+    raw:
+    - -0.3171291866028708
+    - -0.1929245283018868
+    formatted: $[-0.317, -0.193]$
+    latex_macro: statFigTwoCIRsOfRatioVsAdditive
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      RS/OF minus Additive (Fig 2E)
   model_comparison_pval_gratio_vs_g2d:
     raw: 5.0e-05
     formatted: $p < 0.0001$
@@ -90,6 +213,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       RS/OF vs Conjunctive: median difference -0.287, 95% CI [-0.359, -0.231], 20,000
       resamples (Fig 2E)'
+  model_comparison_diff_gratio_vs_g2d:
+    raw: -0.28685754604872254
+    formatted: '-0.287'
+    latex_macro: statFigTwoDiffRsOfRatioVsConjunctive
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by RS/OF minus Conjunctive (Fig 2E)
+  model_comparison_ci_gratio_vs_g2d:
+    raw:
+    - -0.35898585142592776
+    - -0.23116483516483516
+    formatted: $[-0.359, -0.231]$
+    latex_macro: statFigTwoCIRsOfRatioVsConjunctive
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      RS/OF minus Conjunctive (Fig 2E)
   model_comparison_pval_gadd_vs_g2d:
     raw: 0.2797
     formatted: $p = 0.28$
@@ -97,6 +234,20 @@ metrics:
     description: 'Hierarchical bootstrap on the proportion of neurons best fit by
       Additive vs Conjunctive: median difference -0.044, 95% CI [-0.115, 0.039], 20,000
       resamples (Fig 2E)'
+  model_comparison_diff_gadd_vs_g2d:
+    raw: -0.04385049019607845
+    formatted: '-0.044'
+    latex_macro: statFigTwoDiffAdditiveVsConjunctive
+    description: Median bootstrap difference in the proportion of neurons best fit
+      by Additive minus Conjunctive (Fig 2E)
+  model_comparison_ci_gadd_vs_g2d:
+    raw:
+    - -0.11477987421383651
+    - 0.038821507984636246
+    formatted: $[-0.115, 0.039]$
+    latex_macro: statFigTwoCIAdditiveVsConjunctive
+    description: 95% CI of the difference in the proportion of neurons best fit by
+      Additive minus Conjunctive (Fig 2E)
   model_comparison_max_pval:
     raw: 5.0e-05
     formatted: $p < 0.0001$

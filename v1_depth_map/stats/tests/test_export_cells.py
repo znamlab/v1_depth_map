@@ -63,6 +63,8 @@ def _stubs(name):
             x_vals=list(range(345)),
             rho_md=np.float64(0.71),
             pval_md=np.float64(0.0),
+            ci_md=np.array([0.65, 0.77]),
+            N_BOOTS_MD=20000,
             mouse_list=pd.DataFrame({"sex": ["male"] + ["female"] * 6}),
         )
     if name == "figure2_openloop":
@@ -76,13 +78,17 @@ def _stubs(name):
             ),
             ratios=pd.Series(rng.lognormal(0, 0.3, 3948)),
             pval_amp=np.float64(5.5e-07),
+            ci_amp=np.array([0.95, 1.02]),
             r_rs=np.array([0.5512674]),
             pval_rs=np.float64(0.0),
+            ci_rs=np.array([0.42, 0.55]),
             # the preferred-RS ratio test, whose r is an ndarray like all the others
             r=np.array([1.00004]),
             pval=np.float64(0.6238),
             r_of=np.array([0.7101559]),
             pval_of=np.float64(0.002),
+            ci_of=np.array([0.47, 0.58]),
+            n_boots=20000,
             # decoder error bootstrap: median open - closed (octaves), CI, p, counts
             r_err=np.array([0.35]),
             ci_err=np.array([0.2, 0.5]),
@@ -116,6 +122,8 @@ def _stubs(name):
             }
         return dict(
             neurons_df_sig=_neurons(12000),
+            # one row per session, as the bootstrap cell builds it (no mouse column)
+            sessions_df=pd.DataFrame({"session": SESSIONS}),
             results_all=_neurons(
                 25000,
                 extra={
@@ -134,6 +142,9 @@ def _stubs(name):
             n_pop_k=271,
             r_f=np.float64(0.42),
             pval_f=np.float64(0.0021),
+            ci_f=np.array([0.31, 0.52]),
+            stat_df_f=_neurons(271),
+            N_BOOTS_F=20000,
             n_pop=285,
             n_elong=266,
             n_sessions=4,
@@ -156,6 +167,15 @@ def _stubs(name):
             neurons_df_sig=df,
             p_val_corrected=7.4e-09,
             p_val_uncorrected=0.0175,
+            # ztest_2d statistic, mean bootstrap slopes (k_azi, k_ele) and their
+            # percentile CIs (rows: 2.5 / 97.5, columns: azimuth / elevation)
+            d2_corrected=37.5,
+            d2_uncorrected=8.1,
+            slopes_corrected=np.array([-0.0031, 0.0045]),
+            slopes_uncorrected=np.array([-0.0012, 0.0021]),
+            slopes_ci_corrected=np.array([[-0.0040, 0.0030], [-0.0022, 0.0060]]),
+            slopes_ci_uncorrected=np.array([[-0.0025, 0.0005], [0.0001, 0.0040]]),
+            coefs_corrected=rng.normal(size=(20000, 2)),
             # AP correlation: Spearman r, hierarchical bootstrap CI and p (floored at
             # 1 / n_boot), computed by the stats lines above the export marker
             r_ap_val=np.float64(-0.140),
@@ -194,6 +214,8 @@ def _stubs(name):
             r_pop_val=np.float64(0.518),
             p_pop=np.float64(0.0),
             p_pop_fmt="$p < 0.0001$",
+            ci_pop=np.array([0.45, 0.58]),
+            N_BOOTS_POP=20000,
             OUT_SFX="_spks",
         )
     if name == "figsupp8_multidepth_receptive_fields":
@@ -291,20 +313,27 @@ def _stubs(name):
                     "pval_ratio": 0.588,
                     "r_corr": 0.769,
                     "pval_corr": 1.8e-62,
+                    "ci_ratio": [0.98, 1.12],
+                    "ci_corr": [0.70, 0.82],
                 },
                 {
                     "median_ratio": 1.00,
                     "pval_ratio": 0.812,
                     "r_corr": 0.754,
                     "pval_corr": 5.5e-59,
+                    "ci_ratio": [0.93, 1.07],
+                    "ci_corr": [0.69, 0.81],
                 },
                 {
                     "median_ratio": 1.00,
                     "pval_ratio": 0.951,
                     "r_corr": 0.766,
                     "pval_corr": 8.4e-62,
+                    "ci_ratio": [0.94, 1.06],
+                    "ci_corr": [0.70, 0.82],
                 },
             ],
+            n_boots=20000,
         )
     if name == "figsupp5_rsof":
         return dict(

@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp10_gratings
   figure: supp
-  generated_at: '2026-11-30T09:49:22'
+  generated_at: '2026-12-01T07:54:31'
   source: notebook
 metrics:
   n_neurons:
@@ -87,6 +87,23 @@ metrics:
     formatted: $p < 0.0001$
     latex_macro: statRevGratOverlapP
     description: Mantel-Haenszel test of the pooled odds ratio over sessions
+  overlap_chi2:
+    raw: 18.05428459760216
+    formatted: '18.05'
+    latex_macro: statRevGratOverlapChiSq
+    description: Mantel-Haenszel chi2 statistic (1 df) of the pooled odds ratio over
+      sessions (D)
+  corr_n_boots:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statRevGratCorrNBoots
+    description: Hierarchical bootstrap resamples (sessions, neurons) of the correlations
+      (G-J) and preference shifts (M-P)
+  dsi_n_perm:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statRevGratDsiNPerm
+    description: Permutations of the depth labels within sessions, DSI test (E)
   speedDepth_n:
     raw: 390
     formatted: '390'
@@ -103,6 +120,14 @@ metrics:
     latex_macro: statRevGratSpeedDepthP
     description: Hierarchical bootstrap (sessions) p, preferred grating speed vs preferred
       depth (G)
+  speedDepth_ci:
+    raw:
+    - -0.2862323149080117
+    - -0.04307724407815234
+    formatted: $[-0.29, -0.04]$
+    latex_macro: statRevGratSpeedDepthCI
+    description: 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons),
+      preferred grating speed vs preferred depth (G)
   speedDepth_p_holm:
     raw: 0.0324
     formatted: $p = 0.0324$
@@ -125,6 +150,14 @@ metrics:
     latex_macro: statRevGratTfDepthP
     description: Hierarchical bootstrap (sessions) p, preferred TF vs preferred depth
       (H)
+  tfDepth_ci:
+    raw:
+    - -0.13740175441503738
+    - 0.17775120123313953
+    formatted: $[-0.14, 0.18]$
+    latex_macro: statRevGratTfDepthCI
+    description: 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons),
+      preferred TF vs preferred depth (H)
   tfDepth_p_holm:
     raw: 1.0
     formatted: $p = 1$
@@ -147,6 +180,14 @@ metrics:
     latex_macro: statRevGratSfDepthP
     description: Hierarchical bootstrap (sessions) p, preferred SF vs preferred depth
       (I)
+  sfDepth_ci:
+    raw:
+    - 0.1324126951361036
+    - 0.45346235716782074
+    formatted: $[0.13, 0.45]$
+    latex_macro: statRevGratSfDepthCI
+    description: 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons),
+      preferred SF vs preferred depth (I)
   sfDepth_p_holm:
     raw: 0.0324
     formatted: $p = 0.0324$
@@ -169,6 +210,14 @@ metrics:
     latex_macro: statRevGratSfOfP
     description: Hierarchical bootstrap (sessions) p, preferred SF vs preferred optic
       flow (J)
+  sfOf_ci:
+    raw:
+    - -0.5193901096318836
+    - -0.17897208976532894
+    formatted: $[-0.52, -0.18]$
+    latex_macro: statRevGratSfOfCI
+    description: 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons),
+      preferred SF vs preferred optic flow (J)
   sfOf_p_holm:
     raw: 0.005
     formatted: $p = 0.005$
@@ -191,6 +240,14 @@ metrics:
     latex_macro: statRevGratSfRsP
     description: Hierarchical bootstrap (sessions) p, preferred SF vs preferred running
       speed (not shown)
+  sfRs_ci:
+    raw:
+    - -0.41329930120515423
+    - 0.20577489793052303
+    formatted: $[-0.41, 0.21]$
+    latex_macro: statRevGratSfRsCI
+    description: 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons),
+      preferred SF vs preferred running speed (not shown)
   sfRs_p_holm:
     raw: 1.0
     formatted: $p = 1$
@@ -229,6 +286,23 @@ metrics:
     formatted: '359'
     latex_macro: statRevGratDirTunedOtherN
     description: Other neurons with implied DSI > 0.33 (F)
+  dir_chi2:
+    raw: 15.20003085137759
+    formatted: '15.20'
+    latex_macro: statRevGratDirChiSq
+    description: chi2 statistic (7 df), preferred drift direction (8 bins), depth
+      selective vs other (F)
+  dir_cramers_v:
+    raw: 0.17813714106227393
+    formatted: '0.18'
+    latex_macro: statRevGratDirCramersV
+    description: Cramér's V of the preferred drift direction (8 bins) x depth selective
+      vs other table (F)
+  dir_df:
+    raw: 7
+    formatted: '7'
+    latex_macro: statRevGratDirDf
+    description: Degrees of freedom of the preferred drift direction chi2 test (F)
   dir_p:
     raw: 0.0335190967334203
     formatted: $p = 0.0335$

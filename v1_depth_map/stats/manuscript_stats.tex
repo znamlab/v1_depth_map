@@ -1,7 +1,7 @@
 % ==============================================================================
 % Auto-generated from figure notebook outputs - DO NOT EDIT MANUALLY
-% Compiled at: 2026-11-30 13:51:49
-% All 275 values were written by a notebook run.
+% Compiled at: 2026-12-01 08:11:32
+% All 339 values were written by a notebook run.
 % ==============================================================================
 
 % --- Figure 1: Depth Selectivity & Stability ---
@@ -51,6 +51,12 @@
 % Hierarchical bootstrap p-value over mice and sessions of day N vs day N+1 preferred depth correlation (Fig 1P)
 \providecommand{\statFigOneMultidayPrefDepthPval}{$p < 0.0001$}
 \renewcommand{\statFigOneMultidayPrefDepthPval}{$p < 0.0001$}
+% 95% CI of the day N vs day N+1 preferred depth correlation, hierarchical bootstrap (mice, sessions, pairs) (Fig 1P)
+\providecommand{\statFigOneMultidayPrefDepthCI}{$[0.682, 0.920]$}
+\renewcommand{\statFigOneMultidayPrefDepthCI}{$[0.682, 0.920]$}
+% Hierarchical bootstrap resamples of the Fig 1P correlation
+\providecommand{\statFigOneMultidayNBoots}{20,000}
+\renewcommand{\statFigOneMultidayNBoots}{20,000}
 
 % --- Figure 2: Visuomotor Integration Models & Open Loop ---
 % from figure2_openloop.ipynb (notebook)
@@ -72,12 +78,18 @@
 % Hierarchical bootstrap p-value of peak response closed vs open loop ratio
 \providecommand{\statFigTwoAmpRatioPval}{$p = 0.763$}
 \renewcommand{\statFigTwoAmpRatioPval}{$p = 0.763$}
+% 95% CI of the median peak response ratio closed vs open loop, hierarchical bootstrap (mice, sessions, neurons) (Fig 2H)
+\providecommand{\statFigTwoAmpRatioCI}{$[0.96, 1.23]$}
+\renewcommand{\statFigTwoAmpRatioCI}{$[0.96, 1.23]$}
 % Correlation r of preferred running speed (closed vs open loop)
 \providecommand{\statFigTwoRSCorrR}{$r = 0.483$}
 \renewcommand{\statFigTwoRSCorrR}{$r = 0.483$}
 % Correlation p-value of preferred running speed (closed vs open loop)
 \providecommand{\statFigTwoRSCorrPval}{$p < 0.0001$}
 \renewcommand{\statFigTwoRSCorrPval}{$p < 0.0001$}
+% 95% CI of the preferred running speed correlation closed vs open loop, hierarchical bootstrap (mice, sessions, neurons) (Fig 2I)
+\providecommand{\statFigTwoRSCorrCI}{$[0.409, 0.607]$}
+\renewcommand{\statFigTwoRSCorrCI}{$[0.409, 0.607]$}
 % Hierarchical bootstrap median of preferred running speed closed vs open loop ratio
 \providecommand{\statFigTwoRSRatioMedian}{1.0297}
 \renewcommand{\statFigTwoRSRatioMedian}{1.0297}
@@ -90,6 +102,12 @@
 % Correlation p-value of preferred optic flow speed (closed vs open loop)
 \providecommand{\statFigTwoOFCorrPval}{$p < 0.0001$}
 \renewcommand{\statFigTwoOFCorrPval}{$p < 0.0001$}
+% 95% CI of the preferred optic flow speed correlation closed vs open loop, hierarchical bootstrap (mice, sessions, neurons) (Fig 2J)
+\providecommand{\statFigTwoOFCorrCI}{$[0.469, 0.757]$}
+\renewcommand{\statFigTwoOFCorrCI}{$[0.469, 0.757]$}
+% Hierarchical bootstrap resamples of the closed vs open loop comparisons (Fig 2H-K)
+\providecommand{\statFigTwoOpenLoopNBoots}{20,000}
+\renewcommand{\statFigTwoOpenLoopNBoots}{20,000}
 % Sessions for closed vs open loop SVM decoding (Fig 2K)
 \providecommand{\statFigTwoDecoderTotalSessions}{36}
 \renewcommand{\statFigTwoDecoderTotalSessions}{36}
@@ -127,36 +145,102 @@
 % Empirical null R² threshold for the 2D conjunctive model (Methods L638)
 \providecommand{\statFigTwoConjunctiveThreshold}{0.0015}
 \renewcommand{\statFigTwoConjunctiveThreshold}{0.0015}
+% Mice contributing sessions to the model comparison (Fig 2E)
+\providecommand{\statFigTwoModelMice}{7}
+\renewcommand{\statFigTwoModelMice}{7}
+% Hierarchical bootstrap resamples (mice, sessions) of the model comparison (Fig 2E)
+\providecommand{\statFigTwoModelNBoots}{20,000}
+\renewcommand{\statFigTwoModelNBoots}{20,000}
 % Hierarchical bootstrap on the proportion of neurons best fit by Running speed vs Optic flow: median difference -0.056, 95% CI [-0.093, -0.029], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalRunningSpeedVsOpticFlow}{$p < 0.0001$}
 \renewcommand{\statFigTwoPvalRunningSpeedVsOpticFlow}{$p < 0.0001$}
+% Median bootstrap difference in the proportion of neurons best fit by Running speed minus Optic flow (Fig 2E)
+\providecommand{\statFigTwoDiffRunningSpeedVsOpticFlow}{-0.056}
+\renewcommand{\statFigTwoDiffRunningSpeedVsOpticFlow}{-0.056}
+% 95% CI of the difference in the proportion of neurons best fit by Running speed minus Optic flow (Fig 2E)
+\providecommand{\statFigTwoCIRunningSpeedVsOpticFlow}{$[-0.093, -0.029]$}
+\renewcommand{\statFigTwoCIRunningSpeedVsOpticFlow}{$[-0.093, -0.029]$}
 % Hierarchical bootstrap on the proportion of neurons best fit by Running speed vs RS/OF: median difference -0.072, 95% CI [-0.116, -0.039], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalRunningSpeedVsRsOfRatio}{$p < 0.0001$}
 \renewcommand{\statFigTwoPvalRunningSpeedVsRsOfRatio}{$p < 0.0001$}
+% Median bootstrap difference in the proportion of neurons best fit by Running speed minus RS/OF (Fig 2E)
+\providecommand{\statFigTwoDiffRunningSpeedVsRsOfRatio}{-0.072}
+\renewcommand{\statFigTwoDiffRunningSpeedVsRsOfRatio}{-0.072}
+% 95% CI of the difference in the proportion of neurons best fit by Running speed minus RS/OF (Fig 2E)
+\providecommand{\statFigTwoCIRunningSpeedVsRsOfRatio}{$[-0.116, -0.039]$}
+\renewcommand{\statFigTwoCIRunningSpeedVsRsOfRatio}{$[-0.116, -0.039]$}
 % Hierarchical bootstrap on the proportion of neurons best fit by Running speed vs Additive: median difference -0.317, 95% CI [-0.372, -0.293], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalRunningSpeedVsAdditive}{$p < 0.0001$}
 \renewcommand{\statFigTwoPvalRunningSpeedVsAdditive}{$p < 0.0001$}
+% Median bootstrap difference in the proportion of neurons best fit by Running speed minus Additive (Fig 2E)
+\providecommand{\statFigTwoDiffRunningSpeedVsAdditive}{-0.317}
+\renewcommand{\statFigTwoDiffRunningSpeedVsAdditive}{-0.317}
+% 95% CI of the difference in the proportion of neurons best fit by Running speed minus Additive (Fig 2E)
+\providecommand{\statFigTwoCIRunningSpeedVsAdditive}{$[-0.372, -0.293]$}
+\renewcommand{\statFigTwoCIRunningSpeedVsAdditive}{$[-0.372, -0.293]$}
 % Hierarchical bootstrap on the proportion of neurons best fit by Running speed vs Conjunctive: median difference -0.360, 95% CI [-0.427, -0.315], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalRunningSpeedVsConjunctive}{$p < 0.0001$}
 \renewcommand{\statFigTwoPvalRunningSpeedVsConjunctive}{$p < 0.0001$}
+% Median bootstrap difference in the proportion of neurons best fit by Running speed minus Conjunctive (Fig 2E)
+\providecommand{\statFigTwoDiffRunningSpeedVsConjunctive}{-0.360}
+\renewcommand{\statFigTwoDiffRunningSpeedVsConjunctive}{-0.360}
+% 95% CI of the difference in the proportion of neurons best fit by Running speed minus Conjunctive (Fig 2E)
+\providecommand{\statFigTwoCIRunningSpeedVsConjunctive}{$[-0.427, -0.315]$}
+\renewcommand{\statFigTwoCIRunningSpeedVsConjunctive}{$[-0.427, -0.315]$}
 % Hierarchical bootstrap on the proportion of neurons best fit by Optic flow vs RS/OF: median difference -0.014, 95% CI [-0.054, 0.014], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalOpticFlowVsRsOfRatio}{$p = 0.32$}
 \renewcommand{\statFigTwoPvalOpticFlowVsRsOfRatio}{$p = 0.32$}
+% Median bootstrap difference in the proportion of neurons best fit by Optic flow minus RS/OF (Fig 2E)
+\providecommand{\statFigTwoDiffOpticFlowVsRsOfRatio}{-0.014}
+\renewcommand{\statFigTwoDiffOpticFlowVsRsOfRatio}{-0.014}
+% 95% CI of the difference in the proportion of neurons best fit by Optic flow minus RS/OF (Fig 2E)
+\providecommand{\statFigTwoCIOpticFlowVsRsOfRatio}{$[-0.054, 0.014]$}
+\renewcommand{\statFigTwoCIOpticFlowVsRsOfRatio}{$[-0.054, 0.014]$}
 % Hierarchical bootstrap on the proportion of neurons best fit by Optic flow vs Additive: median difference -0.263, 95% CI [-0.326, -0.211], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalOpticFlowVsAdditive}{$p < 0.0001$}
 \renewcommand{\statFigTwoPvalOpticFlowVsAdditive}{$p < 0.0001$}
+% Median bootstrap difference in the proportion of neurons best fit by Optic flow minus Additive (Fig 2E)
+\providecommand{\statFigTwoDiffOpticFlowVsAdditive}{-0.263}
+\renewcommand{\statFigTwoDiffOpticFlowVsAdditive}{-0.263}
+% 95% CI of the difference in the proportion of neurons best fit by Optic flow minus Additive (Fig 2E)
+\providecommand{\statFigTwoCIOpticFlowVsAdditive}{$[-0.326, -0.211]$}
+\renewcommand{\statFigTwoCIOpticFlowVsAdditive}{$[-0.326, -0.211]$}
 % Hierarchical bootstrap on the proportion of neurons best fit by Optic flow vs Conjunctive: median difference -0.300, 95% CI [-0.386, -0.257], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalOpticFlowVsConjunctive}{$p < 0.0001$}
 \renewcommand{\statFigTwoPvalOpticFlowVsConjunctive}{$p < 0.0001$}
+% Median bootstrap difference in the proportion of neurons best fit by Optic flow minus Conjunctive (Fig 2E)
+\providecommand{\statFigTwoDiffOpticFlowVsConjunctive}{-0.300}
+\renewcommand{\statFigTwoDiffOpticFlowVsConjunctive}{-0.300}
+% 95% CI of the difference in the proportion of neurons best fit by Optic flow minus Conjunctive (Fig 2E)
+\providecommand{\statFigTwoCIOpticFlowVsConjunctive}{$[-0.386, -0.257]$}
+\renewcommand{\statFigTwoCIOpticFlowVsConjunctive}{$[-0.386, -0.257]$}
 % Hierarchical bootstrap on the proportion of neurons best fit by RS/OF vs Additive: median difference -0.244, 95% CI [-0.317, -0.193], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalRsOfRatioVsAdditive}{$p < 0.0001$}
 \renewcommand{\statFigTwoPvalRsOfRatioVsAdditive}{$p < 0.0001$}
+% Median bootstrap difference in the proportion of neurons best fit by RS/OF minus Additive (Fig 2E)
+\providecommand{\statFigTwoDiffRsOfRatioVsAdditive}{-0.244}
+\renewcommand{\statFigTwoDiffRsOfRatioVsAdditive}{-0.244}
+% 95% CI of the difference in the proportion of neurons best fit by RS/OF minus Additive (Fig 2E)
+\providecommand{\statFigTwoCIRsOfRatioVsAdditive}{$[-0.317, -0.193]$}
+\renewcommand{\statFigTwoCIRsOfRatioVsAdditive}{$[-0.317, -0.193]$}
 % Hierarchical bootstrap on the proportion of neurons best fit by RS/OF vs Conjunctive: median difference -0.287, 95% CI [-0.359, -0.231], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalRsOfRatioVsConjunctive}{$p < 0.0001$}
 \renewcommand{\statFigTwoPvalRsOfRatioVsConjunctive}{$p < 0.0001$}
+% Median bootstrap difference in the proportion of neurons best fit by RS/OF minus Conjunctive (Fig 2E)
+\providecommand{\statFigTwoDiffRsOfRatioVsConjunctive}{-0.287}
+\renewcommand{\statFigTwoDiffRsOfRatioVsConjunctive}{-0.287}
+% 95% CI of the difference in the proportion of neurons best fit by RS/OF minus Conjunctive (Fig 2E)
+\providecommand{\statFigTwoCIRsOfRatioVsConjunctive}{$[-0.359, -0.231]$}
+\renewcommand{\statFigTwoCIRsOfRatioVsConjunctive}{$[-0.359, -0.231]$}
 % Hierarchical bootstrap on the proportion of neurons best fit by Additive vs Conjunctive: median difference -0.044, 95% CI [-0.115, 0.039], 20,000 resamples (Fig 2E)
 \providecommand{\statFigTwoPvalAdditiveVsConjunctive}{$p = 0.28$}
 \renewcommand{\statFigTwoPvalAdditiveVsConjunctive}{$p = 0.28$}
+% Median bootstrap difference in the proportion of neurons best fit by Additive minus Conjunctive (Fig 2E)
+\providecommand{\statFigTwoDiffAdditiveVsConjunctive}{-0.044}
+\renewcommand{\statFigTwoDiffAdditiveVsConjunctive}{-0.044}
+% 95% CI of the difference in the proportion of neurons best fit by Additive minus Conjunctive (Fig 2E)
+\providecommand{\statFigTwoCIAdditiveVsConjunctive}{$[-0.115, 0.039]$}
+\renewcommand{\statFigTwoCIAdditiveVsConjunctive}{$[-0.115, 0.039]$}
 % Additive and Conjunctive models outperforming isolated speed and ratio models (Fig 2E): the largest of the 6 hierarchical-bootstrap p-values that claim rests on, floored at the 1/20,000 resolution limit
 \providecommand{\statFigTwoModelComparisonPval}{$p < 0.0001$}
 \renewcommand{\statFigTwoModelComparisonPval}{$p < 0.0001$}
@@ -172,6 +256,18 @@
 % Hierarchical bootstrap p-value over mice and sessions of the Fig 3F correlation
 \providecommand{\statFigThreeMotorizedDepthPval}{$p < 0.0001$}
 \renewcommand{\statFigThreeMotorizedDepthPval}{$p < 0.0001$}
+% 95% CI of the Fig 3F correlation, hierarchical bootstrap (mice, sessions, neurons)
+\providecommand{\statFigThreeMotorizedDepthCI}{$[0.623, 0.862]$}
+\renewcommand{\statFigThreeMotorizedDepthCI}{$[0.623, 0.862]$}
+% Sessions contributing neurons to the Fig 3F correlation
+\providecommand{\statFigThreeMotorizedSessions}{4}
+\renewcommand{\statFigThreeMotorizedSessions}{4}
+% Mice contributing neurons to the Fig 3F correlation
+\providecommand{\statFigThreeMotorizedMice}{4}
+\renewcommand{\statFigThreeMotorizedMice}{4}
+% Hierarchical bootstrap resamples of the Fig 3F correlation
+\providecommand{\statFigThreeMotorizedNBoots}{20,000}
+\renewcommand{\statFigThreeMotorizedNBoots}{20,000}
 % Neurons with significant 2D-Gaussian fit on motorized wheel (Fig 3K)
 \providecommand{\statFigThreePolarNeurons}{227}
 \renewcommand{\statFigThreePolarNeurons}{227}
@@ -256,6 +352,12 @@
 % Hierarchical bootstrap p-value over mice and sessions of RF vs trial-averaged preferred depth correlation (Fig 4E)
 \providecommand{\statFigFourPopPval}{$p < 0.0001$}
 \renewcommand{\statFigFourPopPval}{$p < 0.0001$}
+% 95% CI of the RF vs trial-averaged preferred depth correlation, hierarchical bootstrap (mice, sessions, neurons) (Fig 4E)
+\providecommand{\statFigFourPopCI}{$[0.397, 0.648]$}
+\renewcommand{\statFigFourPopCI}{$[0.397, 0.648]$}
+% Hierarchical bootstrap resamples of the Fig 4E correlation
+\providecommand{\statFigFourPopNBoots}{20,000}
+\renewcommand{\statFigFourPopNBoots}{20,000}
 % Depth-tuned neurons with significant RFs in pairwise distance analysis (Fig 4I-K)
 \providecommand{\statFigFourRFDistNeurons}{16,952}
 \renewcommand{\statFigFourRFDistNeurons}{16,952}
@@ -319,6 +421,15 @@
 % Mantel-Haenszel test of the pooled odds ratio over sessions
 \providecommand{\statRevGratOverlapP}{$p < 0.0001$}
 \renewcommand{\statRevGratOverlapP}{$p < 0.0001$}
+% Mantel-Haenszel chi2 statistic (1 df) of the pooled odds ratio over sessions (D)
+\providecommand{\statRevGratOverlapChiSq}{18.05}
+\renewcommand{\statRevGratOverlapChiSq}{18.05}
+% Hierarchical bootstrap resamples (sessions, neurons) of the correlations (G-J) and preference shifts (M-P)
+\providecommand{\statRevGratCorrNBoots}{20,000}
+\renewcommand{\statRevGratCorrNBoots}{20,000}
+% Permutations of the depth labels within sessions, DSI test (E)
+\providecommand{\statRevGratDsiNPerm}{20,000}
+\renewcommand{\statRevGratDsiNPerm}{20,000}
 % Neurons, preferred grating speed vs preferred depth (G)
 \providecommand{\statRevGratSpeedDepthN}{390}
 \renewcommand{\statRevGratSpeedDepthN}{390}
@@ -328,6 +439,9 @@
 % Hierarchical bootstrap (sessions) p, preferred grating speed vs preferred depth (G)
 \providecommand{\statRevGratSpeedDepthP}{$p = 0.0098$}
 \renewcommand{\statRevGratSpeedDepthP}{$p = 0.0098$}
+% 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons), preferred grating speed vs preferred depth (G)
+\providecommand{\statRevGratSpeedDepthCI}{$[-0.29, -0.04]$}
+\renewcommand{\statRevGratSpeedDepthCI}{$[-0.29, -0.04]$}
 % Holm-corrected p over the 5 pairs, preferred grating speed vs preferred depth (G)
 \providecommand{\statRevGratSpeedDepthPHolm}{$p = 0.0324$}
 \renewcommand{\statRevGratSpeedDepthPHolm}{$p = 0.0324$}
@@ -340,6 +454,9 @@
 % Hierarchical bootstrap (sessions) p, preferred TF vs preferred depth (H)
 \providecommand{\statRevGratTfDepthP}{$p = 0.538$}
 \renewcommand{\statRevGratTfDepthP}{$p = 0.538$}
+% 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons), preferred TF vs preferred depth (H)
+\providecommand{\statRevGratTfDepthCI}{$[-0.14, 0.18]$}
+\renewcommand{\statRevGratTfDepthCI}{$[-0.14, 0.18]$}
 % Holm-corrected p over the 5 pairs, preferred TF vs preferred depth (H)
 \providecommand{\statRevGratTfDepthPHolm}{$p = 1$}
 \renewcommand{\statRevGratTfDepthPHolm}{$p = 1$}
@@ -352,6 +469,9 @@
 % Hierarchical bootstrap (sessions) p, preferred SF vs preferred depth (I)
 \providecommand{\statRevGratSfDepthP}{$p = 0.0081$}
 \renewcommand{\statRevGratSfDepthP}{$p = 0.0081$}
+% 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons), preferred SF vs preferred depth (I)
+\providecommand{\statRevGratSfDepthCI}{$[0.13, 0.45]$}
+\renewcommand{\statRevGratSfDepthCI}{$[0.13, 0.45]$}
 % Holm-corrected p over the 5 pairs, preferred SF vs preferred depth (I)
 \providecommand{\statRevGratSfDepthPHolm}{$p = 0.0324$}
 \renewcommand{\statRevGratSfDepthPHolm}{$p = 0.0324$}
@@ -364,6 +484,9 @@
 % Hierarchical bootstrap (sessions) p, preferred SF vs preferred optic flow (J)
 \providecommand{\statRevGratSfOfP}{$p = 0.001$}
 \renewcommand{\statRevGratSfOfP}{$p = 0.001$}
+% 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons), preferred SF vs preferred optic flow (J)
+\providecommand{\statRevGratSfOfCI}{$[-0.52, -0.18]$}
+\renewcommand{\statRevGratSfOfCI}{$[-0.52, -0.18]$}
 % Holm-corrected p over the 5 pairs, preferred SF vs preferred optic flow (J)
 \providecommand{\statRevGratSfOfPHolm}{$p = 0.005$}
 \renewcommand{\statRevGratSfOfPHolm}{$p = 0.005$}
@@ -376,6 +499,9 @@
 % Hierarchical bootstrap (sessions) p, preferred SF vs preferred running speed (not shown)
 \providecommand{\statRevGratSfRsP}{$p = 0.608$}
 \renewcommand{\statRevGratSfRsP}{$p = 0.608$}
+% 95% CI of Spearman rho, hierarchical bootstrap (sessions, neurons), preferred SF vs preferred running speed (not shown)
+\providecommand{\statRevGratSfRsCI}{$[-0.41, 0.21]$}
+\renewcommand{\statRevGratSfRsCI}{$[-0.41, 0.21]$}
 % Holm-corrected p over the 5 pairs, preferred SF vs preferred running speed (not shown)
 \providecommand{\statRevGratSfRsPHolm}{$p = 1$}
 \renewcommand{\statRevGratSfRsPHolm}{$p = 1$}
@@ -397,6 +523,15 @@
 % Other neurons with implied DSI > 0.33 (F)
 \providecommand{\statRevGratDirTunedOtherN}{359}
 \renewcommand{\statRevGratDirTunedOtherN}{359}
+% chi2 statistic (7 df), preferred drift direction (8 bins), depth selective vs other (F)
+\providecommand{\statRevGratDirChiSq}{15.20}
+\renewcommand{\statRevGratDirChiSq}{15.20}
+% Cramér's V of the preferred drift direction (8 bins) x depth selective vs other table (F)
+\providecommand{\statRevGratDirCramersV}{0.18}
+\renewcommand{\statRevGratDirCramersV}{0.18}
+% Degrees of freedom of the preferred drift direction chi2 test (F)
+\providecommand{\statRevGratDirDf}{7}
+\renewcommand{\statRevGratDirDf}{7}
 % chi2 p, preferred drift direction (8 bins), depth selective vs other (F)
 \providecommand{\statRevGratDirP}{$p = 0.0335$}
 \renewcommand{\statRevGratDirP}{$p = 0.0335$}
@@ -536,6 +671,27 @@
 % Hierarchical bootstrap (sessions, neurons) Spearman correlation p-value: 10 vs 20 deg spheres
 \providecommand{\statSuppSizeControlCorrPvalTenTwenty}{$p_{correlation} < 0.0001$}
 \renewcommand{\statSuppSizeControlCorrPvalTenTwenty}{$p_{correlation} < 0.0001$}
+% 95% CI of the preferred depth median ratio, hierarchical bootstrap (sessions, neurons): 5 vs 10 deg spheres
+\providecommand{\statSuppSizeControlRatioCIFiveTen}{$[0.89, 1.36]$}
+\renewcommand{\statSuppSizeControlRatioCIFiveTen}{$[0.89, 1.36]$}
+% 95% CI of the Spearman correlation, hierarchical bootstrap (sessions, neurons): 5 vs 10 deg spheres
+\providecommand{\statSuppSizeControlCorrCIFiveTen}{$[0.675, 0.837]$}
+\renewcommand{\statSuppSizeControlCorrCIFiveTen}{$[0.675, 0.837]$}
+% 95% CI of the preferred depth median ratio, hierarchical bootstrap (sessions, neurons): 5 vs 20 deg spheres
+\providecommand{\statSuppSizeControlRatioCIFiveTwenty}{$[0.85, 1.16]$}
+\renewcommand{\statSuppSizeControlRatioCIFiveTwenty}{$[0.85, 1.16]$}
+% 95% CI of the Spearman correlation, hierarchical bootstrap (sessions, neurons): 5 vs 20 deg spheres
+\providecommand{\statSuppSizeControlCorrCIFiveTwenty}{$[0.666, 0.810]$}
+\renewcommand{\statSuppSizeControlCorrCIFiveTwenty}{$[0.666, 0.810]$}
+% 95% CI of the preferred depth median ratio, hierarchical bootstrap (sessions, neurons): 10 vs 20 deg spheres
+\providecommand{\statSuppSizeControlRatioCITenTwenty}{$[0.75, 1.22]$}
+\renewcommand{\statSuppSizeControlRatioCITenTwenty}{$[0.75, 1.22]$}
+% 95% CI of the Spearman correlation, hierarchical bootstrap (sessions, neurons): 10 vs 20 deg spheres
+\providecommand{\statSuppSizeControlCorrCITenTwenty}{$[0.633, 0.866]$}
+\renewcommand{\statSuppSizeControlCorrCITenTwenty}{$[0.633, 0.866]$}
+% Hierarchical bootstrap resamples (sessions, neurons) of the size control comparisons
+\providecommand{\statSuppSizeControlNBoots}{20,000}
+\renewcommand{\statSuppSizeControlNBoots}{20,000}
 % from figsupp5_rsof.ipynb (notebook)
 % Correlation between preferred depth and optic flow speed (Fig S5I)
 \providecommand{\statSuppRSOFCorrOFDepthR}{$r = -0.601$}
@@ -636,6 +792,15 @@
 % Hierarchical bootstrap p-value over mice and sessions, contralateral vs ipsilateral RF correlations (Fig S8D)
 \providecommand{\statSuppEightRFCorrPval}{$p < 0.0001$}
 \renewcommand{\statSuppEightRFCorrPval}{$p < 0.0001$}
+% Median paired difference, contralateral minus ipsilateral RF correlation (Fig S8D)
+\providecommand{\statSuppEightRFCorrMedianDiff}{0.295}
+\renewcommand{\statSuppEightRFCorrMedianDiff}{0.295}
+% 95% CI of the median contralateral minus ipsilateral RF correlation difference, hierarchical bootstrap (mice, sessions, neurons) (Fig S8D)
+\providecommand{\statSuppEightRFCorrDiffCI}{$[0.267, 0.388]$}
+\renewcommand{\statSuppEightRFCorrDiffCI}{$[0.267, 0.388]$}
+% Hierarchical bootstrap resamples of the Fig S8D and S8F tests
+\providecommand{\statSuppEightNBoots}{20,000}
+\renewcommand{\statSuppEightNBoots}{20,000}
 % Number of single-depth sessions (Fig S8E)
 \providecommand{\statSuppEightSigRFSessionsSingle}{84}
 \renewcommand{\statSuppEightSigRFSessionsSingle}{84}
@@ -672,6 +837,9 @@
 % Hierarchical bootstrap p-value over mice and sessions of multi- vs single-depth RF peak depth (Fig S8F)
 \providecommand{\statSuppEightPeakDepthPval}{$p < 0.0001$}
 \renewcommand{\statSuppEightPeakDepthPval}{$p < 0.0001$}
+% 95% CI of the multi- vs single-depth RF peak depth correlation, hierarchical bootstrap (mice, sessions, neurons) (Fig S8F)
+\providecommand{\statSuppEightPeakDepthCI}{$[0.436, 0.679]$}
+\renewcommand{\statSuppEightPeakDepthCI}{$[0.436, 0.679]$}
 % Median ratio of multi- to single-depth RF peak depth (Fig S8F)
 \providecommand{\statSuppEightPeakDepthMedianRatio}{0.941}
 \renewcommand{\statSuppEightPeakDepthMedianRatio}{0.941}
@@ -685,6 +853,9 @@
 % Total sessions contributing to RF mapping
 \providecommand{\statSuppNineRFSessionsTotal}{84}
 \renewcommand{\statSuppNineRFSessionsTotal}{84}
+% Total mice contributing to RF mapping
+\providecommand{\statSuppNineRFMiceTotal}{7}
+\renewcommand{\statSuppNineRFMiceTotal}{7}
 % Neurons preferring near depths (<20 cm) uncorrected
 \providecommand{\statSuppNineNearUncorrected}{4,177}
 \renewcommand{\statSuppNineNearUncorrected}{4,177}
@@ -709,6 +880,27 @@
 % Significance of depth gradient across visual space (uncorrected)
 \providecommand{\statSuppNineGradientPvalUncorrected}{$p = 0.0382$}
 \renewcommand{\statSuppNineGradientPvalUncorrected}{$p = 0.0382$}
+% Mahalanobis d2 (chi2, 2 df) of the mean bootstrap depth gradient (k_azi, k_ele) vs (0, 0), corrected depth (Fig S9E)
+\providecommand{\statSuppNineGradientDTwoCorrected}{$\chi^2 = 39.38$}
+\renewcommand{\statSuppNineGradientDTwoCorrected}{$\chi^2 = 39.38$}
+% Mahalanobis d2 (chi2, 2 df) of the mean bootstrap depth gradient (k_azi, k_ele) vs (0, 0), uncorrected depth (Fig S9G)
+\providecommand{\statSuppNineGradientDTwoUncorrected}{$\chi^2 = 6.53$}
+\renewcommand{\statSuppNineGradientDTwoUncorrected}{$\chi^2 = 6.53$}
+% Mean bootstrap slope of log preferred depth vs RF azimuth and elevation (k_azi, k_ele; log(m) per degree), corrected depth (Fig S9E)
+\providecommand{\statSuppNineGradientSlopesCorrected}{$(-0.0119, -0.0084)$}
+\renewcommand{\statSuppNineGradientSlopesCorrected}{$(-0.0119, -0.0084)$}
+% 95% CI of k_azi and k_ele, hierarchical bootstrap (mice, sessions, neurons), corrected depth (Fig S9E)
+\providecommand{\statSuppNineGradientSlopesCICorrected}{$[-0.0166, -0.0085]$, $[-0.0157, 0.0019]$}
+\renewcommand{\statSuppNineGradientSlopesCICorrected}{$[-0.0166, -0.0085]$, $[-0.0157, 0.0019]$}
+% Mean bootstrap slope of log preferred depth vs RF azimuth and elevation (k_azi, k_ele; log(m) per degree), uncorrected depth (Fig S9G)
+\providecommand{\statSuppNineGradientSlopesUncorrected}{$(-0.0033, -0.0065)$}
+\renewcommand{\statSuppNineGradientSlopesUncorrected}{$(-0.0033, -0.0065)$}
+% 95% CI of k_azi and k_ele, hierarchical bootstrap (mice, sessions, neurons), uncorrected depth (Fig S9G)
+\providecommand{\statSuppNineGradientSlopesCIUncorrected}{$[-0.0076, -0.0001]$, $[-0.0136, 0.0046]$}
+\renewcommand{\statSuppNineGradientSlopesCIUncorrected}{$[-0.0076, -0.0001]$, $[-0.0136, 0.0046]$}
+% Hierarchical bootstrap resamples (mice, sessions, neurons) of the depth gradient (Fig S9E, G)
+\providecommand{\statSuppNineGradientNBoots}{20,000}
+\renewcommand{\statSuppNineGradientNBoots}{20,000}
 % Correlation between preferred depth and anterior-posterior location in V1
 \providecommand{\statSuppNineAPCorrR}{$r = -0.140$}
 \renewcommand{\statSuppNineAPCorrR}{$r = -0.140$}

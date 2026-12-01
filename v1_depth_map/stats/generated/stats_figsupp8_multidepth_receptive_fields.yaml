@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp8_multidepth_receptive_fields
   figure: supp
-  generated_at: '2026-11-30T09:24:12'
+  generated_at: '2026-12-01T07:48:00'
   source: notebook
 metrics:
   rf_corr_n_neurons:
@@ -39,6 +39,25 @@ metrics:
     latex_macro: statSuppEightRFCorrPval
     description: Hierarchical bootstrap p-value over mice and sessions, contralateral
       vs ipsilateral RF correlations (Fig S8D)
+  rf_corr_median_diff:
+    raw: 0.29536010582050765
+    formatted: '0.295'
+    latex_macro: statSuppEightRFCorrMedianDiff
+    description: Median paired difference, contralateral minus ipsilateral RF correlation
+      (Fig S8D)
+  rf_corr_diff_ci:
+    raw:
+    - 0.26675635875679693
+    - 0.38817253627329307
+    formatted: $[0.267, 0.388]$
+    latex_macro: statSuppEightRFCorrDiffCI
+    description: 95% CI of the median contralateral minus ipsilateral RF correlation
+      difference, hierarchical bootstrap (mice, sessions, neurons) (Fig S8D)
+  rf_n_boots:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statSuppEightNBoots
+    description: Hierarchical bootstrap resamples of the Fig S8D and S8F tests
   sig_rf_n_sessions_single:
     raw: 84
     formatted: '84'
@@ -106,6 +125,14 @@ metrics:
     latex_macro: statSuppEightPeakDepthPval
     description: Hierarchical bootstrap p-value over mice and sessions of multi- vs
       single-depth RF peak depth (Fig S8F)
+  peak_depth_spearman_ci:
+    raw:
+    - 0.4358415447641547
+    - 0.6794082101334002
+    formatted: $[0.436, 0.679]$
+    latex_macro: statSuppEightPeakDepthCI
+    description: 95% CI of the multi- vs single-depth RF peak depth correlation, hierarchical
+      bootstrap (mice, sessions, neurons) (Fig S8F)
   peak_depth_median_ratio:
     raw: 0.9411959108784114
     formatted: '0.941'

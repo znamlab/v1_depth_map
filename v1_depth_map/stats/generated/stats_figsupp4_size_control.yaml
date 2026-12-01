@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp4_size_control
   figure: supp
-  generated_at: '2026-11-30T09:17:43'
+  generated_at: '2026-12-01T07:44:05'
   source: notebook
 metrics:
   size_control_n_neurons:
@@ -85,3 +85,57 @@ metrics:
     latex_macro: statSuppSizeControlCorrPvalTenTwenty
     description: 'Hierarchical bootstrap (sessions, neurons) Spearman correlation
       p-value: 10 vs 20 deg spheres'
+  size_control_ratio_ci_five_ten:
+    raw:
+    - 0.893834333678917
+    - 1.3554582205274037
+    formatted: $[0.89, 1.36]$
+    latex_macro: statSuppSizeControlRatioCIFiveTen
+    description: '95% CI of the preferred depth median ratio, hierarchical bootstrap
+      (sessions, neurons): 5 vs 10 deg spheres'
+  size_control_corr_ci_five_ten:
+    raw:
+    - 0.6753665294830326
+    - 0.836642394887155
+    formatted: $[0.675, 0.837]$
+    latex_macro: statSuppSizeControlCorrCIFiveTen
+    description: '95% CI of the Spearman correlation, hierarchical bootstrap (sessions,
+      neurons): 5 vs 10 deg spheres'
+  size_control_ratio_ci_five_twenty:
+    raw:
+    - 0.8491330137349665
+    - 1.1566227653274042
+    formatted: $[0.85, 1.16]$
+    latex_macro: statSuppSizeControlRatioCIFiveTwenty
+    description: '95% CI of the preferred depth median ratio, hierarchical bootstrap
+      (sessions, neurons): 5 vs 20 deg spheres'
+  size_control_corr_ci_five_twenty:
+    raw:
+    - 0.665883295269645
+    - 0.8097551380805242
+    formatted: $[0.666, 0.810]$
+    latex_macro: statSuppSizeControlCorrCIFiveTwenty
+    description: '95% CI of the Spearman correlation, hierarchical bootstrap (sessions,
+      neurons): 5 vs 20 deg spheres'
+  size_control_ratio_ci_ten_twenty:
+    raw:
+    - 0.7489381689369623
+    - 1.2211207281331642
+    formatted: $[0.75, 1.22]$
+    latex_macro: statSuppSizeControlRatioCITenTwenty
+    description: '95% CI of the preferred depth median ratio, hierarchical bootstrap
+      (sessions, neurons): 10 vs 20 deg spheres'
+  size_control_corr_ci_ten_twenty:
+    raw:
+    - 0.6331784282674896
+    - 0.8663649242718355
+    formatted: $[0.633, 0.866]$
+    latex_macro: statSuppSizeControlCorrCITenTwenty
+    description: '95% CI of the Spearman correlation, hierarchical bootstrap (sessions,
+      neurons): 10 vs 20 deg spheres'
+  size_control_n_boots:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statSuppSizeControlNBoots
+    description: Hierarchical bootstrap resamples (sessions, neurons) of the size
+      control comparisons

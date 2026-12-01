@@ -1,7 +1,7 @@
 _meta:
   notebook: figsupp9_v1_depth_map
   figure: supp
-  generated_at: '2026-11-30T09:20:49'
+  generated_at: '2026-12-01T07:44:32'
   source: notebook
 metrics:
   rf_n_neurons_total:
@@ -14,6 +14,11 @@ metrics:
     formatted: '84'
     latex_macro: statSuppNineRFSessionsTotal
     description: Total sessions contributing to RF mapping
+  rf_n_mice_total:
+    raw: 7
+    formatted: '7'
+    latex_macro: statSuppNineRFMiceTotal
+    description: Total mice contributing to RF mapping
   rf_near_uncorrected:
     raw: 4177
     formatted: 4,177
@@ -55,6 +60,60 @@ metrics:
     formatted: $p = 0.0382$
     latex_macro: statSuppNineGradientPvalUncorrected
     description: Significance of depth gradient across visual space (uncorrected)
+  gradient_d2_corrected:
+    raw: 39.376996114250574
+    formatted: $\chi^2 = 39.38$
+    latex_macro: statSuppNineGradientDTwoCorrected
+    description: Mahalanobis d2 (chi2, 2 df) of the mean bootstrap depth gradient
+      (k_azi, k_ele) vs (0, 0), corrected depth (Fig S9E)
+  gradient_d2_uncorrected:
+    raw: 6.529383557129279
+    formatted: $\chi^2 = 6.53$
+    latex_macro: statSuppNineGradientDTwoUncorrected
+    description: Mahalanobis d2 (chi2, 2 df) of the mean bootstrap depth gradient
+      (k_azi, k_ele) vs (0, 0), uncorrected depth (Fig S9G)
+  gradient_slopes_corrected:
+    raw:
+    - -0.011918909129167618
+    - -0.00841491053025992
+    formatted: $(-0.0119, -0.0084)$
+    latex_macro: statSuppNineGradientSlopesCorrected
+    description: Mean bootstrap slope of log preferred depth vs RF azimuth and elevation
+      (k_azi, k_ele; log(m) per degree), corrected depth (Fig S9E)
+  gradient_slopes_ci_corrected:
+    raw:
+    - - -0.01664712784357556
+      - -0.00845011500819367
+    - - -0.01567490141126084
+      - 0.0018977617882982147
+    formatted: $[-0.0166, -0.0085]$, $[-0.0157, 0.0019]$
+    latex_macro: statSuppNineGradientSlopesCICorrected
+    description: 95% CI of k_azi and k_ele, hierarchical bootstrap (mice, sessions,
+      neurons), corrected depth (Fig S9E)
+  gradient_slopes_uncorrected:
+    raw:
+    - -0.0033034564925693475
+    - -0.006495154086316182
+    formatted: $(-0.0033, -0.0065)$
+    latex_macro: statSuppNineGradientSlopesUncorrected
+    description: Mean bootstrap slope of log preferred depth vs RF azimuth and elevation
+      (k_azi, k_ele; log(m) per degree), uncorrected depth (Fig S9G)
+  gradient_slopes_ci_uncorrected:
+    raw:
+    - - -0.00764276465705142
+      - -0.00013752364959394427
+    - - -0.013614551646593155
+      - 0.004599847946374649
+    formatted: $[-0.0076, -0.0001]$, $[-0.0136, 0.0046]$
+    latex_macro: statSuppNineGradientSlopesCIUncorrected
+    description: 95% CI of k_azi and k_ele, hierarchical bootstrap (mice, sessions,
+      neurons), uncorrected depth (Fig S9G)
+  gradient_n_boots:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statSuppNineGradientNBoots
+    description: Hierarchical bootstrap resamples (mice, sessions, neurons) of the
+      depth gradient (Fig S9E, G)
   ap_correlation_r:
     raw: -0.1395482593386878
     formatted: $r = -0.140$

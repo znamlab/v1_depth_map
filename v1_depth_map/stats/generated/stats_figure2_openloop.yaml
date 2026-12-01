@@ -1,7 +1,7 @@
 _meta:
   notebook: figure2_openloop
   figure: fig2
-  generated_at: '2026-11-30T09:46:37'
+  generated_at: '2026-12-01T08:00:30'
   source: notebook
 metrics:
   openloop_n_depth_neurons_total:
@@ -38,6 +38,14 @@ metrics:
     latex_macro: statFigTwoAmpRatioPval
     description: Hierarchical bootstrap p-value of peak response closed vs open loop
       ratio
+  amplitude_ratio_ci:
+    raw:
+    - 0.9556241034265295
+    - 1.2287323365085145
+    formatted: $[0.96, 1.23]$
+    latex_macro: statFigTwoAmpRatioCI
+    description: 95% CI of the median peak response ratio closed vs open loop, hierarchical
+      bootstrap (mice, sessions, neurons) (Fig 2H)
   rs_correlation_r:
     raw: 0.4825131871731453
     formatted: $r = 0.483$
@@ -48,6 +56,14 @@ metrics:
     formatted: $p < 0.0001$
     latex_macro: statFigTwoRSCorrPval
     description: Correlation p-value of preferred running speed (closed vs open loop)
+  rs_correlation_ci:
+    raw:
+    - 0.40897845782673586
+    - 0.6071271124881766
+    formatted: $[0.409, 0.607]$
+    latex_macro: statFigTwoRSCorrCI
+    description: 95% CI of the preferred running speed correlation closed vs open
+      loop, hierarchical bootstrap (mice, sessions, neurons) (Fig 2I)
   rs_ratio_median:
     raw: 1.0297485802230448
     formatted: '1.0297'
@@ -71,6 +87,20 @@ metrics:
     latex_macro: statFigTwoOFCorrPval
     description: Correlation p-value of preferred optic flow speed (closed vs open
       loop)
+  of_correlation_ci:
+    raw:
+    - 0.4693278950034159
+    - 0.7565988755728644
+    formatted: $[0.469, 0.757]$
+    latex_macro: statFigTwoOFCorrCI
+    description: 95% CI of the preferred optic flow speed correlation closed vs open
+      loop, hierarchical bootstrap (mice, sessions, neurons) (Fig 2J)
+  openloop_n_boots:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statFigTwoOpenLoopNBoots
+    description: Hierarchical bootstrap resamples of the closed vs open loop comparisons
+      (Fig 2H-K)
   decoder_n_sessions_total:
     raw: 36
     formatted: '36'

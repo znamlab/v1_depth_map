@@ -1,7 +1,7 @@
 _meta:
   notebook: figure1_depth_selectivity
   figure: fig1
-  generated_at: '2026-11-30T13:49:15'
+  generated_at: '2026-12-01T07:51:50'
   source: notebook
 metrics:
   n_sessions_total:
@@ -81,3 +81,16 @@ metrics:
     latex_macro: statFigOneMultidayPrefDepthPval
     description: Hierarchical bootstrap p-value over mice and sessions of day N vs
       day N+1 preferred depth correlation (Fig 1P)
+  multiday_pref_depth_ci:
+    raw:
+    - 0.6824761706682114
+    - 0.9200141236264273
+    formatted: $[0.682, 0.920]$
+    latex_macro: statFigOneMultidayPrefDepthCI
+    description: 95% CI of the day N vs day N+1 preferred depth correlation, hierarchical
+      bootstrap (mice, sessions, pairs) (Fig 1P)
+  multiday_n_boots:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statFigOneMultidayNBoots
+    description: Hierarchical bootstrap resamples of the Fig 1P correlation
