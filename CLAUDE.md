@@ -1,7 +1,7 @@
 # CLAUDE.md
 
-Analysis and figure code for the manuscript "A depth map of visual space in the primary visual
-cortex" (Znamenskiy lab, Crick), currently in revision for *Science*.
+Analysis and figure code for the manuscript "Representation of depth from motion parallax in
+the primary visual cortex" (Znamenskiy lab, Crick), currently in revision for *Science*.
 
 ## Git rules
 
