@@ -1,6 +1,6 @@
 # Manuscript Statistics Manifest (Audit Dashboard)
 
-*Compiled from figure notebook outputs at 2026-11-30 21:54:28.*
+*Compiled from figure notebook outputs at 2026-12-01 07:56:37.*
 
 This document is compiled directly from statistics generated inside the figure notebooks.
 Because each number is written by the exact code cell that generates the corresponding figure panel,
@@ -317,7 +317,7 @@ Source notebook: `figsupp4_size_control.ipynb` (notebook, generated 2026-11-30T2
 | `\statSuppSizeControlCorrCITenTwenty` | `$[0.633, 0.866]$` | [0.6331784282674896, 0.8663649242718355] | notebook | 95% CI of the Spearman correlation, hierarchical bootstrap (sessions, neurons): 10 vs 20 deg spheres |
 | `\statSuppSizeControlNBoots` | `20,000` | 20000 | notebook | Hierarchical bootstrap resamples (sessions, neurons) of the size control comparisons |
 
-Source notebook: `figsupp5_rsof.ipynb` (notebook, generated 2026-11-29T17:25:03)
+Source notebook: `figsupp5_rsof.ipynb` (notebook, generated 2026-12-01T07:56:31)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -332,7 +332,7 @@ Source notebook: `figsupp5_rsof.ipynb` (notebook, generated 2026-11-29T17:25:03)
 | `\statSuppRSOFCorrRSDepthBinThreeR` | `$r = 0.367$` | 0.3674632069984912 | notebook | Correlation between preferred depth and running speed (OF 100-1000 deg/s) |
 | `\statSuppRSOFCorrRSDepthBinThreePval` | `$p < 0.0001$` | 0.0 | notebook | P-value of correlation (OF 100-1000 deg/s) |
 
-Source notebook: `figsupp6_openloop.ipynb` (notebook, generated 2026-11-29T16:39:04)
+Source notebook: `figsupp6_openloop.ipynb` (notebook, generated 2026-12-01T07:55:41)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
@@ -345,7 +345,7 @@ Source notebook: `figsupp6_openloop.ipynb` (notebook, generated 2026-11-29T16:39
 | `\statSuppOpenloopRSCorrEightDepthsSessions` | `29` | 29 | notebook | Number of open-loop sessions with 8 virtual depths (Fig S6D) |
 | `\statSuppOpenloopRSCorrEightDepthsMice` | `5` | 5 | notebook | Number of mice with open-loop sessions with 8 virtual depths (Fig S6D) |
 
-Source notebook: `figsupp7_simulation_control.ipynb` (notebook, generated 2026-11-30T07:40:25)
+Source notebook: `figsupp7_simulation_control.ipynb` (notebook, generated 2026-12-01T07:41:08)
 
 | Macro Name | Formatted Value | Raw Value | Source | Description / Manuscript Context |
 | :--- | :---: | :---: | :---: | :--- |
