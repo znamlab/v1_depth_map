@@ -44,6 +44,7 @@ class StatsTable:
         self.stats = stats
         self.rows: list[dict[str, str]] = []
         self.missing_optional: list[str] = []
+        self.n_boots: set[int] = set()
 
     def req(self, nb: str, key: str) -> Any:
         if nb not in self.stats:
@@ -56,6 +57,13 @@ class StatsTable:
         val = self.stats.get(nb, {}).get(key, {}).get("raw")
         if val is None:
             self.missing_optional.append(f"{nb}:{key} ({label})")
+        return val
+
+    def boots(self, nb: str, key: str, label: str) -> Any:
+        """Optional bootstrap resample count, collected for the caption."""
+        val = self.opt(nb, key, label)
+        if val is not None:
+            self.n_boots.add(int(val))
         return val
 
     def add(
@@ -96,16 +104,19 @@ def _fmt_k(n: Any) -> str:
     return f"{n // 1000}k" if n % 1000 == 0 else f"{n:,}"
 
 
-def _fmt_boots(n_boots: Any) -> str:
-    """`$B=20$k` for 20,000, the exact count otherwise; the `k` stays in text mode."""
-    if n_boots is None:
-        return f"$B=${MISSING}"
-    n = int(n_boots)
-    return f"$B={n // 1000}$k" if n % 1000 == 0 else f"$B={n:,}$"
+def _hb(levels: str, sidedness: str = "2-sided") -> str:
+    """Test-column label; the resample count `B` is shared and stated in the caption."""
+    return f"HB ({sidedness}; {levels})"
 
 
-def _hb(levels: str, n_boots: Any, sidedness: str = "2-sided") -> str:
-    return f"HB ({sidedness}; {levels}, {_fmt_boots(n_boots)})"
+def _caption_n_boots(n_boots: set[int]) -> str:
+    """The single resample count for the caption; raises if the notebooks disagree."""
+    if len(n_boots) > 1:
+        raise ValueError(
+            f"Hierarchical bootstraps use different resample counts {sorted(n_boots)}: "
+            "the caption states a single B, so give B per row again"
+        )
+    return f"{next(iter(n_boots)):,}".replace(",", "{,}") if n_boots else MISSING
 
 
 def _p_floor(n_boots: Any) -> float | None:
@@ -175,7 +186,7 @@ def build_stats_dataframe(
 
     # --- Fig. 1p: Multi-day preferred depth stability ---
     nb = "figure1_depth_selectivity"
-    b_1p = opt(nb, "multiday_n_boots", "Fig. 1p resamples")
+    b_1p = t.boots(nb, "multiday_n_boots", "Fig. 1p resamples")
     add(
         r"Fig.\ 1p",
         r"Preferred depth, day $N$ vs.\ $N+1$",
@@ -185,7 +196,7 @@ def build_stats_dataframe(
             f"{_fmt_int(req(nb, 'multiday_n_sessions'))} sess., "
             f"{_fmt_int(req(nb, 'multiday_n_mice'))} mice)"
         ),
-        f"Spearman $r$; {_hb('M/S/P', b_1p)}",
+        f"Spearman $r$; {_hb('M/S/P')}",
         f"$r = {req(nb, 'multiday_pref_depth_r'):.3f}$"
         + _fmt_ci(opt(nb, "multiday_pref_depth_ci", "Fig. 1p 95% CI")),
         MISSING,
@@ -194,7 +205,7 @@ def build_stats_dataframe(
 
     # --- Fig. 2e: 5-model comparison (all 10 pairwise comparisons) ---
     nb = "figure2_rsof_integration"
-    b_2e = opt(nb, "model_comparison_n_boots", "Fig. 2e resamples")
+    b_2e = t.boots(nb, "model_comparison_n_boots", "Fig. 2e resamples")
     fig2e_n = (
         f"{_fmt_int(req(nb, 'model_comparison_n_sessions'))} sess. "
         f"({_fmt_int(req(nb, 'model_comparison_n_neurons'))} neurons, "
@@ -228,7 +239,7 @@ def build_stats_dataframe(
             r"Fig.\ 2e",
             label,
             fig2e_n,
-            f"Median diff.; {_hb('M/S', b_2e)}",
+            f"Median diff.; {_hb('M/S')}",
             est,
             MISSING,
             _fmt_p(req(nb, f"model_comparison_pval_{key_sfx}"), _p_floor(b_2e)),
@@ -236,7 +247,7 @@ def build_stats_dataframe(
 
     # --- Fig. 2h-k: Closed-loop vs. open-loop ---
     nb = "figure2_openloop"
-    b_ol = opt(nb, "openloop_n_boots", "Fig. 2h-k resamples")
+    b_ol = t.boots(nb, "openloop_n_boots", "Fig. 2h-k resamples")
     ol_n = (
         f"{_fmt_int(req(nb, 'openloop_n_neurons'))} neurons "
         f"({_fmt_int(req(nb, 'openloop_n_sessions'))} sess., "
@@ -246,7 +257,7 @@ def build_stats_dataframe(
         r"Fig.\ 2h",
         "Peak response ratio, CL / OL",
         ol_n,
-        rf"Median ratio vs.\ 1; {_hb('M/S/N', b_ol)}",
+        rf"Median ratio vs.\ 1; {_hb('M/S/N')}",
         f"$\\mathrm{{med}} = {req(nb, 'amplitude_ratio_median'):.2f}$"
         + _fmt_ci(opt(nb, "amplitude_ratio_ci", "Fig. 2h 95% CI"), 2),
         MISSING,
@@ -256,7 +267,7 @@ def build_stats_dataframe(
         r"Fig.\ 2i",
         r"Preferred running speed, CL vs.\ OL",
         ol_n,
-        f"Spearman $r$; {_hb('M/S/N', b_ol)}",
+        f"Spearman $r$; {_hb('M/S/N')}",
         f"$r = {req(nb, 'rs_correlation_r'):.3f}$"
         + _fmt_ci(opt(nb, "rs_correlation_ci", "Fig. 2i 95% CI")),
         MISSING,
@@ -266,7 +277,7 @@ def build_stats_dataframe(
         r"Fig.\ 2j",
         r"Preferred optic flow speed, CL vs.\ OL",
         ol_n,
-        f"Spearman $r$; {_hb('M/S/N', b_ol)}",
+        f"Spearman $r$; {_hb('M/S/N')}",
         f"$r = {req(nb, 'of_correlation_r'):.3f}$"
         + _fmt_ci(opt(nb, "of_correlation_ci", "Fig. 2j 95% CI")),
         MISSING,
@@ -279,7 +290,7 @@ def build_stats_dataframe(
             f"{_fmt_int(req(nb, 'decoder_n_sessions_total'))} sess. "
             f"({_fmt_int(req(nb, 'decoder_n_mice'))} mice)"
         ),
-        rf"Median diff. vs.\ 0; {_hb('M/S', b_ol)}",
+        rf"Median diff. vs.\ 0; {_hb('M/S')}",
         f"$\\Delta\\mathrm{{med}} = {req(nb, 'decoder_error_diff_median'):.2f}$"
         + _fmt_ci(req(nb, "decoder_error_diff_ci"), 2),
         MISSING,
@@ -288,7 +299,7 @@ def build_stats_dataframe(
 
     # --- Fig. 3f: Motorized wheel ---
     nb = "figure3_depth_cells"
-    b_3f = opt(nb, "motorized_n_boots", "Fig. 3f resamples")
+    b_3f = t.boots(nb, "motorized_n_boots", "Fig. 3f resamples")
     add(
         r"Fig.\ 3f",
         r"Free pref. depth vs.\ motorized RS/OF ratio",
@@ -297,7 +308,7 @@ def build_stats_dataframe(
             f"({_fmt_int(opt(nb, 'motorized_n_sessions', 'Fig. 3f sessions'))} sess., "
             f"{_fmt_int(opt(nb, 'motorized_n_mice', 'Fig. 3f mice'))} mice)"
         ),
-        f"Spearman $r$; {_hb('M/S/N', b_3f)}",
+        f"Spearman $r$; {_hb('M/S/N')}",
         f"$r = {req(nb, 'motorized_depth_r'):.3f}$"
         + _fmt_ci(opt(nb, "motorized_depth_ci", "Fig. 3f 95% CI")),
         MISSING,
@@ -306,7 +317,7 @@ def build_stats_dataframe(
 
     # --- Fig. 4e: 3D RF peak depth vs. trial-averaged preferred depth ---
     nb = "figure4_receptive_fields"
-    b_4e = opt(nb, "pop_n_boots", "Fig. 4e resamples")
+    b_4e = t.boots(nb, "pop_n_boots", "Fig. 4e resamples")
     add(
         r"Fig.\ 4e",
         r"3D RF peak depth vs.\ trial-avg. pref. depth",
@@ -315,7 +326,7 @@ def build_stats_dataframe(
             f"({_fmt_int(req(nb, 'pop_n_sessions'))} sess., "
             f"{_fmt_int(req(nb, 'pop_n_mice'))} mice)"
         ),
-        f"Spearman $r$; {_hb('M/S/N', b_4e)}",
+        f"Spearman $r$; {_hb('M/S/N')}",
         f"$r = {req(nb, 'pop_spearman_r'):.3f}$"
         + _fmt_ci(opt(nb, "pop_spearman_ci", "Fig. 4e 95% CI")),
         MISSING,
@@ -324,7 +335,7 @@ def build_stats_dataframe(
 
     # --- Extended Data Fig. 4c: Stimulus size control ---
     nb = "figsupp4_size_control"
-    b_s4 = opt(nb, "size_control_n_boots", "ED Fig. 4c resamples")
+    b_s4 = t.boots(nb, "size_control_n_boots", "ED Fig. 4c resamples")
     sz_n = (
         f"{_fmt_int(req(nb, 'size_control_n_neurons'))} neurons "
         f"({_fmt_int(req(nb, 'size_control_n_sessions'))} sess., "
@@ -339,7 +350,7 @@ def build_stats_dataframe(
             r"ED Fig.\ 4c",
             f"Pref. depth ratio, {lbl} spheres",
             sz_n,
-            rf"Median ratio vs.\ 1; {_hb('S/N', b_s4)}",
+            rf"Median ratio vs.\ 1; {_hb('S/N')}",
             f"$\\mathrm{{med}} = {req(nb, f'size_control_ratio_{sfx}'):.2f}$"
             + _fmt_ci(
                 opt(nb, f"size_control_ratio_ci_{sfx}", f"ED Fig. 4c ratio CI ({sfx})"),
@@ -352,7 +363,7 @@ def build_stats_dataframe(
             r"ED Fig.\ 4c",
             f"Pref. depth corr., {lbl} spheres",
             sz_n,
-            f"Spearman $r$; {_hb('S/N', b_s4)}",
+            f"Spearman $r$; {_hb('S/N')}",
             f"$r = {req(nb, f'size_control_corr_r_{sfx}'):.3f}$"
             + _fmt_ci(
                 opt(nb, f"size_control_corr_ci_{sfx}", f"ED Fig. 4c corr CI ({sfx})")
@@ -363,7 +374,7 @@ def build_stats_dataframe(
 
     # --- Extended Data Fig. 8d, f: Multi-depth vs. single-depth RFs ---
     nb = "figsupp8_multidepth_receptive_fields"
-    b_s8 = opt(nb, "rf_n_boots", "ED Fig. 8d,f resamples")
+    b_s8 = t.boots(nb, "rf_n_boots", "ED Fig. 8d,f resamples")
     md_n = (
         f"{_fmt_int(req(nb, 'rf_corr_n_neurons'))} neurons "
         f"({_fmt_int(req(nb, 'rf_corr_n_sessions'))} sess., "
@@ -382,7 +393,7 @@ def build_stats_dataframe(
         r"ED Fig.\ 8d",
         r"3D RF vol. Pearson $r$, contra vs.\ ipsi",
         md_n,
-        f"Paired median diff.; {_hb('M/S/N', b_s8)}",
+        f"Paired median diff.; {_hb('M/S/N')}",
         est_8d,
         MISSING,
         _fmt_p(req(nb, "rf_corr_mannwhitney_p"), _p_floor(b_s8)),
@@ -392,7 +403,7 @@ def build_stats_dataframe(
         r"ED Fig.\ 8f",
         r"RF peak depth, multi- vs.\ single-depth",
         md_n,
-        f"Spearman $r$; {_hb('M/S/N', b_s8)}",
+        f"Spearman $r$; {_hb('M/S/N')}",
         (
             f"$r = {req(nb, 'peak_depth_spearman_r'):.3f}$"
             + _fmt_ci(opt(nb, "peak_depth_spearman_ci", "ED Fig. 8f 95% CI"))
@@ -405,7 +416,7 @@ def build_stats_dataframe(
 
     # --- Extended Data Fig. 9e, g: Visual-field depth gradient ---
     nb = "figsupp9_v1_depth_map"
-    b_s9 = opt(nb, "gradient_n_boots", "ED Fig. 9e,g resamples")
+    t.boots(nb, "gradient_n_boots", "ED Fig. 9e,g resamples")
     rf_n = (
         f"{_fmt_int(req(nb, 'rf_n_neurons_total'))} neurons "
         f"({_fmt_int(req(nb, 'rf_n_sessions_total'))} sess., "
@@ -431,7 +442,7 @@ def build_stats_dataframe(
             panel,
             f"Visual-field depth gradient ({lbl})",
             rf_n,
-            f"Multivariate $Z$-test; {_hb('M/S/N', b_s9, 'omnibus')}",
+            f"Multivariate $Z$-test; {_hb('M/S/N', 'omnibus')}",
             est,
             f"$\\chi^2 = {d2:.2f}$, df $= 2$" if d2 is not None else "df $= 2$",
             _fmt_p(req(nb, f"gradient_pval_{sfx}")),
@@ -439,7 +450,7 @@ def build_stats_dataframe(
 
     # --- Extended Data Fig. 10d-p: Drifting gratings ---
     nb = "figsupp10_gratings"
-    b_s10 = opt(nb, "corr_n_boots", "ED Fig. 10 resamples")
+    b_s10 = t.boots(nb, "corr_n_boots", "ED Fig. 10 resamples")
     n_perm = opt(nb, "dsi_n_perm", "ED Fig. 10e permutations")
     g_sess = (
         f"{_fmt_int(req(nb, 'n_sessions'))} sess., {_fmt_int(req(nb, 'n_mice'))} mice"
@@ -503,18 +514,21 @@ def build_stats_dataframe(
             panel,
             lbl,
             f"{_fmt_int(req(nb, f'{key_pfx}_n'))} neurons ({g_sess})",
-            f"Spearman $r$; {_hb('S/N', b_s10)} + Holm",
+            f"Spearman $r$; {_hb('S/N')} + Holm",
             f"$r = {req(nb, f'{key_pfx}_rho'):.2f}$"
             + _fmt_ci(opt(nb, f"{key_pfx}_ci", f"ED Fig. 10 {key_pfx} 95% CI"), 2),
             f"raw $p {_fmt_p_inner(req(nb, f'{key_pfx}_p'), _p_floor(b_s10))}$",
             f"$p_\\mathrm{{Holm}} {_fmt_p_inner(req(nb, f'{key_pfx}_p_holm'))}$",
         )
 
-    return pd.DataFrame(t.rows), t.missing_optional
+    df = pd.DataFrame(t.rows)
+    df.attrs["n_boots"] = t.n_boots
+    return df, t.missing_optional
 
 
 def render_latex_table(df: pd.DataFrame) -> str:
     """Render `df` as a Nature-style Extended Data LaTeX table."""
+    n_boots = _caption_n_boots(df.attrs.get("n_boots", set()))
     lines = [
         "% Auto-generated by v1_depth_map/stats/extended_data_stats_table.ipynb",
         "% Paste into body.tex after Extended Data Table 1 (tab:methods_compact_summary).",
@@ -526,8 +540,8 @@ def render_latex_table(df: pd.DataFrame) -> str:
         r"\renewcommand{\arraystretch}{1.15}",
         r"\setlength{\tabcolsep}{3pt}",
         (
-            r"\caption{Summary of statistical analyses. HB, hierarchical bootstrap with $B$ "
-            r"resamples; M/S/N, resampling over mice, sessions, and neurons; M/S, mice and "
+            r"\caption{Summary of statistical analyses. HB, hierarchical bootstrap with "
+            rf"$B = {n_boots}$ resamples; M/S/N, resampling over mice, sessions, and neurons; M/S, mice and "
             r"sessions; M/S/P, mice, sessions, and consecutive-day pairs; S/N, sessions and "
             r"neurons (2 mice, not resampled); CL, closed loop; OL, open loop; RS, running "
             r"speed; OF, optic flow; OR, odds ratio. "

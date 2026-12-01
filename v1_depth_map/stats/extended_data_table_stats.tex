@@ -7,48 +7,48 @@
 \linespread{1.0}\normalfont\sffamily\fontsize{6.5}{8}\selectfont
 \renewcommand{\arraystretch}{1.15}
 \setlength{\tabcolsep}{3pt}
-\caption{Summary of statistical analyses. HB, hierarchical bootstrap with $B$ resamples; M/S/N, resampling over mice, sessions, and neurons; M/S, mice and sessions; M/S/P, mice, sessions, and consecutive-day pairs; S/N, sessions and neurons (2 mice, not resampled); CL, closed loop; OL, open loop; RS, running speed; OF, optic flow; OR, odds ratio. Bootstrap $P$ values below the resolution of the resampling ($2/B$) are reported as that limit. *Fifth pair included in the 5-pair Holm--Bonferroni correction (not plotted).}
+\caption{Summary of statistical analyses. HB, hierarchical bootstrap with $B = 20{,}000$ resamples; M/S/N, resampling over mice, sessions, and neurons; M/S, mice and sessions; M/S/P, mice, sessions, and consecutive-day pairs; S/N, sessions and neurons (2 mice, not resampled); CL, closed loop; OL, open loop; RS, running speed; OF, optic flow; OR, odds ratio. Bootstrap $P$ values below the resolution of the resampling ($2/B$) are reported as that limit. *Fifth pair included in the 5-pair Holm--Bonferroni correction (not plotted).}
 \label{tab:stats_summary}
 \resizebox{\linewidth}{!}{%
 \begin{tabular}{lllllll}
 \hline
 \textbf{Panel} & \textbf{Comparison} & \textbf{Sample size} & \textbf{Test (sidedness; levels)} & \textbf{Estimate / effect size (95\% CI)} & \textbf{Stat / df} & \textbf{Exact $P$} \\
 \hline
-Fig.\ 1p & Preferred depth, day $N$ vs.\ $N+1$ & 374 pairs (234 neurons, 19 sess., 4 mice) & Spearman $r$; HB (2-sided; M/S/P, $B=20$k) & $r = 0.818$ ($[0.682, 0.920]$) & -- & $< 0.0001$ \\
-Fig.\ 2e & Best-fit prop.: RS vs.\ Additive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.317$ ($[-0.372, -0.293]$) & -- & $< 0.0001$ \\
-Fig.\ 2e & Best-fit prop.: RS vs.\ Conjunctive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.360$ ($[-0.427, -0.315]$) & -- & $< 0.0001$ \\
-Fig.\ 2e & Best-fit prop.: OF vs.\ Additive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.263$ ($[-0.326, -0.211]$) & -- & $< 0.0001$ \\
-Fig.\ 2e & Best-fit prop.: OF vs.\ Conjunctive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.300$ ($[-0.386, -0.257]$) & -- & $< 0.0001$ \\
-Fig.\ 2e & Best-fit prop.: Ratio vs.\ Additive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.244$ ($[-0.317, -0.193]$) & -- & $< 0.0001$ \\
-Fig.\ 2e & Best-fit prop.: Ratio vs.\ Conjunctive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.287$ ($[-0.359, -0.231]$) & -- & $< 0.0001$ \\
-Fig.\ 2e & Best-fit prop.: RS vs.\ OF & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.056$ ($[-0.093, -0.029]$) & -- & $< 0.0001$ \\
-Fig.\ 2e & Best-fit prop.: RS vs.\ Ratio & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.072$ ($[-0.116, -0.039]$) & -- & $< 0.0001$ \\
-Fig.\ 2e & Best-fit prop.: OF vs.\ Ratio & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.014$ ($[-0.054, 0.014]$) & -- & $0.320$ \\
-Fig.\ 2e & Best-fit prop.: Additive vs.\ Conjunctive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = -0.044$ ($[-0.115, 0.039]$) & -- & $0.280$ \\
-Fig.\ 2h & Peak response ratio, CL / OL & 4,270 neurons (36 sess., 7 mice) & Median ratio vs.\ 1; HB (2-sided; M/S/N, $B=20$k) & $\mathrm{med} = 0.99$ ($[0.96, 1.23]$) & -- & $0.763$ \\
-Fig.\ 2i & Preferred running speed, CL vs.\ OL & 4,270 neurons (36 sess., 7 mice) & Spearman $r$; HB (2-sided; M/S/N, $B=20$k) & $r = 0.483$ ($[0.409, 0.607]$) & -- & $< 0.0001$ \\
-Fig.\ 2j & Preferred optic flow speed, CL vs.\ OL & 4,270 neurons (36 sess., 7 mice) & Spearman $r$; HB (2-sided; M/S/N, $B=20$k) & $r = 0.526$ ($[0.469, 0.757]$) & -- & $< 0.0001$ \\
-Fig.\ 2k & Decoding error diff. (OL $-$ CL, octaves) & 36 sess. (7 mice) & Median diff. vs.\ 0; HB (2-sided; M/S, $B=20$k) & $\Delta\mathrm{med} = 0.34$ ($[0.13, 0.48]$) & -- & $0.0017$ \\
-Fig.\ 3f & Free pref. depth vs.\ motorized RS/OF ratio & 227 neurons (4 sess., 4 mice) & Spearman $r$; HB (2-sided; M/S/N, $B=20$k) & $r = 0.778$ ($[0.623, 0.862]$) & -- & $< 0.0001$ \\
-Fig.\ 4e & 3D RF peak depth vs.\ trial-avg. pref. depth & 1,009 neurons (5 sess., 4 mice) & Spearman $r$; HB (2-sided; M/S/N, $B=20$k) & $r = 0.518$ ($[0.397, 0.648]$) & -- & $< 0.0001$ \\
-ED Fig.\ 4c & Pref. depth ratio, 5$^\circ$ vs.\ 10$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Median ratio vs.\ 1; HB (2-sided; S/N, $B=20$k) & $\mathrm{med} = 1.05$ ($[0.89, 1.36]$) & -- & $0.448$ \\
-ED Fig.\ 4c & Pref. depth corr., 5$^\circ$ vs.\ 10$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N, $B=20$k) & $r = 0.769$ ($[0.675, 0.837]$) & -- & $< 0.0001$ \\
-ED Fig.\ 4c & Pref. depth ratio, 5$^\circ$ vs.\ 20$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Median ratio vs.\ 1; HB (2-sided; S/N, $B=20$k) & $\mathrm{med} = 1.00$ ($[0.85, 1.16]$) & -- & $0.778$ \\
-ED Fig.\ 4c & Pref. depth corr., 5$^\circ$ vs.\ 20$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N, $B=20$k) & $r = 0.754$ ($[0.666, 0.810]$) & -- & $< 0.0001$ \\
-ED Fig.\ 4c & Pref. depth ratio, 10$^\circ$ vs.\ 20$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Median ratio vs.\ 1; HB (2-sided; S/N, $B=20$k) & $\mathrm{med} = 1.00$ ($[0.75, 1.22]$) & -- & $0.872$ \\
-ED Fig.\ 4c & Pref. depth corr., 10$^\circ$ vs.\ 20$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N, $B=20$k) & $r = 0.766$ ($[0.633, 0.866]$) & -- & $< 0.0001$ \\
-ED Fig.\ 8d & 3D RF vol. Pearson $r$, contra vs.\ ipsi & 1,009 neurons (5 sess., 4 mice) & Paired median diff.; HB (2-sided; M/S/N, $B=20$k) & med $r = 0.333$ vs.\ $0.031$; $\Delta\mathrm{med} = +0.295$ ($[0.267, 0.388]$) & -- & $< 0.0001$ \\
-ED Fig.\ 8f & RF peak depth, multi- vs.\ single-depth & 1,009 neurons (5 sess., 4 mice) & Spearman $r$; HB (2-sided; M/S/N, $B=20$k) & $r = 0.560$ ($[0.436, 0.679]$) (ratio 0.94, IQR 0.67--1.49) & -- & $< 0.0001$ \\
-ED Fig.\ 9e & Visual-field depth gradient (corrected) & 16,952 neurons (84 sess., 7 mice) & Multivariate $Z$-test; HB (omnibus; M/S/N, $B=20$k) & $(k_\mathrm{azi}, k_\mathrm{ele}) = (-0.0119, -0.0084)$ ($[-0.0166, -0.0085]$) ($[-0.0157, 0.0019]$) & $\chi^2 = 39.38$, df $= 2$ & $2.81 \times 10^{-9}$ \\
-ED Fig.\ 9g & Visual-field depth gradient (uncorrected) & 16,952 neurons (84 sess., 7 mice) & Multivariate $Z$-test; HB (omnibus; M/S/N, $B=20$k) & $(k_\mathrm{azi}, k_\mathrm{ele}) = (-0.0033, -0.0065)$ ($[-0.0076, -0.0001]$) ($[-0.0136, 0.0046]$) & $\chi^2 = 6.53$, df $= 2$ & $0.038$ \\
+Fig.\ 1p & Preferred depth, day $N$ vs.\ $N+1$ & 374 pairs (234 neurons, 19 sess., 4 mice) & Spearman $r$; HB (2-sided; M/S/P) & $r = 0.818$ ($[0.682, 0.920]$) & -- & $< 0.0001$ \\
+Fig.\ 2e & Best-fit prop.: RS vs.\ Additive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.317$ ($[-0.372, -0.293]$) & -- & $< 0.0001$ \\
+Fig.\ 2e & Best-fit prop.: RS vs.\ Conjunctive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.360$ ($[-0.427, -0.315]$) & -- & $< 0.0001$ \\
+Fig.\ 2e & Best-fit prop.: OF vs.\ Additive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.263$ ($[-0.326, -0.211]$) & -- & $< 0.0001$ \\
+Fig.\ 2e & Best-fit prop.: OF vs.\ Conjunctive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.300$ ($[-0.386, -0.257]$) & -- & $< 0.0001$ \\
+Fig.\ 2e & Best-fit prop.: Ratio vs.\ Additive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.244$ ($[-0.317, -0.193]$) & -- & $< 0.0001$ \\
+Fig.\ 2e & Best-fit prop.: Ratio vs.\ Conjunctive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.287$ ($[-0.359, -0.231]$) & -- & $< 0.0001$ \\
+Fig.\ 2e & Best-fit prop.: RS vs.\ OF & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.056$ ($[-0.093, -0.029]$) & -- & $< 0.0001$ \\
+Fig.\ 2e & Best-fit prop.: RS vs.\ Ratio & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.072$ ($[-0.116, -0.039]$) & -- & $< 0.0001$ \\
+Fig.\ 2e & Best-fit prop.: OF vs.\ Ratio & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.014$ ($[-0.054, 0.014]$) & -- & $0.320$ \\
+Fig.\ 2e & Best-fit prop.: Additive vs.\ Conjunctive & 84 sess. (21,327 neurons, 7 mice) & Median diff.; HB (2-sided; M/S) & $\Delta\mathrm{med} = -0.044$ ($[-0.115, 0.039]$) & -- & $0.280$ \\
+Fig.\ 2h & Peak response ratio, CL / OL & 4,270 neurons (36 sess., 7 mice) & Median ratio vs.\ 1; HB (2-sided; M/S/N) & $\mathrm{med} = 0.99$ ($[0.96, 1.23]$) & -- & $0.763$ \\
+Fig.\ 2i & Preferred running speed, CL vs.\ OL & 4,270 neurons (36 sess., 7 mice) & Spearman $r$; HB (2-sided; M/S/N) & $r = 0.483$ ($[0.409, 0.607]$) & -- & $< 0.0001$ \\
+Fig.\ 2j & Preferred optic flow speed, CL vs.\ OL & 4,270 neurons (36 sess., 7 mice) & Spearman $r$; HB (2-sided; M/S/N) & $r = 0.526$ ($[0.469, 0.757]$) & -- & $< 0.0001$ \\
+Fig.\ 2k & Decoding error diff. (OL $-$ CL, octaves) & 36 sess. (7 mice) & Median diff. vs.\ 0; HB (2-sided; M/S) & $\Delta\mathrm{med} = 0.34$ ($[0.13, 0.48]$) & -- & $0.0017$ \\
+Fig.\ 3f & Free pref. depth vs.\ motorized RS/OF ratio & 227 neurons (4 sess., 4 mice) & Spearman $r$; HB (2-sided; M/S/N) & $r = 0.778$ ($[0.623, 0.862]$) & -- & $< 0.0001$ \\
+Fig.\ 4e & 3D RF peak depth vs.\ trial-avg. pref. depth & 1,009 neurons (5 sess., 4 mice) & Spearman $r$; HB (2-sided; M/S/N) & $r = 0.518$ ($[0.397, 0.648]$) & -- & $< 0.0001$ \\
+ED Fig.\ 4c & Pref. depth ratio, 5$^\circ$ vs.\ 10$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Median ratio vs.\ 1; HB (2-sided; S/N) & $\mathrm{med} = 1.05$ ($[0.89, 1.36]$) & -- & $0.448$ \\
+ED Fig.\ 4c & Pref. depth corr., 5$^\circ$ vs.\ 10$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N) & $r = 0.769$ ($[0.675, 0.837]$) & -- & $< 0.0001$ \\
+ED Fig.\ 4c & Pref. depth ratio, 5$^\circ$ vs.\ 20$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Median ratio vs.\ 1; HB (2-sided; S/N) & $\mathrm{med} = 1.00$ ($[0.85, 1.16]$) & -- & $0.778$ \\
+ED Fig.\ 4c & Pref. depth corr., 5$^\circ$ vs.\ 20$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N) & $r = 0.754$ ($[0.666, 0.810]$) & -- & $< 0.0001$ \\
+ED Fig.\ 4c & Pref. depth ratio, 10$^\circ$ vs.\ 20$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Median ratio vs.\ 1; HB (2-sided; S/N) & $\mathrm{med} = 1.00$ ($[0.75, 1.22]$) & -- & $0.872$ \\
+ED Fig.\ 4c & Pref. depth corr., 10$^\circ$ vs.\ 20$^\circ$ spheres & 314 neurons (3 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N) & $r = 0.766$ ($[0.633, 0.866]$) & -- & $< 0.0001$ \\
+ED Fig.\ 8d & 3D RF vol. Pearson $r$, contra vs.\ ipsi & 1,009 neurons (5 sess., 4 mice) & Paired median diff.; HB (2-sided; M/S/N) & med $r = 0.333$ vs.\ $0.031$; $\Delta\mathrm{med} = +0.295$ ($[0.267, 0.388]$) & -- & $< 0.0001$ \\
+ED Fig.\ 8f & RF peak depth, multi- vs.\ single-depth & 1,009 neurons (5 sess., 4 mice) & Spearman $r$; HB (2-sided; M/S/N) & $r = 0.560$ ($[0.436, 0.679]$) (ratio 0.94, IQR 0.67--1.49) & -- & $< 0.0001$ \\
+ED Fig.\ 9e & Visual-field depth gradient (corrected) & 16,952 neurons (84 sess., 7 mice) & Multivariate $Z$-test; HB (omnibus; M/S/N) & $(k_\mathrm{azi}, k_\mathrm{ele}) = (-0.0119, -0.0084)$ ($[-0.0166, -0.0085]$) ($[-0.0157, 0.0019]$) & $\chi^2 = 39.38$, df $= 2$ & $2.81 \times 10^{-9}$ \\
+ED Fig.\ 9g & Visual-field depth gradient (uncorrected) & 16,952 neurons (84 sess., 7 mice) & Multivariate $Z$-test; HB (omnibus; M/S/N) & $(k_\mathrm{azi}, k_\mathrm{ele}) = (-0.0033, -0.0065)$ ($[-0.0076, -0.0001]$) ($[-0.0136, 0.0046]$) & $\chi^2 = 6.53$, df $= 2$ & $0.038$ \\
 ED Fig.\ 10d & Depth-sel. $\times$ SF/TF-tuned overlap & 3,012 neurons (6 sess., 2 mice) & Mantel--Haenszel (2-sided; stratified by S) & OR $= 1.46$ (390 vs.\ 342.4 exp.) & $\chi^2 = 18.05$, df $= 1$ & $2.15 \times 10^{-5}$ \\
 ED Fig.\ 10e & DSI, depth-sel. vs.\ other SF/TF & 390 vs.\ 1,039 neurons (6 sess., 2 mice) & Stratified permutation (2-sided; 20k perm.) & med $0.14$ vs.\ $0.19$; $\Delta\mathrm{med}_w = +0.002$ & -- & $0.922$ \\
 ED Fig.\ 10f & Preferred drift direction (8 bins) & 120 vs.\ 359 neurons (6 sess., 2 mice) & Pearson $\chi^2$ test (omnibus; 8 bins) & Cram\'er's $V = 0.18$ & $\chi^2 = 15.20$, df $= 7$ & $0.034$ \\
-ED Fig.\ 10g & Pref. grating speed vs.\ pref. depth & 390 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N, $B=20$k) + Holm & $r = -0.16$ ($[-0.29, -0.04]$) & raw $p = 0.0098$ & $p_\mathrm{Holm} = 0.032$ \\
-ED Fig.\ 10h & Pref. TF vs.\ pref. depth & 390 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N, $B=20$k) + Holm & $r = 0.06$ ($[-0.14, 0.18]$) & raw $p = 0.538$ & $p_\mathrm{Holm} = 1.0$ \\
-ED Fig.\ 10i & Pref. SF vs.\ pref. depth & 390 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N, $B=20$k) + Holm & $r = 0.35$ ($[0.13, 0.45]$) & raw $p = 0.0081$ & $p_\mathrm{Holm} = 0.032$ \\
-ED Fig.\ 10j & Pref. SF vs.\ pref. optic flow & 334 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N, $B=20$k) + Holm & $r = -0.40$ ($[-0.52, -0.18]$) & raw $p = 0.0010$ & $p_\mathrm{Holm} = 0.0050$ \\
-ED Fig.\ 10g--j* & Pref. SF vs.\ pref. running speed & 334 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N, $B=20$k) + Holm & $r = -0.12$ ($[-0.41, 0.21]$) & raw $p = 0.608$ & $p_\mathrm{Holm} = 1.0$ \\
+ED Fig.\ 10g & Pref. grating speed vs.\ pref. depth & 390 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N) + Holm & $r = -0.16$ ($[-0.29, -0.04]$) & raw $p = 0.0098$ & $p_\mathrm{Holm} = 0.032$ \\
+ED Fig.\ 10h & Pref. TF vs.\ pref. depth & 390 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N) + Holm & $r = 0.06$ ($[-0.14, 0.18]$) & raw $p = 0.538$ & $p_\mathrm{Holm} = 1.0$ \\
+ED Fig.\ 10i & Pref. SF vs.\ pref. depth & 390 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N) + Holm & $r = 0.35$ ($[0.13, 0.45]$) & raw $p = 0.0081$ & $p_\mathrm{Holm} = 0.032$ \\
+ED Fig.\ 10j & Pref. SF vs.\ pref. optic flow & 334 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N) + Holm & $r = -0.40$ ($[-0.52, -0.18]$) & raw $p = 0.0010$ & $p_\mathrm{Holm} = 0.0050$ \\
+ED Fig.\ 10g--j* & Pref. SF vs.\ pref. running speed & 334 neurons (6 sess., 2 mice) & Spearman $r$; HB (2-sided; S/N) + Holm & $r = -0.12$ ($[-0.41, 0.21]$) & raw $p = 0.608$ & $p_\mathrm{Holm} = 1.0$ \\
 \hline
 \end{tabular}}
 \end{fulltable}
