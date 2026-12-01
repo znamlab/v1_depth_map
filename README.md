@@ -1,6 +1,6 @@
 # v1_depth_map
 
-Analysis and figure code for "A depth map of visual space in the primary visual cortex"
+Analysis and figure code for "Representation of depth from motion parallax in the primary visual cortex"
 (Znamenskiy lab, The Francis Crick Institute).
 
 This repository draws every figure and computes every number of the manuscript from the
