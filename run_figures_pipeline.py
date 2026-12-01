@@ -491,6 +491,15 @@ async def main():
         f"{TIMEOUT_SECONDS}, {TIMEOUT_SECONDS_RELOAD} with --reload, "
         f"{TIMEOUT_SECONDS_DEEP} with --recompute-deep.",
     )
+    parser.add_argument(
+        "--min-free-ram",
+        type=float,
+        default=MIN_FREE_RAM_BYTES / 1024**3,
+        metavar="GB",
+        help="Free RAM to wait for before starting each notebook, in GB (default: "
+        f"{MIN_FREE_RAM_BYTES / 1024**3:g}). Lower it on a machine where other "
+        "applications hold most of the memory.",
+    )
     args = parser.parse_args()
     if args.timeout is not None:
         TIMEOUT_SECONDS = args.timeout
@@ -550,7 +559,7 @@ async def main():
     readme_agent = ReadmeAgent(status_file)
     readme_agent.register_notebooks([nb.name for nb in notebooks])
 
-    resource_manager = ResourceManager(MIN_FREE_RAM_BYTES)
+    resource_manager = ResourceManager(int(args.min_free_ram * 1024**3))
 
     # Run notebooks one-by-one to safely monitor resource usage and avoid system memory exhaustion
     for nb_path in notebooks:
