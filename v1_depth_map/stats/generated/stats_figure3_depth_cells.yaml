@@ -1,7 +1,7 @@
 _meta:
   notebook: figure3_depth_cells
   figure: fig3
-  generated_at: '2026-11-30T07:50:33'
+  generated_at: '2026-11-30T21:23:19'
   source: notebook
 metrics:
   motorized_depth_tuned_neurons:
@@ -22,6 +22,29 @@ metrics:
     latex_macro: statFigThreeMotorizedDepthPval
     description: Hierarchical bootstrap p-value over mice and sessions of the Fig
       3F correlation
+  motorized_depth_ci:
+    raw:
+    - 0.6226738904062536
+    - 0.8623162685417772
+    formatted: $[0.623, 0.862]$
+    latex_macro: statFigThreeMotorizedDepthCI
+    description: 95% CI of the Fig 3F correlation, hierarchical bootstrap (mice, sessions,
+      neurons)
+  motorized_n_sessions:
+    raw: 4
+    formatted: '4'
+    latex_macro: statFigThreeMotorizedSessions
+    description: Sessions contributing neurons to the Fig 3F correlation
+  motorized_n_mice:
+    raw: 4
+    formatted: '4'
+    latex_macro: statFigThreeMotorizedMice
+    description: Mice contributing neurons to the Fig 3F correlation
+  motorized_n_boots:
+    raw: 20000
+    formatted: 20,000
+    latex_macro: statFigThreeMotorizedNBoots
+    description: Hierarchical bootstrap resamples of the Fig 3F correlation
   polar_n_neurons:
     raw: 227
     formatted: '227'
