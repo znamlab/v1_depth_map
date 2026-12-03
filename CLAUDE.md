@@ -15,6 +15,22 @@ the primary visual cortex" (Znamenskiy lab, Crick), currently in revision for *S
 - Stage specific files, never `git add -A`: the working tree often holds unrelated
   in-progress notebooks and generated files.
 
+## Release branch
+
+- `release/paper` is the public code that goes with the data package (tag `v3.0.1`, worktree
+  `../v1_depth_map_release`). Move changes between it and `main` by cherry-pick, never by
+  merging `main` into it.
+- Stats files (`stats/generated/`, `.md`, `.tex`) are regenerated on each branch, not
+  cherry-picked. Run release code only with `V1_DEPTH_MAP_ANALYSIS_ROOT` set to a release
+  analysis folder, never `main`'s `analysis/`, and never `uv sync` it in this repo's `.venv`.
+- The branches differ on purpose: the release has no internal material (`notes/`,
+  `revisions/`, presentations), no frame-level grating models in Fig S10, and dependencies
+  pinned over HTTPS. `README.md` is kept identical on both.
+- Data package (NEMO `published_data/v1_depth_map/science_resubmission`, figshare item
+  27135029): files written by the standard analysis pipeline ship in it, fit pickles and the
+  `neurons_df_for_*` intermediates included. Columns still row-matched in production files
+  are dropped from the package copies (notes/02 §9), not documented as a caveat.
+
 ## Related repositories
 
 - `../cottage_analysis` (editable dependency via `[tool.uv.sources]`): all core analysis,

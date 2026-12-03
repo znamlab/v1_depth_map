@@ -175,13 +175,15 @@ Most notebooks finish in a few minutes and need less than 10 GB of RAM. The exce
 
 - `figsupp1_vis_stim_sync` and `figure4_receptive_fields` load whole sessions on every
   run, so they need about 20 GB even on the shipped caches.
-- `figure2_openloop` takes about 35 minutes at both levels, because it recomputes four
+- `figure2_openloop` takes 15 to 35 minutes at both levels, because it recomputes five
   hierarchical bootstraps of 20,000 resamples on every run.
-- Under `--reload`, `figsupp5_rsof` takes about 2.5 hours because it recomputes five
+- Under `--reload`, `figsupp5_rsof` takes 2.5 to 4 hours because it recomputes five
   hierarchical bootstraps of 20,000 resamples (the pipeline runs it last), and
-  `figsupp9_v1_depth_map` takes about 1 hour and 20 GB.
+  `figsupp9_v1_depth_map` takes 1 to 4 hours and 20 GB. The longer times were measured
+  with the data on an external USB drive.
 
-A full `--reload` run took about 5.5 hours.
+A full `--reload` run took about 5.5 hours from an internal disk and about 10 hours from an
+external drive.
 
 <details>
 <summary>Run time and peak memory of each notebook</summary>
@@ -256,18 +258,3 @@ Code: MIT, see [LICENSE](LICENSE). Please cite the paper if you use this code or
 ## Note on exact numbers
 
 Fits and bootstraps are seeded, but regenerated values can differ from the shipped ones across platforms and library versions.
-
-<details>
-<summary>Frame matching between stimulus log and monitor frames</summary>
-
-The stimulus shown on each monitor frame is read from the frame log by row number. In a
-few recordings the log starts at `FrameIndex` 1, so the stimulus is read one monitor frame
-(7 ms) late. `v1_depth_map` keeps this matching (`ROW_MATCHED_PROJECTS`, set in
-`v1_depth_map/__init__.py`) so that the shipped results are reproduced exactly; recordings
-of the PZAG22 mouse, whose logs start hundreds of frames in, are matched by `FrameIndex`.
-A few shipped results were computed with `FrameIndex` matching and change marginally when
-recomputed: the depth decoders of 13 original sessions and, for
-`PZAG16.3c_S20250401`, the trial-average running speed and optic flow fits and the fits
-on simulated responses (counts change by one or two cells).
-
-</details>

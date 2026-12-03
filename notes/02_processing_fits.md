@@ -268,8 +268,8 @@ python v1_depth_map/revisions/migrate_treadmill_columns.py --check
 
 ## 9. Frame matching and the November 2026 refits
 
-Summary of `notes/09`–`11` (deleted after the release; full copies in
-`/Volumes/BlackPasspo/agent_cache/notes_backup/`, and in git history at `a552328`).
+Summary of `notes/09`–`11` (deleted after the release; full versions in git history at
+`a552328` and `4cc611e`).
 
 **Frame matching.** The stimulus of each monitor frame is read from `FrameLog.csv` by its
 `FrameIndex` column (`cottage_analysis` `9083052`, on `reviews` since 15 Nov 2026).
@@ -341,12 +341,12 @@ The figure notebooks read only the trial-average plateau treadmill fits
 | Before the `FrameIndex` resync (13 sessions) | `*.bak_20261128_pre_index_sync`; on NEMO also `fits_row_sync_backup_20261128/` |
 | Before the revision-session refits | `neurons_df.pickle.pre_frameindex_fix_backup[_20261130]`, `.pre_frameindex_rf_dffs_20261130`, `neurons_df_spks.pickle.pre_frameindex_rf_spks_20261130` |
 | Per-session caches | `psth_crossval.pkl.bak_pre_refit`, `rs_stats.pkl.bak_pre_refit` |
-| Figure caches | `*.bak_pre_refit`, `*.bak_34sessions` (moved to `analysis_removed_20261129/` locally); `*.bak_20261129_pre_refresh` on NEMO |
-| Row-matched gratings | `sftf_regen_frameindex_202611/production_row_matched_backup_20261129/` (NEMO and `agent_cache/`) |
-| Fig S7 simulated files | NEMO `slurm_jobs/simulated_traces_regen_20261130/backup/`, `agent_cache/simulated_traces_backup_20261130/` |
+| Figure caches | `*.bak_pre_refit`, `*.bak_34sessions` (local copies in `analysis_removed_20261129/` deleted Dec 2026); `*.bak_20261129_pre_refresh` on NEMO |
+| Row-matched gratings | `sftf_regen_frameindex_202611/production_row_matched_backup_20261129/` (NEMO only) |
+| Fig S7 simulated files | NEMO `slurm_jobs/simulated_traces_regen_20261130/backup/` |
 | Offline database | `offline_database.json.bak_20261115` is a 14 Nov snapshot |
 
-NEMO run folders (`/nemo/lab/znamenskiyp/home/users/blota/slurm_jobs/`):
-`openloop_rsof_refit_20261127/`, `depth_rf_refit_20261127/`, `index_sync_refit_20261128/`,
-`decoder_caches_36sessions_20261128/`, `revision_frameindex_refit_20261129/`,
-`simulated_traces_regen_20261130/`; and `sftf_regen_frameindex_202611/` one level up.
+The NEMO run folders of this campaign (scripts, logs, array outputs) were deleted on
+3 Dec 2026, except the two backups above: `slurm_jobs/simulated_traces_regen_20261130/backup/`
+and `sftf_regen_frameindex_202611/production_row_matched_backup_20261129/` (under
+`/nemo/lab/znamenskiyp/home/users/blota/`).
